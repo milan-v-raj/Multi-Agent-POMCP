@@ -1,0 +1,7 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mean_flank_angle,mean_bandwidth_Bps,mean_plan_ms_per_step,mcnemar_p_vs_ref,ref_minus_pol_pp
+main,mujoco_main,Reactive A*,50,7,14.0,6.95,26.19,397.1,0.0,40.82,120.29,0.286,0.0,84.0
+main,mujoco_main,Voronoi Pursuit (Zhou 2016),50,10,20.0,11.24,33.04,350.4,5.22,53.29,126.47,0.337,0.0,78.0
+main,mujoco_main,POMCPOW (N=40),50,14,28.0,17.47,41.67,399.6,2.4,66.31,130.48,7.243,0.0,70.0
+main,mujoco_main,"Deep-POMCP (Tree, N=20)",50,11,22.0,12.75,35.24,445.7,2.56,68.43,147.88,3.332,0.0,76.0
+main,mujoco_main,ET-DAG-Deep-POMCP (N=20),50,11,22.0,12.75,35.24,423.7,7.54,59.53,118.38,3.27,0.0,76.0
+main,mujoco_main,GS-DAG-POMCP (Ours),50,49,98.0,89.5,99.65,285.9,9.38,69.14,297.18,6.037,1.0,0.0

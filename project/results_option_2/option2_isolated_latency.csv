@@ -1,0 +1,8 @@
+policy,ticks_measured,mean_ms,median_ms,p95_ms,effective_hz
+Reactive A*,3100,0.678,0.526,1.136,1474.3
+Euclidean Voronoi + BS-PF,3185,1.09,0.627,4.334,917.7
+Geodesic Voronoi + BS-PF,2880,1.318,0.615,6.926,758.9
+Hierarchical MAPPO (CTDE),3313,1.309,0.65,5.691,764.1
+GeoCut-BS (Ours),3181,1.906,0.702,8.182,524.6
+GS-DAG-POMCP (Ours + MCTS N=20),3152,3.821,0.681,24.201,261.7
+POMCPOW (N=40),3507,13.2,0.524,137.976,75.8

@@ -1,0 +1,29 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mcnemar_p_raw,mcnemar_p_holm,wilcoxon_ttc_p_holm,ref_minus_pol_pp
+regimes,evader_geodesic,Reactive A*,125,75,60.0,51.24,68.17,354.0,123.1,0.32401,0.97203,0.96475,5.6
+regimes,evader_geodesic,Euclidean Voronoi + BS-PF,125,87,69.6,61.05,76.98,386.7,12.1,0.56817,1.0,1.0,-4.0
+regimes,evader_geodesic,Geodesic Voronoi + BS-PF,125,94,75.2,66.95,81.94,381.5,10.3,0.07295,0.29181,0.51121,-9.6
+regimes,evader_geodesic,POMCPOW (N=40),125,67,53.6,44.88,62.1,383.7,28.77,0.03999,0.19993,0.04172,12.0
+regimes,evader_geodesic,Hierarchical MAPPO (3-Seed),125,52,41.6,33.34,50.37,384.8,94.14,0.00013,0.00081,0.00042,24.0
+regimes,evader_geodesic,GeoCut-BS (Ours),125,82,65.6,56.92,73.35,371.7,37.75,1.0,1.0,1.0,0.0
+regimes,evader_geodesic,GS-DAG-POMCP (Ours + MCTS),125,83,66.4,57.74,74.08,379.0,46.14,1.0,1.0,1.0,-0.8
+regimes,evader_goal_seeking,Reactive A*,125,107,85.6,78.38,90.69,260.3,42.3,0.04139,0.16556,0.14533,8.0
+regimes,evader_goal_seeking,Euclidean Voronoi + BS-PF,125,108,86.4,79.3,91.33,378.9,13.7,0.04904,0.16556,0.0,7.2
+regimes,evader_goal_seeking,Geodesic Voronoi + BS-PF,125,111,88.8,82.08,93.21,333.7,10.99,0.17957,0.35913,0.00016,4.8
+regimes,evader_goal_seeking,POMCPOW (N=40),125,98,78.4,70.4,84.71,319.0,24.49,0.00031,0.00155,0.0,15.2
+regimes,evader_goal_seeking,Hierarchical MAPPO (3-Seed),125,82,65.6,56.92,73.35,281.7,53.72,0.0,0.0,0.0,28.0
+regimes,evader_goal_seeking,GeoCut-BS (Ours),125,117,93.6,87.88,96.72,255.3,21.98,1.0,1.0,1.0,0.0
+regimes,evader_goal_seeking,GS-DAG-POMCP (Ours + MCTS),125,113,90.4,83.97,94.42,273.5,19.38,0.34375,0.35913,0.0236,3.2
+regimes,evader_rl_adaptive,Reactive A*,125,122,97.6,93.18,99.18,305.0,24.21,0.25,0.5,0.13651,2.4
+regimes,evader_rl_adaptive,Euclidean Voronoi + BS-PF,125,120,96.0,90.98,98.28,337.4,5.75,0.0625,0.25,6e-05,4.0
+regimes,evader_rl_adaptive,Geodesic Voronoi + BS-PF,125,120,96.0,90.98,98.28,324.3,11.75,0.0625,0.25,0.00034,4.0
+regimes,evader_rl_adaptive,POMCPOW (N=40),125,116,92.8,86.88,96.17,352.1,20.82,0.00391,0.01953,0.0,7.2
+regimes,evader_rl_adaptive,Hierarchical MAPPO (3-Seed),125,91,72.8,64.41,79.83,375.7,82.89,0.0,0.0,0.0,27.2
+regimes,evader_rl_adaptive,GeoCut-BS (Ours),125,125,100.0,97.02,100.0,294.8,8.46,1.0,1.0,1.0,0.0
+regimes,evader_rl_adaptive,GS-DAG-POMCP (Ours + MCTS),125,124,99.2,95.61,99.86,299.7,11.11,1.0,1.0,0.31987,0.8
+regimes,evader_stealth,Reactive A*,125,94,75.2,66.95,81.94,332.9,67.69,0.01667,0.0667,0.02281,12.0
+regimes,evader_stealth,Euclidean Voronoi + BS-PF,125,108,86.4,79.3,91.33,363.4,7.74,1.0,1.0,0.83414,0.8
+regimes,evader_stealth,Geodesic Voronoi + BS-PF,125,112,89.6,83.02,93.82,352.6,5.05,0.69004,1.0,0.83414,-2.4
+regimes,evader_stealth,POMCPOW (N=40),125,85,68.0,59.39,75.54,364.2,19.38,0.0012,0.00598,0.00344,19.2
+regimes,evader_stealth,Hierarchical MAPPO (3-Seed),125,78,62.4,53.66,70.4,422.4,77.94,1e-05,6e-05,0.0,24.8
+regimes,evader_stealth,GeoCut-BS (Ours),125,109,87.2,80.22,91.97,347.7,20.38,1.0,1.0,1.0,0.0
+regimes,evader_stealth,GS-DAG-POMCP (Ours + MCTS),125,107,85.6,78.38,90.69,356.7,25.28,0.77441,1.0,0.83414,1.6

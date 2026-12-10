@@ -1,0 +1,9 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mcnemar_p_raw,mcnemar_p_holm,wilcoxon_ttc_p_holm,ref_minus_pol_pp
+highpower,highpower_goal_seeking,Euclidean Voronoi + BS-PF,500,440,88.0,84.86,90.56,329.0,7.5,0.18822,0.22932,0.0,2.4
+highpower,highpower_goal_seeking,Geodesic Voronoi + BS-PF,500,437,87.4,84.2,90.03,303.6,7.48,0.11466,0.22932,0.0,3.0
+highpower,highpower_goal_seeking,Hierarchical MAPPO (3-Seed),500,313,62.6,58.28,66.73,309.9,64.76,0.0,0.0,0.0,27.8
+highpower,highpower_goal_seeking,GeoCut-BS (Ours),500,452,90.4,87.5,92.68,265.3,21.92,1.0,1.0,1.0,0.0
+highpower,highpower_rl_adaptive,Euclidean Voronoi + BS-PF,500,492,98.4,96.87,99.19,323.1,9.01,0.03906,0.03906,0.0,1.4
+highpower,highpower_rl_adaptive,Geodesic Voronoi + BS-PF,500,481,96.2,94.14,97.55,325.7,8.64,4e-05,8e-05,0.0,3.6
+highpower,highpower_rl_adaptive,Hierarchical MAPPO (3-Seed),500,351,70.2,66.05,74.04,383.7,101.02,0.0,0.0,0.0,29.6
+highpower,highpower_rl_adaptive,GeoCut-BS (Ours),500,499,99.8,98.88,99.96,287.2,7.95,1.0,1.0,1.0,0.0

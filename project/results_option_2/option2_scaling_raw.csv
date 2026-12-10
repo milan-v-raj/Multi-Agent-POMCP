@@ -1,0 +1,1601 @@
+suite,condition,policy,preset,episode,seed,captured,ttc,overlap_steps
+scaling,n3_geodesic,Reactive A*,dense_maze,6,20426,1,206,0
+scaling,n3_geodesic,Reactive A*,dense_maze,0,20000,1,255,0
+scaling,n3_geodesic,Reactive A*,dense_maze,7,20497,1,292,38
+scaling,n3_geodesic,Reactive A*,dense_maze,5,20355,1,279,0
+scaling,n3_geodesic,Reactive A*,dense_maze,4,20284,1,337,30
+scaling,n3_geodesic,Reactive A*,dense_maze,2,20142,1,347,51
+scaling,n3_geodesic,Reactive A*,dense_maze,8,20568,1,223,0
+scaling,n3_geodesic,Reactive A*,dense_maze,1,20071,1,493,82
+scaling,n3_geodesic,Reactive A*,dense_maze,3,20213,1,498,84
+scaling,n3_geodesic,Reactive A*,dense_maze,13,20923,1,267,0
+scaling,n3_geodesic,Reactive A*,dense_maze,14,20994,1,201,0
+scaling,n3_geodesic,Reactive A*,dense_maze,9,20639,1,427,24
+scaling,n3_geodesic,Reactive A*,dense_maze,12,20852,1,441,91
+scaling,n3_geodesic,Reactive A*,dense_maze,15,21065,1,236,0
+scaling,n3_geodesic,Reactive A*,dense_maze,11,20781,1,571,203
+scaling,n3_geodesic,Reactive A*,dense_maze,10,20710,0,800,671
+scaling,n3_geodesic,Reactive A*,dense_maze,19,21349,1,241,119
+scaling,n3_geodesic,Reactive A*,dense_maze,18,21278,1,328,9
+scaling,n3_geodesic,Reactive A*,dense_maze,20,21420,1,314,14
+scaling,n3_geodesic,Reactive A*,dense_maze,16,21136,1,595,322
+scaling,n3_geodesic,Reactive A*,figure_8,2,40142,1,160,0
+scaling,n3_geodesic,Reactive A*,figure_8,0,40000,1,326,125
+scaling,n3_geodesic,Reactive A*,dense_maze,22,21562,1,292,0
+scaling,n3_geodesic,Reactive A*,dense_maze,17,21207,0,800,488
+scaling,n3_geodesic,Reactive A*,figure_8,1,40071,1,361,0
+scaling,n3_geodesic,Reactive A*,dense_maze,23,21633,1,393,51
+scaling,n3_geodesic,Reactive A*,figure_8,3,40213,1,161,19
+scaling,n3_geodesic,Reactive A*,dense_maze,21,21491,0,800,123
+scaling,n3_geodesic,Reactive A*,figure_8,4,40284,1,174,0
+scaling,n3_geodesic,Reactive A*,figure_8,5,40355,1,248,62
+scaling,n3_geodesic,Reactive A*,figure_8,8,40568,1,145,0
+scaling,n3_geodesic,Reactive A*,figure_8,10,40710,1,237,54
+scaling,n3_geodesic,Reactive A*,figure_8,7,40497,1,328,56
+scaling,n3_geodesic,Reactive A*,dense_maze,24,21704,0,800,309
+scaling,n3_geodesic,Reactive A*,figure_8,12,40852,1,369,69
+scaling,n3_geodesic,Reactive A*,figure_8,6,40426,1,580,147
+scaling,n3_geodesic,Reactive A*,figure_8,18,41278,1,173,3
+scaling,n3_geodesic,Reactive A*,figure_8,9,40639,1,681,112
+scaling,n3_geodesic,Reactive A*,figure_8,11,40781,1,721,277
+scaling,n3_geodesic,Reactive A*,figure_8,13,40923,0,800,598
+scaling,n3_geodesic,Reactive A*,figure_8,14,40994,0,800,315
+scaling,n3_geodesic,Reactive A*,figure_8,19,41349,1,186,62
+scaling,n3_geodesic,Reactive A*,figure_8,15,41065,1,630,60
+scaling,n3_geodesic,Reactive A*,figure_8,16,41136,0,800,649
+scaling,n3_geodesic,Reactive A*,figure_8,20,41420,1,263,60
+scaling,n3_geodesic,Reactive A*,figure_8,21,41491,1,221,70
+scaling,n3_geodesic,Reactive A*,figure_8,22,41562,1,274,122
+scaling,n3_geodesic,Reactive A*,figure_8,17,41207,0,800,345
+scaling,n3_geodesic,Reactive A*,procedural_clutter,1,50071,1,329,186
+scaling,n3_geodesic,Reactive A*,procedural_clutter,3,50213,1,245,123
+scaling,n3_geodesic,Reactive A*,figure_8,23,41633,0,800,508
+scaling,n3_geodesic,Reactive A*,procedural_clutter,0,50000,1,415,217
+scaling,n3_geodesic,Reactive A*,procedural_clutter,5,50355,1,280,11
+scaling,n3_geodesic,Reactive A*,figure_8,24,41704,0,800,398
+scaling,n3_geodesic,Reactive A*,procedural_clutter,8,50568,1,253,24
+scaling,n3_geodesic,Reactive A*,procedural_clutter,11,50781,1,210,13
+scaling,n3_geodesic,Reactive A*,procedural_clutter,2,50142,0,800,388
+scaling,n3_geodesic,Reactive A*,procedural_clutter,10,50710,1,423,182
+scaling,n3_geodesic,Reactive A*,procedural_clutter,13,50923,1,141,0
+scaling,n3_geodesic,Reactive A*,procedural_clutter,6,50426,0,800,590
+scaling,n3_geodesic,Reactive A*,procedural_clutter,4,50284,0,800,427
+scaling,n3_geodesic,Reactive A*,procedural_clutter,7,50497,0,800,520
+scaling,n3_geodesic,Reactive A*,procedural_clutter,14,50994,1,349,23
+scaling,n3_geodesic,Reactive A*,procedural_clutter,18,51278,1,153,0
+scaling,n3_geodesic,Reactive A*,procedural_clutter,15,51065,1,307,90
+scaling,n3_geodesic,Reactive A*,procedural_clutter,19,51349,1,207,0
+scaling,n3_geodesic,Reactive A*,procedural_clutter,9,50639,0,800,358
+scaling,n3_geodesic,Reactive A*,procedural_clutter,17,51207,1,292,98
+scaling,n3_geodesic,Reactive A*,procedural_clutter,12,50852,0,800,582
+scaling,n3_geodesic,Reactive A*,procedural_clutter,21,51491,1,173,0
+scaling,n3_geodesic,Reactive A*,procedural_clutter,16,51136,1,477,214
+scaling,n3_geodesic,Reactive A*,u_trap,0,10000,1,166,0
+scaling,n3_geodesic,Reactive A*,procedural_clutter,24,51704,1,163,0
+scaling,n3_geodesic,Reactive A*,u_trap,3,10213,1,214,82
+scaling,n3_geodesic,Reactive A*,procedural_clutter,22,51562,1,488,225
+scaling,n3_geodesic,Reactive A*,procedural_clutter,20,51420,1,620,0
+scaling,n3_geodesic,Reactive A*,u_trap,6,10426,1,174,29
+scaling,n3_geodesic,Reactive A*,u_trap,7,10497,1,243,51
+scaling,n3_geodesic,Reactive A*,u_trap,8,10568,1,231,29
+scaling,n3_geodesic,Reactive A*,u_trap,1,10071,0,800,599
+scaling,n3_geodesic,Reactive A*,u_trap,9,10639,1,160,0
+scaling,n3_geodesic,Reactive A*,u_trap,2,10142,0,800,582
+scaling,n3_geodesic,Reactive A*,procedural_clutter,23,51633,0,800,476
+scaling,n3_geodesic,Reactive A*,u_trap,5,10355,0,800,599
+scaling,n3_geodesic,Reactive A*,u_trap,10,10710,1,149,0
+scaling,n3_geodesic,Reactive A*,u_trap,4,10284,0,800,598
+scaling,n3_geodesic,Reactive A*,u_trap,13,10923,1,156,10
+scaling,n3_geodesic,Reactive A*,u_trap,16,11136,1,124,0
+scaling,n3_geodesic,Reactive A*,u_trap,12,10852,1,274,106
+scaling,n3_geodesic,Reactive A*,u_trap,15,11065,1,247,60
+scaling,n3_geodesic,Reactive A*,u_trap,17,11207,1,192,0
+scaling,n3_geodesic,Reactive A*,u_trap,19,11349,1,173,0
+scaling,n3_geodesic,Reactive A*,u_trap,20,11420,1,243,35
+scaling,n3_geodesic,Reactive A*,u_trap,21,11491,1,147,14
+scaling,n3_geodesic,Reactive A*,u_trap,24,11704,1,181,0
+scaling,n3_geodesic,Reactive A*,u_trap,23,11633,1,195,0
+scaling,n3_geodesic,Reactive A*,u_trap,14,10994,0,800,648
+scaling,n3_geodesic,Reactive A*,u_trap,11,10781,0,800,415
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,233,0
+scaling,n3_geodesic,Reactive A*,u_trap,18,11278,0,800,403
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,2,20142,1,333,0
+scaling,n3_geodesic,Reactive A*,u_trap,22,11562,0,800,499
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,6,20426,1,263,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,4,20284,1,279,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,5,20355,1,382,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,7,20497,1,327,22
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,8,20568,1,272,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,11,20781,1,208,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,10,20710,1,440,294
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,12,20852,1,337,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,3,20213,0,800,156
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,1,20071,0,800,471
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,13,20923,1,274,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,17,21207,1,216,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,16,21136,1,288,40
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,19,21349,1,261,73
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,14,20994,1,520,18
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,9,20639,0,800,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,20,21420,1,375,49
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,24,21704,1,285,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,215,125
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,21,21491,1,426,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,2,40142,1,162,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,3,40213,1,179,19
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,4,40284,1,161,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,1,40071,1,430,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,22,21562,1,385,187
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,8,40568,1,178,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,6,40426,1,262,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,15,21065,1,787,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,18,21278,1,782,224
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,5,40355,1,503,62
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,10,40710,1,299,54
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,12,40852,1,234,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,7,40497,1,379,73
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,dense_maze,23,21633,1,660,22
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,18,41278,1,173,3
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,19,41349,1,174,62
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,14,40994,0,800,315
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,15,41065,1,470,38
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,13,40923,1,622,88
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,20,41420,1,188,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,16,41136,1,452,178
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,21,41491,1,220,70
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,11,40781,1,709,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,17,41207,1,721,242
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,22,41562,1,226,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,3,50213,1,245,123
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,23,41633,0,800,508
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,2,50142,1,266,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,0,50000,1,381,75
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,5,50355,1,233,3
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,6,50426,1,214,20
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,8,50568,1,204,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,1,50071,0,800,244
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,11,50781,1,210,13
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,10,50710,1,487,215
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,13,50923,1,211,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,9,50639,1,392,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,24,41704,0,800,102
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,7,50497,1,730,215
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,16,51136,1,170,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,18,51278,1,164,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,15,51065,1,347,56
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,19,51349,1,207,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,12,50852,1,645,128
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,14,50994,1,750,71
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,23,51633,1,196,19
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,22,51562,1,313,16
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,24,51704,1,163,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,figure_8,9,40639,0,800,225
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,2,10142,1,187,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,0,10000,1,321,95
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,4,50284,0,800,137
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,21,51491,1,583,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,17,51207,0,800,108
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,3,10213,1,221,83
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,5,10355,1,185,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,6,10426,1,174,26
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,7,10497,1,151,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,procedural_clutter,20,51420,1,676,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,8,10568,1,258,29
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,10,10710,1,149,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,11,10781,1,165,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,9,10639,1,284,59
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,16,11136,1,119,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,14,10994,1,129,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,4,10284,1,423,50
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,17,11207,1,188,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,19,11349,1,287,41
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,13,10923,1,573,47
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,15,11065,1,617,66
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,12,10852,1,682,157
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,24,11704,1,197,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,18,11278,1,521,72
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,22,11562,1,450,116
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,23,11633,1,469,33
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,340,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,21,11491,1,576,90
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,20,11420,0,800,347
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,2,20142,1,291,0
+scaling,n3_geodesic,Euclidean Voronoi + BS-PF,u_trap,1,10071,0,800,184
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,6,20426,1,222,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,7,20497,1,292,38
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,8,20568,1,272,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,3,20213,1,444,40
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,5,20355,1,323,2
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,4,20284,1,417,110
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,1,20071,1,735,318
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,11,20781,1,208,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,13,20923,1,269,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,12,20852,1,351,10
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,15,21065,1,236,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,9,20639,1,474,14
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,17,21207,1,203,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,10,20710,1,589,354
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,16,21136,1,333,40
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,21,21491,1,262,1
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,19,21349,1,284,104
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,20,21420,1,520,220
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,18,21278,1,323,9
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,24,21704,1,285,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,264,125
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,2,40142,1,162,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,3,40213,1,174,19
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,22,21562,1,345,4
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,14,20994,1,609,165
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,4,40284,1,162,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,1,40071,1,382,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,6,40426,1,282,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,8,40568,1,391,61
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,dense_maze,23,21633,1,618,185
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,10,40710,1,395,54
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,11,40781,1,309,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,12,40852,1,234,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,5,40355,1,544,62
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,18,41278,1,173,3
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,13,40923,1,305,84
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,19,41349,1,183,62
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,14,40994,0,800,315
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,9,40639,1,581,19
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,20,41420,1,283,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,15,41065,1,619,46
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,7,40497,0,800,80
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,16,41136,1,626,215
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,21,41491,1,395,70
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,17,41207,0,800,208
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,23,41633,0,800,508
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,1,50071,1,358,199
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,3,50213,1,245,123
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,22,41562,1,570,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,5,50355,1,225,5
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,6,50426,1,187,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,0,50000,1,404,87
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,8,50568,1,272,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,11,50781,1,210,13
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,figure_8,24,41704,1,634,70
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,13,50923,1,170,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,7,50497,1,590,295
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,4,50284,0,800,152
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,9,50639,1,445,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,15,51065,1,221,5
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,16,51136,1,186,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,2,50142,1,780,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,14,50994,1,354,23
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,17,51207,1,301,98
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,21,51491,1,174,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,18,51278,1,204,8
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,10,50710,0,800,376
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,19,51349,1,348,8
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,24,51704,1,163,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,170,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,12,50852,1,646,90
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,23,51633,1,217,19
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,1,10071,1,227,18
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,6,10426,1,174,26
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,3,10213,1,221,85
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,7,10497,1,151,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,22,51562,1,626,68
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,11,10781,1,170,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,8,10568,1,257,29
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,2,10142,1,448,71
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,9,10639,1,259,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,5,10355,1,422,68
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,14,10994,1,138,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,procedural_clutter,20,51420,0,800,238
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,10,10710,1,360,177
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,15,11065,1,196,6
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,17,11207,1,188,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,19,11349,1,167,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,4,10284,1,639,227
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,13,10923,1,356,145
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,20,11420,1,238,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,16,11136,1,335,207
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,24,11704,1,185,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,23,11633,1,182,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,18,11278,1,385,16
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,12,10852,1,598,171
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,3,20213,1,264,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,0,20000,1,344,19
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,21,11491,1,375,86
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,2,20142,1,360,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,1,20071,1,450,163
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,6,20426,1,206,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,5,20355,1,306,38
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,4,20284,1,393,95
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,8,20568,1,289,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,9,20639,1,239,34
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,11,20781,1,206,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,10,20710,1,335,174
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,13,20923,1,247,7
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,12,20852,1,343,13
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,7,20497,1,512,162
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,14,20994,1,206,0
+scaling,n3_geodesic,Geodesic Voronoi + BS-PF,u_trap,22,11562,0,800,250
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,20,21420,1,240,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,21,21491,1,245,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,16,21136,1,429,160
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,15,21065,1,476,24
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,19,21349,1,443,124
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,23,21633,1,204,0
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,22,21562,1,294,22
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,24,21704,1,258,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,1,40071,1,209,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,2,40142,1,165,4
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,3,40213,1,167,19
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,5,40355,1,247,62
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,6,40426,1,158,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,8,40568,1,143,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,10,40710,1,199,54
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,12,40852,1,204,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,7,40497,1,365,176
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,17,21207,0,800,406
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,9,40639,1,382,100
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,11,40781,1,340,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,14,40994,0,800,315
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,18,41278,1,173,3
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,0,40000,0,800,369
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,19,41349,1,224,62
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,20,41420,1,164,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,22,41562,1,144,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,16,41136,1,723,186
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,21,41491,1,353,70
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,13,40923,0,800,470
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,23,41633,0,800,508
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,17,41207,0,800,331
+scaling,n3_geodesic,GeoCut-BS (Ours),dense_maze,18,21278,0,800,581
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,0,50000,1,285,86
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,2,50142,1,199,11
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,3,50213,1,226,107
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,4,40284,0,800,257
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,4,50284,1,190,78
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,5,50355,1,280,11
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,6,50426,1,252,3
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,8,50568,1,235,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,15,41065,0,800,182
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,11,50781,1,210,13
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,10,50710,1,428,176
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,13,50923,1,106,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,1,50071,0,800,179
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,16,51136,1,149,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,15,51065,1,220,9
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,14,50994,1,344,3
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,17,51207,1,205,12
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,18,51278,1,155,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,20,51420,1,133,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,19,51349,1,207,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,24,51704,1,170,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,23,51633,1,196,17
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,21,51491,1,238,64
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,12,50852,1,518,285
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,0,10000,1,164,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,9,50639,1,736,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,2,10142,1,180,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,3,10213,1,213,82
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,1,10071,1,250,10
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,6,10426,1,174,29
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,5,10355,1,199,0
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,7,50497,0,800,528
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,10,10710,1,149,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,8,10568,1,284,47
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,9,10639,1,164,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,13,10923,1,155,0
+scaling,n3_geodesic,GeoCut-BS (Ours),figure_8,24,41704,0,800,325
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,14,10994,1,168,34
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,12,10852,1,274,106
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,4,10284,1,408,219
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,17,11207,1,179,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,19,11349,1,170,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,15,11065,1,245,58
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,21,11491,1,144,14
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,11,10781,1,478,113
+scaling,n3_geodesic,GeoCut-BS (Ours),procedural_clutter,22,51562,0,800,127
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,22,11562,1,298,189
+scaling,n3_goal_seeking,Reactive A*,dense_maze,0,20000,1,186,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,1,20071,1,277,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,24,11704,1,181,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,2,20142,1,201,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,3,20213,1,124,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,5,20355,1,92,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,23,11633,1,227,9
+scaling,n3_goal_seeking,Reactive A*,dense_maze,4,20284,1,215,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,8,20568,1,114,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,6,20426,1,333,47
+scaling,n3_goal_seeking,Reactive A*,dense_maze,10,20710,1,136,92
+scaling,n3_goal_seeking,Reactive A*,dense_maze,11,20781,1,212,7
+scaling,n3_goal_seeking,Reactive A*,dense_maze,12,20852,1,304,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,13,20923,1,95,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,9,20639,1,520,269
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,20,11420,1,492,263
+scaling,n3_goal_seeking,Reactive A*,dense_maze,7,20497,0,800,511
+scaling,n3_goal_seeking,Reactive A*,dense_maze,16,21136,1,183,74
+scaling,n3_goal_seeking,Reactive A*,dense_maze,18,21278,1,126,9
+scaling,n3_goal_seeking,Reactive A*,dense_maze,19,21349,1,114,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,20,21420,1,126,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,14,20994,1,418,116
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,18,11278,1,607,204
+scaling,n3_goal_seeking,Reactive A*,dense_maze,17,21207,1,460,231
+scaling,n3_goal_seeking,Reactive A*,dense_maze,23,21633,1,218,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,15,21065,0,800,617
+scaling,n3_goal_seeking,Reactive A*,figure_8,1,40071,1,126,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,2,40142,1,92,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,21,21491,1,537,113
+scaling,n3_goal_seeking,Reactive A*,dense_maze,24,21704,1,259,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,3,40213,1,103,19
+scaling,n3_goal_seeking,Reactive A*,figure_8,0,40000,1,296,258
+scaling,n3_goal_seeking,Reactive A*,figure_8,4,40284,1,95,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,5,40355,1,160,81
+scaling,n3_goal_seeking,Reactive A*,figure_8,6,40426,1,81,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,8,40568,1,130,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,11,40781,1,112,0
+scaling,n3_goal_seeking,Reactive A*,dense_maze,22,21562,1,534,217
+scaling,n3_goal_seeking,Reactive A*,figure_8,9,40639,1,286,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,7,40497,1,392,198
+scaling,n3_goal_seeking,Reactive A*,figure_8,12,40852,1,342,20
+scaling,n3_goal_seeking,Reactive A*,figure_8,14,40994,1,213,159
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,7,10497,0,800,232
+scaling,n3_goal_seeking,Reactive A*,figure_8,16,41136,1,227,164
+scaling,n3_goal_seeking,Reactive A*,figure_8,15,41065,1,279,38
+scaling,n3_goal_seeking,Reactive A*,figure_8,19,41349,1,148,62
+scaling,n3_goal_seeking,Reactive A*,figure_8,20,41420,1,142,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,21,41491,1,141,70
+scaling,n3_goal_seeking,Reactive A*,figure_8,18,41278,1,347,3
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,0,50000,1,98,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,10,40710,0,800,236
+scaling,n3_goal_seeking,Reactive A*,figure_8,23,41633,1,137,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,22,41562,1,267,0
+scaling,n3_goal_seeking,Reactive A*,figure_8,13,40923,0,800,185
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,2,50142,1,241,4
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,5,50355,1,109,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,6,50426,1,80,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,7,50497,1,183,75
+scaling,n3_goal_seeking,Reactive A*,figure_8,17,41207,0,800,565
+scaling,n3_goal_seeking,Reactive A*,figure_8,24,41704,0,800,549
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,1,50071,1,515,385
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,11,50781,1,151,13
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,10,50710,1,254,164
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,8,50568,1,241,16
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,9,50639,1,318,230
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,12,50852,1,175,9
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,13,50923,1,138,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,3,50213,1,640,186
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,16,51136,1,84,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,4,50284,0,800,497
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,15,51065,1,182,5
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,18,51278,1,140,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,23,51633,1,86,19
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,22,51562,1,172,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,19,51349,1,332,87
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,24,51704,1,122,18
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,20,51420,1,289,23
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,21,51491,1,278,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,2,10142,1,119,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,0,10000,1,144,0
+scaling,n3_geodesic,GeoCut-BS (Ours),u_trap,16,11136,0,800,474
+scaling,n3_goal_seeking,Reactive A*,u_trap,4,10284,1,122,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,5,10355,1,106,0
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,14,50994,0,800,72
+scaling,n3_goal_seeking,Reactive A*,u_trap,9,10639,1,157,7
+scaling,n3_goal_seeking,Reactive A*,u_trap,8,10568,1,225,29
+scaling,n3_goal_seeking,Reactive A*,procedural_clutter,17,51207,1,632,153
+scaling,n3_goal_seeking,Reactive A*,u_trap,7,10497,1,228,50
+scaling,n3_goal_seeking,Reactive A*,u_trap,11,10781,1,110,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,12,10852,1,115,78
+scaling,n3_goal_seeking,Reactive A*,u_trap,10,10710,1,195,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,14,10994,1,119,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,16,11136,1,126,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,3,10213,1,517,366
+scaling,n3_goal_seeking,Reactive A*,u_trap,20,11420,1,159,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,18,11278,1,303,102
+scaling,n3_goal_seeking,Reactive A*,u_trap,15,11065,1,360,64
+scaling,n3_goal_seeking,Reactive A*,u_trap,1,10071,0,800,475
+scaling,n3_goal_seeking,Reactive A*,u_trap,19,11349,1,256,36
+scaling,n3_goal_seeking,Reactive A*,u_trap,6,10426,0,800,615
+scaling,n3_goal_seeking,Reactive A*,u_trap,23,11633,1,105,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,185,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,24,11704,1,205,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,3,20213,1,125,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,1,20071,1,319,16
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,4,20284,1,205,0
+scaling,n3_goal_seeking,Reactive A*,u_trap,17,11207,0,800,417
+scaling,n3_goal_seeking,Reactive A*,u_trap,13,10923,0,800,254
+scaling,n3_goal_seeking,Reactive A*,u_trap,22,11562,0,800,545
+scaling,n3_goal_seeking,Reactive A*,u_trap,21,11491,0,800,657
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,6,20426,1,367,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,5,20355,1,360,81
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,11,20781,1,145,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,13,20923,1,97,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,12,20852,1,341,20
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,15,21065,1,157,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,7,20497,1,366,33
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,2,20142,0,800,92
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,18,21278,1,200,9
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,9,20639,1,485,15
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,19,21349,1,156,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,16,21136,1,286,30
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,14,20994,1,468,16
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,10,20710,1,591,407
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,8,20568,0,800,419
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,20,21420,1,229,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,1,40071,1,126,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,24,21704,1,256,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,23,21633,1,239,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,251,39
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,2,40142,1,92,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,3,40213,1,104,19
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,6,40426,1,74,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,4,40284,1,183,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,9,40639,1,122,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,21,21491,1,437,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,7,40497,1,196,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,8,40568,1,194,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,13,40923,1,183,94
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,5,40355,1,417,80
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,14,40994,1,371,196
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,15,41065,1,251,38
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,22,21562,1,733,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,16,41136,1,208,163
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,11,40781,1,588,34
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,12,40852,1,434,6
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,18,41278,1,217,3
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,20,41420,1,142,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,10,40710,1,281,54
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,21,41491,1,137,70
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,19,41349,1,214,63
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,0,50000,1,103,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,2,50142,1,154,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,1,50071,1,346,189
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,22,41562,1,396,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,4,50284,1,273,19
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,24,41704,0,800,549
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,23,41633,1,443,41
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,5,50355,1,110,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,17,41207,1,641,285
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,9,50639,1,67,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,17,21207,0,800,72
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,6,50426,1,276,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,12,50852,1,204,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,13,50923,1,124,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,3,50213,1,552,123
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,16,51136,1,83,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,7,50497,1,490,313
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,15,51065,1,177,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,11,50781,1,514,200
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,18,51278,1,169,16
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,10,50710,1,483,115
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,17,51207,1,253,98
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,20,51420,1,188,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,24,51704,1,110,3
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,22,51562,1,180,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,21,51491,1,208,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,23,51633,1,199,19
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,14,50994,1,500,85
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,0,10000,1,177,2
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,2,10142,1,119,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,4,10284,1,122,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,3,10213,1,204,163
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,7,10497,1,204,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,5,10355,1,234,7
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,6,10426,1,200,49
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,8,10568,1,221,29
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,12,10852,1,115,89
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,11,10781,1,110,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,9,10639,1,253,35
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,16,11136,1,80,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,14,10994,1,135,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,8,50568,1,796,263
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,19,51349,1,626,117
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,15,11065,1,192,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,17,11207,1,204,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,10,10710,1,448,89
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,18,11278,1,198,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,1,10071,0,800,459
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,13,10923,1,331,10
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,21,11491,1,169,22
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,20,11420,1,183,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,23,11633,1,105,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,19,11349,1,286,0
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,24,11704,1,232,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,3,20213,1,127,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,282,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,5,20355,1,102,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,1,20071,1,282,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,2,20142,1,317,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,8,20568,1,111,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,4,20284,1,317,17
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,7,20497,1,336,70
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,13,20923,1,97,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,11,20781,1,271,23
+scaling,n3_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,22,11562,1,517,280
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,6,20426,1,309,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,10,20710,1,286,211
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,12,20852,1,451,18
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,15,21065,1,165,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,18,21278,1,130,9
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,19,21349,1,154,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,16,21136,1,257,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,14,20994,1,320,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,9,20639,1,395,51
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,21,21491,1,250,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,20,21420,1,175,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,23,21633,1,192,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,1,40071,1,126,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,2,40142,1,92,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,4,40284,1,95,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,3,40213,1,104,19
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,24,21704,1,245,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,22,21562,1,315,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,8,40568,1,78,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,11,40781,1,112,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,7,40497,1,283,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,9,40639,1,241,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,17,21207,1,522,74
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,10,40710,1,308,54
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,6,40426,1,477,43
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,13,40923,1,217,118
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,14,40994,1,253,170
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,12,40852,1,247,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,15,41065,1,303,38
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,5,40355,1,623,114
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,16,41136,1,255,164
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,20,41420,1,142,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,18,41278,1,222,3
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,19,41349,1,212,68
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,0,50000,1,103,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,17,41207,1,527,227
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,21,41491,1,320,70
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,23,41633,1,274,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,24,41704,0,800,549
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,5,50355,1,110,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,22,41562,1,304,4
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,1,50071,1,394,236
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,2,50142,1,320,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,8,50568,1,166,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,7,50497,1,287,179
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,4,50284,1,337,19
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,3,50213,1,427,123
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,6,50426,1,322,9
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,13,50923,1,134,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,10,50710,1,298,118
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,0,40000,0,800,39
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,16,51136,1,83,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,11,50781,1,253,13
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,12,50852,1,247,10
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,15,51065,1,182,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,21,51491,1,130,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,17,51207,1,253,98
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,24,51704,1,114,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,20,51420,1,244,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,22,51562,1,180,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,14,50994,1,413,32
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,23,51633,1,181,19
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,2,10142,1,119,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,9,50639,0,800,162
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,4,10284,1,122,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,320,49
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,3,10213,1,338,208
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,7,10497,1,204,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,19,51349,1,666,21
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,18,51278,1,726,149
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,6,10426,1,301,54
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,8,10568,1,216,29
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,9,10639,1,150,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,12,10852,1,115,91
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,11,10781,1,124,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,16,11136,1,80,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,14,10994,1,137,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,10,10710,1,208,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,15,11065,1,191,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,1,10071,1,627,157
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,17,11207,1,201,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,20,11420,1,190,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,19,11349,1,182,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,13,10923,1,338,9
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,21,11491,1,170,18
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,18,11278,1,213,9
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,23,11633,1,105,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,5,10355,1,568,147
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,2,20142,1,201,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,3,20213,1,124,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,1,20071,1,298,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,5,20355,1,98,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,4,20284,1,219,26
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,24,11704,1,240,17
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,0,20000,1,223,19
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,8,20568,1,113,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,7,20497,1,274,87
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,12,20852,1,304,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,11,20781,1,207,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,6,20426,1,289,73
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,13,20923,1,204,0
+scaling,n3_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,22,11562,1,521,129
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,10,20710,1,295,174
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,16,21136,1,195,15
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,19,21349,1,114,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,18,21278,1,117,9
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,20,21420,1,126,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,14,20994,1,364,33
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,15,21065,1,559,202
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,23,21633,1,216,12
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,21,21491,1,394,42
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,9,20639,1,613,135
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,1,40071,1,126,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,3,40213,1,103,19
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,2,40142,1,92,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,24,21704,1,256,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,22,21562,1,285,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,4,40284,1,98,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,6,40426,1,81,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,5,40355,1,160,61
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,8,40568,1,130,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,9,40639,1,115,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,7,40497,1,158,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,11,40781,1,112,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,0,40000,1,456,417
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,14,40994,1,210,156
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,17,41207,1,193,97
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,16,41136,1,207,159
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,12,40852,1,246,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,15,41065,1,277,38
+scaling,n3_goal_seeking,GeoCut-BS (Ours),dense_maze,17,21207,0,800,162
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,20,41420,1,115,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,18,41278,1,185,3
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,19,41349,1,148,62
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,21,41491,1,142,70
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,23,41633,1,137,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,10,40710,1,382,54
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,0,50000,1,98,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,5,50355,1,109,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,22,41562,1,272,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,2,50142,1,261,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,24,41704,0,800,549
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,1,50071,1,320,181
+scaling,n3_goal_seeking,GeoCut-BS (Ours),figure_8,13,40923,1,420,130
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,6,50426,1,80,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,9,50639,1,85,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,7,50497,1,181,68
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,12,50852,1,91,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,4,50284,1,249,53
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,11,50781,1,149,13
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,16,51136,1,83,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,14,50994,1,176,5
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,13,50923,1,138,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,15,51065,1,180,41
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,17,51207,1,184,12
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,8,50568,1,296,41
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,18,51278,1,130,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,22,51562,1,120,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,21,51491,1,182,8
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,23,51633,1,101,17
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,24,51704,1,123,21
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,0,10000,1,144,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,2,10142,1,119,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,3,10213,1,155,114
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,1,10071,1,176,10
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,5,10355,1,107,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,3,50213,1,546,107
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,4,10284,1,183,3
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,10,50710,1,671,585
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,7,10497,1,236,27
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,6,10426,1,167,43
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,12,10852,1,115,77
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,8,10568,1,240,29
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,10,10710,1,200,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,9,10639,1,153,6
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,16,11136,1,78,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,11,10781,1,122,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,14,10994,1,120,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,18,11278,1,135,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,17,11207,1,203,1
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,20,11420,1,152,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,20,51420,1,545,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,22,11562,1,145,89
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,23,11633,1,103,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,19,11349,1,203,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,2,10158,1,202,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,3,10237,1,235,1
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,15,11065,1,535,167
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,21,11491,1,182,38
+scaling,fast1.20_geodesic,Reactive A*,u_trap,5,10395,1,234,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,1,10079,0,800,347
+scaling,fast1.20_geodesic,Reactive A*,u_trap,0,10000,0,800,147
+scaling,fast1.20_geodesic,Reactive A*,u_trap,7,10553,1,222,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,4,10316,0,800,625
+scaling,fast1.20_geodesic,Reactive A*,u_trap,6,10474,0,800,401
+scaling,fast1.20_geodesic,Reactive A*,u_trap,9,10711,1,228,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,10,10790,1,281,0
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,13,10923,0,800,309
+scaling,fast1.20_geodesic,Reactive A*,u_trap,8,10632,0,800,234
+scaling,fast1.20_geodesic,Reactive A*,u_trap,11,10869,0,800,392
+scaling,fast1.20_geodesic,Reactive A*,u_trap,13,11027,0,800,502
+scaling,n3_goal_seeking,GeoCut-BS (Ours),u_trap,24,11704,0,800,113
+scaling,fast1.20_geodesic,Reactive A*,u_trap,14,11106,0,800,424
+scaling,fast1.20_geodesic,Reactive A*,u_trap,15,11185,0,800,553
+scaling,fast1.20_geodesic,Reactive A*,u_trap,12,10948,0,800,594
+scaling,fast1.20_geodesic,Reactive A*,u_trap,18,11422,1,166,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,21,11659,1,121,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,19,11501,1,174,1
+scaling,fast1.20_geodesic,Reactive A*,u_trap,16,11264,0,800,544
+scaling,fast1.20_geodesic,Reactive A*,u_trap,22,11738,1,216,0
+scaling,fast1.20_geodesic,Reactive A*,u_trap,24,11896,1,205,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,1,20079,1,285,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,2,20158,1,336,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,0,20000,1,287,14
+scaling,n3_goal_seeking,GeoCut-BS (Ours),procedural_clutter,19,51349,0,800,401
+scaling,fast1.20_geodesic,Reactive A*,u_trap,17,11343,0,800,573
+scaling,fast1.20_geodesic,Reactive A*,u_trap,20,11580,0,800,355
+scaling,fast1.20_geodesic,Reactive A*,u_trap,23,11817,0,800,360
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,7,20553,1,235,29
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,5,20395,1,323,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,4,20316,1,351,27
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,3,20237,1,528,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,6,20474,1,401,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,12,20948,1,290,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,13,21027,1,231,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,9,20711,1,304,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,14,21106,1,241,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,11,20869,1,308,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,17,21343,1,124,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,15,21185,1,426,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,8,20632,0,800,384
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,10,20790,1,555,15
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,18,21422,1,386,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,16,21264,1,434,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,22,21738,1,229,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,24,21896,1,296,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,1,30079,1,375,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,20,21580,0,800,285
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,19,21501,0,800,230
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,3,30237,1,270,0
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,21,21659,0,800,143
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,0,30000,0,800,344
+scaling,fast1.20_geodesic,Reactive A*,dense_maze,23,21817,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,5,30395,1,360,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,6,30474,1,278,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,2,30158,0,800,160
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,4,30316,1,410,15
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,8,30632,1,415,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,9,30711,1,368,15
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,7,30553,1,602,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,12,30948,1,350,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,14,31106,1,272,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,16,31264,1,262,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,15,31185,1,401,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,18,31422,1,343,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,10,30790,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,19,31501,1,440,6
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,13,31027,0,800,260
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,11,30869,0,800,238
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,21,31659,1,272,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,20,31580,1,368,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,23,31817,1,254,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,2,40158,1,140,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,17,31343,0,800,110
+scaling,fast1.20_geodesic,Reactive A*,figure_8,1,40079,1,252,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,3,40237,1,281,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,5,40395,1,311,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,0,40000,0,800,514
+scaling,fast1.20_geodesic,Reactive A*,figure_8,8,40632,1,224,2
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,24,31896,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,bimodal_fork,22,31738,0,800,164
+scaling,fast1.20_geodesic,Reactive A*,figure_8,9,40711,1,417,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,6,40474,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,4,40316,0,800,237
+scaling,fast1.20_geodesic,Reactive A*,figure_8,10,40790,1,339,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,7,40553,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,13,41027,1,435,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,14,41106,1,330,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,16,41264,1,297,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,15,41185,1,509,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,17,41343,1,415,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,21,41659,1,191,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,11,40869,0,800,148
+scaling,fast1.20_geodesic,Reactive A*,figure_8,12,40948,0,800,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,18,41422,1,411,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,20,41580,1,286,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,22,41738,1,269,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,19,41501,1,679,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,4,10316,1,217,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,3,10237,1,300,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,23,41817,0,800,167
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,6,10474,1,210,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,7,10553,1,241,0
+scaling,fast1.20_geodesic,Reactive A*,figure_8,24,41896,0,800,85
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,8,10632,1,219,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,9,10711,1,284,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,12,10948,1,166,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,5,10395,1,554,123
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,0,10000,0,800,319
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,2,10158,0,800,25
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,15,11185,1,282,7
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,13,11027,1,565,101
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,14,11106,1,475,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,17,11343,1,364,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,19,11501,1,166,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,10,10790,0,800,192
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,21,11659,1,196,16
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,11,10869,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,23,11817,1,204,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,22,11738,1,198,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,16,11264,1,593,76
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,1,10079,0,800,6
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,24,11896,1,188,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,18,11422,1,548,165
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,1,20079,1,279,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,2,20158,1,338,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,299,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,4,20316,1,454,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,9,20711,1,300,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,7,20553,1,424,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,3,20237,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,10,20790,1,338,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,11,20869,1,308,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,5,20395,1,763,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,8,20632,1,615,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,13,21027,1,231,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,6,20474,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,17,21343,1,268,68
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,18,21422,1,386,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,12,20948,1,601,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,15,21185,1,541,28
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,19,21501,1,372,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,16,21264,1,645,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,u_trap,20,11580,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,24,21896,1,298,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,14,21106,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,22,21738,1,360,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,1,30079,1,379,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,3,30237,1,266,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,2,30158,1,402,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,23,21817,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,5,30395,1,365,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,21,21659,1,619,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,6,30474,1,282,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,dense_maze,20,21580,1,739,78
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,4,30316,1,461,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,9,30711,1,370,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,13,31027,1,258,6
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,11,30869,1,552,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,8,30632,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,7,30553,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,12,30948,1,618,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,16,31264,1,211,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,10,30790,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,18,31422,1,365,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,15,31185,1,597,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,19,31501,1,502,18
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,0,30000,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,23,31817,1,254,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,14,31106,1,541,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,17,31343,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,3,40237,1,279,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,24,31896,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,21,31659,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,22,31738,0,800,39
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,bimodal_fork,20,31580,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,5,40395,1,175,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,2,40158,1,714,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,8,40632,1,331,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,9,40711,1,433,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,0,40000,0,800,56
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,4,40316,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,7,40553,1,596,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,6,40474,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,14,41106,1,312,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,12,40948,1,440,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,15,41185,1,509,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,10,40790,0,800,88
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,11,40869,1,585,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,13,41027,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,1,40079,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,17,41343,1,468,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,16,41264,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,22,41738,1,334,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,23,41817,0,800,167
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,20,41580,0,800,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,19,41501,0,800,60
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,18,41422,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,3,10237,1,224,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,4,10316,1,217,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,1,10079,1,450,0
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,24,41896,0,800,6
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,5,10395,1,242,3
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,7,10553,1,250,23
+scaling,fast1.20_geodesic,Euclidean Voronoi + BS-PF,figure_8,21,41659,0,800,29
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,6,10474,1,521,57
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,585,18
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,2,10158,0,800,78
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,12,10948,1,166,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,9,10711,1,490,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,11,10869,1,426,48
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,17,11343,1,168,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,10,10790,1,601,23
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,13,11027,1,367,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,19,11501,1,176,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,8,10632,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,21,11659,1,121,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,15,11185,1,436,3
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,24,11896,1,194,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,1,20079,1,279,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,14,11106,1,718,13
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,22,11738,1,565,65
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,2,20158,1,458,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,18,11422,1,793,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,4,20316,1,327,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,16,11264,0,800,22
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,23,11817,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,5,20395,1,332,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,u_trap,20,11580,0,800,43
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,0,20000,0,800,6
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,3,20237,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,9,20711,1,301,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,11,20869,1,308,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,7,20553,1,410,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,12,20948,1,291,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,8,20632,1,550,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,13,21027,1,231,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,14,21106,1,247,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,17,21343,1,125,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,6,20474,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,15,21185,1,420,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,16,21264,1,435,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,18,21422,1,373,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,10,20790,1,613,12
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,19,21501,1,394,26
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,24,21896,1,259,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,22,21738,1,330,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,0,30000,1,357,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,23,21817,1,590,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,3,30237,1,269,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,4,30316,1,177,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,5,30395,1,360,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,21,21659,1,565,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,dense_maze,20,21580,0,800,140
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,6,30474,1,282,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,8,30632,1,415,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,10,30790,1,273,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,9,30711,1,351,2
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,7,30553,1,554,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,12,30948,1,348,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,13,31027,1,196,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,16,31264,1,269,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,1,30079,1,740,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,2,30158,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,15,31185,1,399,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,18,31422,1,348,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,14,31106,1,428,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,19,31501,1,431,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,23,31817,1,253,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,22,31738,1,282,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,17,31343,1,488,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,21,31659,1,431,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,11,30869,0,800,141
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,1,40079,1,250,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,20,31580,1,700,1
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,3,40237,1,219,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,5,40395,1,175,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,8,40632,1,198,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,2,40158,1,433,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,532,56
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,9,40711,1,416,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,bimodal_fork,24,31896,1,752,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,10,40790,1,366,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,6,40474,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,12,40948,1,373,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,14,41106,1,312,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,16,41264,1,251,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,15,41185,1,509,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,11,40869,1,646,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,7,40553,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,17,41343,1,384,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,20,41580,1,335,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,21,41659,1,223,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,23,41817,0,800,167
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,18,41422,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,22,41738,1,660,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,13,41027,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,1,10079,1,228,12
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,2,10158,1,202,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,19,41501,0,800,0
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,4,40316,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,4,10316,1,141,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,3,10237,1,255,13
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,5,10395,1,234,3
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,7,10553,1,222,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,9,10711,1,201,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,8,10632,1,279,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,0,10000,0,800,34
+scaling,fast1.20_geodesic,Geodesic Voronoi + BS-PF,figure_8,24,41896,0,800,222
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,6,10474,0,800,426
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,12,10948,1,669,21
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,10,10790,0,800,8
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,13,11027,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,19,11501,1,164,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,15,11185,0,800,110
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,21,11659,1,173,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,14,11106,0,800,45
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,11,10869,0,800,6
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,24,11896,1,236,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,1,20079,1,318,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,0,20000,1,360,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,17,11343,0,800,127
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,2,20158,1,337,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,16,11264,0,800,282
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,3,20237,1,433,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,5,20395,1,323,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,4,20316,1,341,16
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,20,11580,0,800,324
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,10,20790,1,197,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,6,20474,1,528,32
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,23,11817,1,702,141
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,9,20711,1,314,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,18,11422,0,800,63
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,8,20632,1,462,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,13,21027,1,231,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,12,20948,1,290,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,11,20869,1,308,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,7,20553,1,643,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,14,21106,1,241,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,17,21343,1,121,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,15,21185,1,377,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,16,21264,1,434,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,18,21422,1,395,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,22,21738,1,228,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,19,21501,1,374,5
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,23,21817,1,364,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),u_trap,22,11738,0,800,36
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,24,21896,1,252,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,20,21580,1,506,7
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,0,30000,1,317,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,1,30079,1,374,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,5,30395,1,382,5
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,6,30474,1,325,1
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,4,30316,1,281,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,8,30632,1,415,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,7,30553,1,561,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,9,30711,1,370,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,10,30790,1,273,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),dense_maze,21,21659,0,800,34
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,12,30948,1,350,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,16,31264,1,232,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,2,30158,0,800,136
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,15,31185,1,401,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,14,31106,1,331,21
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,18,31422,1,300,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,19,31501,1,427,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,20,31580,1,368,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,23,31817,1,254,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,3,30237,0,800,311
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,11,30869,0,800,455
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,2,40158,1,136,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,13,31027,0,800,440
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,3,40237,1,214,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,5,40395,1,152,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,22,31738,1,565,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,1,40079,1,596,177
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,8,40632,1,223,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,24,31896,0,800,84
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,17,31343,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,7,40553,1,531,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,6,40474,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),bimodal_fork,21,31659,0,800,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,9,40711,1,418,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,10,40790,1,339,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,12,40948,1,359,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,14,41106,1,309,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,16,41264,1,290,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,4,40316,0,800,70
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,15,41185,1,524,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,13,41027,1,452,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,11,40869,1,536,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,18,41422,1,341,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,20,41580,1,286,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,21,41659,1,213,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,1,10079,1,126,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,0,10000,1,211,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,22,41738,1,269,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,17,41343,1,409,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,3,10237,1,116,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,4,10316,1,117,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,2,10158,1,220,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,6,10474,1,130,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,8,10632,1,127,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,5,10395,1,254,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,9,10711,1,139,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,23,41817,0,800,167
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,0,40000,0,800,177
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,12,10948,1,92,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,10,10790,1,260,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,14,11106,1,113,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,13,11027,1,161,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,16,11264,1,103,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,17,11343,1,134,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,7,10553,1,667,385
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,18,11422,1,103,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,21,11659,1,100,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,15,11185,1,316,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,19,11501,1,215,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,23,11817,1,109,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,24,11896,1,145,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,11,10869,0,800,473
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,2,20158,1,145,15
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,19,41501,0,800,25
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,1,20079,1,232,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,0,20000,1,342,39
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,4,20316,1,334,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,3,20237,1,419,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,6,20474,1,352,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,7,20553,1,289,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,5,20395,1,343,0
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,22,11738,0,800,254
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,10,20790,1,190,5
+scaling,fast1.20_goal_seeking,Reactive A*,u_trap,20,11580,0,800,169
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,11,20869,1,223,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,8,20632,1,325,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,9,20711,1,270,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,12,20948,1,224,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,13,21027,1,111,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,17,21343,1,74,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,18,21422,1,207,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,15,21185,1,302,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,16,21264,1,317,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,14,21106,1,310,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,22,21738,1,83,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,23,21817,1,166,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,19,21501,1,380,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,24,21896,1,228,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,1,30079,1,275,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,21,21659,1,431,81
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,0,30000,1,325,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,5,30395,1,66,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,3,30237,1,286,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,6,30474,1,199,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,2,30158,1,413,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,4,30316,1,300,0
+scaling,fast1.20_goal_seeking,Reactive A*,dense_maze,20,21580,0,800,335
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,8,30632,1,390,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,9,30711,1,324,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,14,31106,1,74,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,12,30948,1,297,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,16,31264,1,168,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,7,30553,1,631,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,17,31343,1,340,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,10,30790,0,800,436
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,11,30869,0,800,284
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,19,31501,1,321,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,23,31817,1,63,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,13,31027,0,800,547
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,15,31185,0,800,109
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,0,40000,1,129,56
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,2,40158,1,101,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,18,31422,0,800,29
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,22,31738,1,502,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,24,31896,1,556,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,4,40316,1,120,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,5,40395,1,91,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,3,40237,1,284,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,20,31580,0,800,0
+scaling,fast1.20_goal_seeking,Reactive A*,bimodal_fork,21,31659,0,800,95
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,7,40553,1,383,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,8,40632,1,261,56
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,9,40711,1,378,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,1,40079,0,800,117
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,12,40948,1,257,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,13,41027,1,293,3
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,14,41106,1,245,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,16,41264,1,198,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,17,41343,1,171,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,6,40474,0,800,134
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,19,41501,1,151,0
+scaling,fast1.20_geodesic,GeoCut-BS (Ours),figure_8,24,41896,0,800,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,10,40790,0,800,34
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,21,41659,1,140,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,11,40869,0,800,160
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,18,41422,1,290,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,24,41896,1,85,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,1,10079,1,127,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,2,10158,1,210,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,4,10316,1,126,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,15,41185,0,800,158
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,6,10474,1,130,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,20,41580,0,800,231
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,5,10395,1,241,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,8,10632,1,132,0
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,22,41738,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,3,10237,1,440,5
+scaling,fast1.20_goal_seeking,Reactive A*,figure_8,23,41817,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,10,10790,1,192,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,13,11027,1,185,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,14,11106,1,239,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,9,10711,1,356,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,7,10553,1,581,284
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,15,11185,1,198,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,12,10948,1,275,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,16,11264,1,127,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,18,11422,1,103,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,0,10000,0,800,13
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,23,11817,1,237,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,19,11501,1,334,166
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,11,10869,1,685,51
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,17,11343,1,397,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,24,11896,1,209,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,1,20079,1,229,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,273,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,21,11659,1,452,9
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,4,20316,1,332,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,3,20237,1,386,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,2,20158,1,350,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,7,20553,1,293,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,5,20395,1,313,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,9,20711,1,270,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,8,20632,1,389,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,11,20869,1,226,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,13,21027,1,111,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,10,20790,1,178,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,22,11738,1,712,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,20,11580,0,800,31
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,12,20948,1,224,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,14,21106,1,278,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,15,21185,1,375,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,18,21422,1,349,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,16,21264,1,497,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,23,21817,1,166,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,17,21343,1,356,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,6,20474,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,22,21738,1,230,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,21,21659,1,241,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,1,30079,1,244,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,0,30000,1,299,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,24,21896,1,380,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,6,30474,1,199,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,4,30316,1,354,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,19,21501,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,3,30237,1,402,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,8,30632,1,390,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,5,30395,1,358,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,10,30790,1,326,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,9,30711,1,368,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,7,30553,1,546,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,11,30869,1,287,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,2,30158,1,698,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,13,31027,1,276,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,16,31264,1,260,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,14,31106,1,365,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,17,31343,1,339,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,19,31501,1,422,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,20,31580,1,311,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,15,31185,1,610,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,129,56
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,12,30948,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,18,31422,1,583,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,23,31817,1,324,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,22,31738,1,370,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,24,31896,1,295,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,21,31659,1,190,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,4,40316,1,120,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,2,40158,1,272,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,7,40553,1,399,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,6,40474,1,489,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,1,40079,1,446,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,9,40711,1,397,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,5,40395,1,491,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,10,40790,1,407,57
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,11,40869,1,427,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,13,41027,1,371,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,12,40948,1,513,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,14,41106,1,275,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,16,41264,1,220,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,19,41501,1,151,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,20,21580,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,21,41659,1,227,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,8,40632,0,800,78
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,23,41817,1,582,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,20,41580,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,1,10079,1,126,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,24,41896,1,532,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,3,10237,1,117,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,2,10158,1,255,17
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,4,10316,1,125,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,415,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,6,10474,1,130,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,8,10632,1,127,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,18,41422,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,5,10395,1,298,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,7,10553,1,272,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,9,10711,1,139,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,10,10790,1,193,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,3,40237,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,22,41738,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,14,11106,1,201,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,15,11185,1,201,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,12,10948,1,278,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,18,11422,1,103,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,17,41343,0,800,0
+scaling,fast1.20_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,15,41185,0,800,5
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,17,11343,1,357,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,11,10869,1,562,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,13,11027,1,593,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,21,11659,1,106,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,16,11264,1,658,52
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,2,20158,1,122,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,24,11896,1,151,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,203,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,23,11817,1,297,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,4,20316,1,330,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,1,20079,1,371,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,3,20237,1,392,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,20,11580,1,572,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,5,20395,1,321,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,7,20553,1,292,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,8,20632,1,326,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,9,20711,1,270,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,10,20790,1,210,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,19,11501,1,691,33
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,13,21027,1,224,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,11,20869,1,372,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,14,21106,1,267,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,12,20948,1,397,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,16,21264,1,327,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,19,21501,1,286,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,6,20474,0,800,130
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,15,21185,1,540,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,23,21817,1,166,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,22,21738,1,185,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,22,11738,0,800,10
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,21,21659,1,247,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,2,30158,1,259,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,1,30079,1,363,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,24,21896,1,430,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,5,30395,1,66,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,4,30316,1,301,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,18,21422,1,744,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,3,30237,1,399,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,8,30632,1,390,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,10,30790,1,218,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,9,30711,1,320,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,20,21580,1,534,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,13,31027,1,171,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,11,30869,1,297,8
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,12,30948,1,360,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,16,31264,1,168,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,7,30553,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,15,31185,1,498,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,17,21343,1,727,5
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,20,31580,1,166,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,6,30474,0,800,139
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,18,31422,1,514,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,17,31343,1,451,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,23,31817,1,62,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,24,31896,1,99,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,21,31659,1,192,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,129,56
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,0,30000,0,800,104
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,5,40395,1,91,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,4,40316,1,120,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,22,31738,1,234,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,2,40158,1,283,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,3,40237,1,289,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,14,31106,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,8,40632,1,202,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,7,40553,1,479,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,9,40711,1,359,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,1,40079,1,510,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,10,40790,1,347,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,19,31501,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,13,41027,1,332,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,16,41264,1,194,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,11,40869,1,404,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,19,41501,1,154,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,12,40948,1,553,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,21,41659,1,133,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,15,41185,1,599,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,6,40474,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,0,10000,1,187,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,1,10079,1,126,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,14,41106,0,800,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,20,41580,1,711,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,3,10237,1,97,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,23,41817,1,701,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,24,41896,1,509,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,4,10316,1,114,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,18,41422,1,788,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,22,41738,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,6,10474,1,130,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,2,10158,1,241,10
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,8,10632,1,126,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,7,10553,1,246,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,10,10790,1,213,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,5,10395,1,244,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,13,11027,1,161,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,14,11106,1,128,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,16,11264,1,121,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,12,10948,1,259,11
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,18,11422,1,102,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,20,11580,1,92,0
+scaling,fast1.20_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,17,41343,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,22,11738,1,94,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,21,11659,1,115,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,23,11817,1,105,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,17,11343,1,206,4
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,24,11896,1,145,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,2,20158,1,134,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,9,10711,1,482,272
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,1,20079,1,187,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,0,20000,1,238,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,4,20316,1,332,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,6,20474,1,288,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,3,20237,1,382,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,5,20395,1,210,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,11,10869,1,552,13
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,7,20553,1,347,5
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,11,20869,1,223,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,9,20711,1,271,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,8,20632,1,325,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,10,20790,1,195,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,17,21343,1,75,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,12,20948,1,224,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,13,21027,1,269,59
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,15,21185,1,290,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,16,21264,1,317,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,18,21422,1,207,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,19,21501,1,311,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,22,21738,1,83,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,23,21817,1,166,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,14,21106,1,373,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,15,11185,0,800,90
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,24,21896,1,226,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,1,30079,1,275,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,0,30000,1,358,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),u_trap,19,11501,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,21,21659,1,279,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,2,30158,1,313,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,5,30395,1,124,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,4,30316,1,302,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,6,30474,1,199,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,3,30237,1,302,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,8,30632,1,388,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,10,30790,1,289,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,9,30711,1,326,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,12,30948,1,297,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,11,30869,1,377,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,7,30553,1,522,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,16,31264,1,168,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,15,31185,1,461,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,18,31422,1,212,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,19,31501,1,386,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,23,31817,1,68,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,20,31580,1,418,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,0,40000,1,129,56
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,24,31896,1,252,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,21,31659,1,467,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,2,40158,1,101,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),dense_maze,20,21580,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,4,40316,1,120,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,5,40395,1,91,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,3,40237,1,281,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,13,31027,0,800,201
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,8,40632,1,207,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,14,31106,0,800,166
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,9,40711,1,358,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,7,40553,1,483,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,6,40474,1,535,55
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,22,31738,1,703,2
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,12,40948,1,257,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,14,41106,1,245,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,13,41027,1,291,1
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,11,40869,1,394,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,16,41264,1,219,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,17,41343,1,179,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,19,41501,1,151,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,1,40079,0,800,587
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,21,41659,1,140,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,18,41422,1,265,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,24,41896,1,81,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),bimodal_fork,17,31343,0,800,392
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,23,41817,1,548,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,10,40790,1,692,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,22,41738,0,800,0
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,20,41580,0,800,155
+scaling,fast1.20_goal_seeking,GeoCut-BS (Ours),figure_8,15,41185,0,800,0

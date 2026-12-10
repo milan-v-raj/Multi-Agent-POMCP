@@ -1,0 +1,13 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mean_flank_angle,mean_bandwidth_Bps,mean_plan_ms_per_step,mcnemar_p_vs_ref,ref_minus_pol_pp
+evader_regimes,evader_geodesic,Voronoi (Raw PF),50,35,70.0,56.25,80.9,360.7,14.0,88.47,291.32,1.425,0.14346,14.0
+evader_regimes,evader_geodesic,Voronoi + BS-PF,50,35,70.0,56.25,80.9,387.4,11.2,87.89,270.75,3.301,0.11847,14.0
+evader_regimes,evader_geodesic,Geodesic Cut-Off (No MCTS),50,35,70.0,56.25,80.9,372.7,43.2,80.01,266.86,5.912,0.01562,14.0
+evader_regimes,evader_geodesic,"GS-DAG-POMCP (Full, Ours)",50,42,84.0,71.49,91.66,374.2,24.52,77.95,266.76,9.591,1.0,0.0
+evader_regimes,evader_goal_seeking,Voronoi (Raw PF),50,39,78.0,64.76,87.25,356.2,39.62,90.84,350.23,1.514,0.02148,16.0
+evader_regimes,evader_goal_seeking,Voronoi + BS-PF,50,41,82.0,69.2,90.23,362.8,20.34,84.5,356.76,2.622,0.07031,12.0
+evader_regimes,evader_goal_seeking,Geodesic Cut-Off (No MCTS),50,47,94.0,83.78,97.94,258.4,17.66,79.94,303.01,3.653,1.0,0.0
+evader_regimes,evader_goal_seeking,"GS-DAG-POMCP (Full, Ours)",50,47,94.0,83.78,97.94,277.9,25.28,69.5,316.5,7.629,1.0,0.0
+evader_regimes,evader_stealth,Voronoi (Raw PF),50,46,92.0,81.16,96.85,331.5,6.98,73.29,279.73,1.444,0.54883,-6.0
+evader_regimes,evader_stealth,Voronoi + BS-PF,50,46,92.0,81.16,96.85,328.6,4.68,70.88,271.0,2.025,0.50781,-6.0
+evader_regimes,evader_stealth,Geodesic Cut-Off (No MCTS),50,46,92.0,81.16,96.85,341.4,21.78,94.35,295.19,3.517,0.375,-6.0
+evader_regimes,evader_stealth,"GS-DAG-POMCP (Full, Ours)",50,43,86.0,73.81,93.05,341.1,29.26,93.21,269.49,8.351,1.0,0.0

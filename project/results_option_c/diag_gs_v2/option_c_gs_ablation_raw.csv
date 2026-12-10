@@ -1,0 +1,301 @@
+suite,condition,policy,preset,episode,seed,captured,ttc,overlap_steps,mean_sep,flank_angle,bytes_belief,bytes_intent,bandwidth_Bps,plan_ms_per_step,mcts_calls
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,7,10371,1,162,0,346.92,31.01,1712,0,422.72,0.936,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,5,10265,1,208,0,305.71,11.39,3536,0,680.0,0.665,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,0,10000,1,228,14,287.05,28.63,4592,0,805.61,0.68,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,1,10053,1,242,5,275.08,24.71,3232,0,534.21,0.442,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,6,10318,1,237,0,367.61,29.99,2464,0,415.86,0.456,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,3,10159,1,258,26,271.51,65.14,4080,0,632.56,0.407,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,2,10106,1,246,2,293.08,14.02,3952,0,642.6,0.85,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,4,10212,1,303,0,294.95,46.19,4448,0,587.19,0.933,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,0,20000,1,148,0,254.81,13.07,1344,0,363.24,0.648,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,3,20159,1,105,0,353.02,23.09,1168,0,444.95,0.685,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,9,10477,1,167,0,188.24,52.02,4384,0,1050.06,0.882,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,4,20212,1,151,0,342.13,24.49,1840,0,487.42,0.539,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),u_trap,8,10424,1,234,0,274.63,80.82,3376,0,577.09,0.676,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,2,20106,1,265,0,182.57,95.82,3104,0,468.53,1.083,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,5,20265,1,217,0,310.58,45.7,672,0,123.87,0.395,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,6,20318,1,201,0,336.33,7.99,800,0,159.2,0.571,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,1,20053,1,347,0,348.63,7.36,2256,0,260.06,0.438,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,0,30000,1,277,0,416.48,147.13,2064,0,298.05,0.509,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,1,30053,1,102,0,406.7,56.05,1648,0,646.27,0.855,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,9,20477,1,228,0,258.88,130.77,1440,0,252.63,0.833,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,8,20424,1,261,49,163.8,57.32,5040,0,772.41,0.918,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,2,30106,1,156,0,436.33,134.46,1712,0,438.97,0.555,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),dense_maze,7,20371,1,222,87,140.38,29.94,5152,0,928.29,0.812,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,3,30159,1,166,0,357.05,75.23,2400,0,578.31,0.735,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,4,30212,1,220,0,325.54,72.68,4720,0,858.18,0.667,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,7,30371,1,177,0,533.46,143.17,1120,0,253.11,0.416,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,9,30477,1,278,0,421.52,153.68,2208,0,317.7,0.367,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,8,30424,1,241,0,359.17,96.72,3728,0,618.76,0.561,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,5,30265,1,350,0,526.21,141.13,2672,0,305.37,0.572,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),bimodal_fork,6,30318,1,361,0,377.96,144.63,5456,0,604.54,0.442,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,2,40106,1,213,0,447.54,72.56,1424,0,267.42,0.36,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,1,40053,1,231,0,433.73,109.23,2224,0,385.11,0.414,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,0,40000,1,388,187,68.84,17.75,8096,0,834.64,0.531,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,6,40318,1,185,0,319.23,12.78,1264,0,273.3,0.425,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,4,40212,1,217,0,446.36,72.71,1568,0,289.03,0.391,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,8,40424,1,169,0,426.92,45.67,1248,0,295.38,0.451,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,9,40477,1,237,0,431.24,164.46,2816,0,475.27,0.413,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,7,40371,1,202,0,251.87,0.45,2128,0,421.39,0.985,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,1,50053,1,200,0,315.32,43.86,2016,0,403.2,0.867,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,2,50106,1,186,0,207.16,49.4,3648,0,784.52,1.217,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,3,40159,1,521,367,54.55,30.87,6560,0,503.65,0.898,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,4,50212,1,130,0,216.15,122.54,1184,0,364.31,1.414,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,0,50000,1,316,0,327.68,82.0,3648,0,461.77,0.401,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,3,50159,1,188,29,130.86,62.41,1344,0,285.96,1.077,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,6,50318,1,176,0,304.71,37.07,2048,0,465.45,0.56,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,5,50265,1,274,4,145.66,52.58,5792,0,845.55,0.605,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,1,10053,1,164,0,346.99,86.92,2416,0,589.27,1.186,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,7,50371,1,193,0,191.79,6.04,3520,0,729.53,0.538,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,8,50424,1,247,0,287.15,8.97,2128,0,344.62,0.521,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,0,10000,1,289,31,266.39,47.64,6880,0,952.25,1.664,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,2,10106,1,175,0,318.33,125.52,2528,0,577.83,1.162,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),procedural_clutter,9,50477,1,252,20,112.4,37.1,3440,0,546.03,1.632,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,4,10212,1,181,0,360.37,37.24,3056,0,675.36,1.196,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,5,10265,1,157,0,282.51,74.87,2528,0,644.08,1.361,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,3,10159,1,233,0,311.29,108.17,2976,0,510.9,1.121,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,6,10318,1,212,0,367.37,154.73,3328,0,627.92,1.265,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,8,10424,1,162,0,377.95,117.95,1856,0,458.27,1.105,0
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),figure_8,5,40265,0,1000,738,51.71,0.0,20656,0,826.24,0.707,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,7,10371,1,302,30,279.36,12.98,7200,0,953.64,1.706,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,0,20000,1,237,3,281.54,31.02,2224,0,375.36,1.366,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,1,20053,1,211,0,284.96,11.22,1616,0,306.35,1.474,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,3,20159,1,186,0,323.09,51.6,1712,0,368.17,1.191,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,4,20212,1,200,0,472.1,134.57,2336,0,467.2,2.128,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,2,20106,1,386,86,188.68,16.02,5728,0,593.58,0.972,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,u_trap,9,10477,1,394,195,85.22,27.42,11792,0,1197.16,1.702,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,1,30053,1,77,0,374.99,66.29,1248,0,648.31,1.651,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,7,20371,1,185,44,191.75,43.27,4192,0,906.38,1.352,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,5,20265,1,397,31,224.45,72.53,3072,0,309.52,1.017,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,0,30000,1,285,0,434.75,84.64,1488,0,208.84,1.133,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,4,30212,1,124,0,344.41,109.03,1920,0,619.35,1.425,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,6,20318,1,389,0,284.35,83.31,2208,0,227.04,1.046,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,2,30106,1,265,0,376.95,132.18,4768,0,719.7,0.993,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,3,30159,1,199,0,415.73,175.12,3152,0,633.57,1.32,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,7,30371,1,134,0,552.11,79.44,592,0,176.72,1.108,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,5,30265,1,240,0,487.36,104.34,848,0,141.33,1.122,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,9,20477,1,396,40,205.79,35.38,4464,0,450.91,1.529,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,9,30477,1,288,0,386.86,5.32,1936,0,268.89,1.239,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,dense_maze,8,20424,1,592,128,175.46,75.67,4352,0,294.05,1.536,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,8,30424,1,353,0,442.79,94.7,6672,0,756.03,1.148,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,bimodal_fork,6,30318,1,539,0,501.34,125.73,1312,0,97.37,0.865,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,3,40159,1,210,8,169.19,57.19,4064,0,774.1,1.686,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,5,40265,1,138,0,334.12,20.18,1328,0,384.93,2.283,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,6,40318,1,157,0,348.25,34.14,848,0,216.05,1.185,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,1,40053,1,488,0,472.91,104.5,1024,0,83.93,0.754,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,2,40106,1,477,0,377.3,100.13,4480,0,375.68,1.093,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,7,40371,1,212,0,191.05,44.66,1536,0,289.81,1.731,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,8,40424,1,243,0,492.17,138.12,2864,0,471.44,1.172,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,1,50053,1,154,0,253.21,2.95,2112,0,548.57,1.677,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,0,50000,1,198,0,233.14,104.07,2304,0,465.45,1.844,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,9,40477,1,320,0,526.8,3.32,1472,0,184.0,0.939,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,2,50106,1,173,0,223.67,149.34,3856,0,891.56,1.947,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,0,40000,1,656,369,86.79,59.83,8960,0,546.34,1.599,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,4,50212,1,125,0,201.17,23.28,1680,0,537.6,2.317,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,7,50371,1,139,0,167.49,23.57,2736,0,787.34,1.614,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,figure_8,4,40212,1,702,91,399.74,65.88,6256,0,356.47,0.82,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,3,50159,1,265,153,72.42,16.72,5888,0,888.75,2.586,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,8,50424,1,205,0,270.79,131.24,3728,0,727.41,1.633,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,1,10053,1,164,0,346.99,86.92,2416,0,589.27,1.418,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,9,50477,1,248,0,333.92,11.43,3696,0,596.13,1.68,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,2,10106,1,175,0,318.33,125.52,2528,0,577.83,1.461,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,6,50318,1,365,14,203.95,58.77,7392,0,810.08,1.22,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,4,10212,1,181,0,360.37,37.24,3056,0,675.36,1.596,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,3,10159,1,233,0,311.29,108.17,2976,0,510.9,1.318,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,5,10265,1,157,0,282.51,74.87,2528,0,644.08,1.69,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,6,10318,1,212,0,367.37,154.73,3328,0,627.92,1.515,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,8,10424,1,162,0,377.95,117.95,1856,0,458.27,1.558,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,0,10000,1,433,83,203.14,71.38,11488,0,1061.25,2.278,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,7,10371,1,266,0,317.51,55.57,6048,0,909.47,2.411,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,1,20053,1,211,0,284.96,11.22,1616,0,306.35,1.519,0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,procedural_clutter,5,50265,1,782,252,165.9,77.36,15664,0,801.23,1.318,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,0,20000,1,234,0,284.58,42.88,2128,0,363.76,2.366,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,3,20159,1,186,0,323.09,51.6,1712,0,368.17,1.54,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,4,20212,1,200,0,472.1,134.57,2336,0,467.2,3.044,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),u_trap,9,10477,1,394,210,84.38,14.69,11792,0,1197.16,2.276,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,2,20106,1,386,86,188.68,16.02,5728,0,593.58,1.264,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,1,30053,1,77,0,374.99,68.41,1248,0,648.31,1.937,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,7,20371,1,185,44,191.75,43.27,4192,0,906.38,1.733,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,5,20265,1,397,31,224.45,72.53,3072,0,309.52,1.219,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,0,30000,1,285,0,434.75,84.64,1488,0,208.84,1.321,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,4,30212,1,124,0,344.41,109.03,1920,0,619.35,1.568,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,6,20318,1,389,0,284.35,83.31,2208,0,227.04,1.201,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,9,20477,1,277,0,230.36,62.03,1200,0,173.29,2.299,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,2,30106,1,265,0,376.95,132.18,4768,0,719.7,1.336,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,3,30159,1,199,0,415.73,175.12,3152,0,633.57,1.757,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,7,30371,1,134,0,552.11,79.44,592,0,176.72,1.358,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,5,30265,1,240,0,487.36,104.34,848,0,141.33,1.268,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,9,30477,1,288,0,386.86,5.32,1936,0,268.89,1.263,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,8,30424,1,353,0,442.79,94.7,6672,0,756.03,1.548,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,3,40159,1,210,8,169.19,57.19,4064,0,774.1,3.108,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,0,40000,1,298,120,90.31,65.53,2208,0,296.38,3.361,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),dense_maze,8,20424,1,636,266,131.74,58.01,12544,0,788.93,2.949,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,1,40053,1,488,0,472.91,104.5,1024,0,83.93,0.811,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),bimodal_fork,6,30318,1,539,0,501.34,125.73,1312,0,97.37,2.688,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,6,40318,1,157,0,348.25,34.14,848,0,216.05,1.37,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,5,40265,1,138,0,334.12,20.18,1328,0,384.93,3.862,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,2,40106,1,477,0,377.3,100.13,4480,0,375.68,1.43,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,8,40424,1,243,0,492.17,138.12,2864,0,471.44,1.561,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,1,50053,1,154,0,253.21,2.95,2112,0,548.57,2.444,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,7,40371,1,244,0,239.63,113.32,2048,0,335.74,3.927,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,9,40477,1,320,0,526.8,3.32,1472,0,184.0,1.103,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,2,50106,1,173,0,223.67,149.34,3856,0,891.56,2.66,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,0,50000,1,198,0,233.14,104.07,2304,0,465.45,3.477,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,4,50212,1,125,0,201.17,23.28,1680,0,537.6,3.404,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),figure_8,4,40212,1,702,91,399.74,65.88,6256,0,356.47,1.077,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,7,50371,1,139,0,167.49,23.57,2736,0,787.34,1.945,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,3,50159,1,265,153,72.22,16.14,5888,0,888.75,3.738,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,8,50424,1,205,0,270.79,131.32,3728,0,727.41,2.092,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,9,50477,1,214,0,298.96,10.44,1232,0,230.28,4.013,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,1,10053,1,164,0,347.06,83.63,2416,0,589.27,4.503,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,2,10106,1,176,0,320.73,143.46,2560,0,581.82,4.304,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,6,50318,1,365,14,203.95,58.77,7392,0,810.08,1.756,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,0,10000,1,237,0,330.69,13.98,5216,0,880.34,5.874,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,3,10159,1,233,0,320.38,146.51,2976,0,510.9,3.682,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,4,10212,1,182,0,363.62,70.65,3088,0,678.68,4.416,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,5,10265,1,157,0,300.59,79.47,2448,0,623.69,4.76,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,8,10424,1,162,0,377.95,117.95,1856,0,458.27,4.377,0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),procedural_clutter,5,50265,1,588,84,208.28,25.52,10000,0,680.27,1.684,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,6,10318,1,212,0,367.14,151.9,3328,0,627.92,4.704,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,1,20053,1,194,0,284.62,14.76,752,0,155.05,2.55,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,7,10371,1,269,0,320.03,60.69,6144,0,913.61,5.763,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,0,20000,1,189,0,323.86,114.25,816,0,172.7,5.154,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,u_trap,9,10477,1,275,91,105.27,51.27,7984,0,1161.31,4.382,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,2,20106,1,281,0,242.88,52.53,2368,0,337.08,2.629,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,3,20159,1,186,0,323.11,55.06,1712,0,368.17,3.404,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,4,20212,1,198,0,474.11,125.22,2304,0,465.45,6.072,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,1,30053,1,77,0,374.99,66.29,1248,0,648.31,5.196,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,0,30000,1,228,0,432.56,114.6,576,0,101.05,2.194,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,7,20371,1,233,0,242.47,67.31,4400,0,755.36,3.569,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,2,30106,1,156,0,420.94,145.74,1280,0,328.21,2.505,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,5,20265,1,428,0,227.92,151.51,3424,0,320.0,2.321,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,3,30159,1,199,0,415.73,175.12,3152,0,633.57,4.0,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,9,20477,1,324,0,254.16,23.02,1872,0,231.11,3.983,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,7,30371,1,134,0,552.11,79.44,592,0,176.72,2.59,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,6,20318,1,548,72,245.82,64.08,6496,0,474.16,2.2,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,5,30265,1,240,0,487.36,104.34,848,0,141.33,2.011,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,4,30212,1,225,24,243.4,62.22,5152,0,915.91,5.312,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,9,30477,1,327,0,368.92,106.35,3184,0,389.48,2.534,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,8,30424,1,353,0,442.79,94.7,6672,0,756.03,3.174,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,bimodal_fork,6,30318,1,539,0,501.34,125.73,1312,0,97.37,3.506,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,0,40000,1,324,164,92.03,126.68,2016,0,248.89,4.921,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,dense_maze,8,20424,1,625,295,137.76,37.42,5824,0,372.74,6.0,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,1,40053,1,488,0,472.91,107.18,1024,0,83.93,1.198,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,3,40159,1,318,0,165.31,9.3,3872,0,487.04,5.708,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,6,40318,1,157,0,348.25,34.14,848,0,216.05,2.464,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,5,40265,1,138,0,336.71,26.01,1328,0,384.93,7.244,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,8,40424,1,236,0,492.5,12.23,2416,0,409.49,3.145,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,9,40477,1,320,0,526.8,3.32,1472,0,184.0,1.817,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,2,40106,1,604,0,376.15,36.93,6208,0,411.13,3.229,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,1,50053,1,161,0,250.46,68.92,2320,0,576.4,5.812,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,2,50106,1,171,0,226.12,136.86,3840,0,898.25,6.456,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,7,40371,1,287,25,157.24,170.85,1760,0,245.3,7.226,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,figure_8,4,40212,1,606,0,456.22,72.59,3184,0,210.17,1.821,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,4,50212,1,123,0,211.69,7.83,1520,0,494.31,7.664,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,0,50000,1,292,66,182.31,48.39,5488,0,751.78,4.914,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,3,50159,1,218,0,256.94,36.99,3568,0,654.68,5.594,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,7,50371,1,140,0,167.22,40.69,2768,0,790.86,5.657,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,6,50318,1,246,0,231.43,96.75,3392,0,551.54,3.897,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,8,50424,1,204,0,271.62,122.19,3696,0,724.71,4.402,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,9,50477,1,214,0,296.8,10.78,1232,0,230.28,7.27,0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,procedural_clutter,5,50265,1,423,0,247.18,43.36,4736,0,447.85,2.931,0
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,1,10053,1,164,0,347.06,83.63,2416,0,589.27,9.474,22
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,3,10159,1,233,0,320.38,146.51,2976,0,510.9,6.814,19
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,2,10106,1,217,0,289.22,151.41,3872,0,713.73,8.829,44
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,4,10212,1,182,0,363.62,70.65,3088,0,678.68,8.721,19
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,5,10265,1,157,0,300.59,79.47,2448,0,623.69,9.684,24
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,0,10000,1,237,0,330.69,13.98,5216,0,880.34,12.529,38
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,6,10318,1,212,0,367.14,151.9,3328,0,627.92,9.844,31
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,8,10424,1,208,0,395.45,119.29,3056,0,587.69,9.196,34
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,1,20053,1,194,0,285.27,52.16,752,0,155.05,4.949,15
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,0,20000,1,189,0,323.85,112.82,816,0,172.7,9.832,28
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,3,20159,1,186,0,323.11,55.06,1712,0,368.17,7.595,20
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,7,10371,1,284,0,313.87,10.42,6624,0,932.96,12.867,75
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,2,20106,1,281,0,242.88,52.53,2368,0,337.08,5.905,23
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",u_trap,9,10477,1,278,95,104.39,57.16,8080,0,1162.59,10.949,58
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,4,20212,1,198,0,474.11,125.22,2304,0,465.45,14.193,43
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,0,30000,1,228,0,432.56,114.6,576,0,101.05,3.645,11
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,1,30053,1,77,0,374.99,66.29,1248,0,648.31,11.904,15
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,5,20265,1,427,0,229.06,155.35,3392,0,317.75,5.093,45
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,7,20371,1,233,0,242.47,67.31,4400,0,755.36,10.025,74
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,2,30106,1,156,0,420.94,145.74,1280,0,328.21,5.998,22
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,9,20477,1,324,0,254.16,23.02,1872,0,231.11,8.451,39
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,3,30159,1,199,0,415.73,175.12,3152,0,633.57,9.614,31
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,7,30371,1,134,0,552.11,79.44,592,0,176.72,5.098,13
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,5,30265,1,240,0,487.36,104.34,848,0,141.33,3.825,13
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,6,20318,1,537,61,250.2,61.46,6144,0,457.65,7.055,113
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,4,30212,1,228,76,226.15,21.15,5248,0,920.7,11.404,44
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,9,30477,1,288,0,387.05,6.28,1952,0,271.11,5.143,23
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,1,40053,1,507,0,473.83,79.31,1328,0,104.77,2.898,37
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,6,30318,1,539,0,501.34,125.73,1312,0,97.37,6.897,45
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",bimodal_fork,8,30424,1,353,0,442.79,94.7,6672,0,756.03,9.401,62
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,0,40000,1,324,164,92.03,126.68,2016,0,248.89,11.695,59
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",dense_maze,8,20424,1,625,295,137.76,37.42,5824,0,372.74,13.848,126
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,3,40159,1,347,21,154.87,1.21,4800,0,553.31,13.044,76
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,5,40265,1,138,0,336.71,26.01,1328,0,384.93,17.956,34
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,2,40106,1,514,0,398.06,98.24,4752,0,369.81,7.715,58
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,6,40318,1,187,0,387.27,4.93,1328,0,284.06,9.719,48
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,8,40424,1,236,0,492.5,12.23,2416,0,409.49,7.605,29
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,4,40212,1,606,0,456.22,72.59,3184,0,210.17,4.681,40
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,9,40477,1,320,0,526.8,3.32,1472,0,184.0,4.12,21
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,1,50053,1,165,0,252.3,84.12,2448,0,593.45,14.171,36
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,2,50106,1,170,0,226.83,123.98,3808,0,896.0,14.039,33
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",figure_8,7,40371,1,287,25,157.24,170.85,1760,0,245.3,15.392,60
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,4,50212,1,123,0,211.69,7.85,1520,0,494.31,16.716,30
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,0,50000,1,289,63,183.71,45.6,5392,0,746.3,11.804,59
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,3,50159,1,218,0,256.94,36.99,3568,0,654.68,16.364,117
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,7,50371,1,139,0,167.81,31.2,2736,0,787.34,13.506,25
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,8,50424,1,204,0,271.62,122.19,3696,0,724.71,9.922,28
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,1,10053,1,164,0,347.06,83.63,0,0,0.0,6.884,18
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,6,50318,1,277,0,232.52,52.92,4384,0,633.07,11.097,73
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,0,10000,1,229,0,350.23,2.56,0,0,0.0,12.813,43
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,2,10106,1,214,0,291.71,143.67,0,0,0.0,8.125,34
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,5,50265,1,423,0,247.18,43.36,4736,0,447.85,9.637,118
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",procedural_clutter,9,50477,1,214,0,296.8,10.78,1232,0,230.28,16.432,48
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,5,10265,1,154,0,354.31,54.73,0,0,0.0,3.97,13
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,3,10159,1,233,0,320.38,146.51,0,0,0.0,6.093,17
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,4,10212,1,182,0,363.65,71.47,0,0,0.0,8.23,19
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,6,10318,1,212,0,367.14,151.9,0,0,0.0,7.373,23
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,8,10424,1,207,0,393.65,120.34,0,0,0.0,4.552,21
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,1,20053,1,193,0,284.37,20.64,0,0,0.0,2.622,8
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,2,20106,1,279,0,275.61,34.02,0,0,0.0,2.522,10
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,9,10477,1,171,0,330.46,45.9,0,0,0.0,11.154,29
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,3,20159,1,186,0,323.09,51.6,0,0,0.0,3.253,9
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",u_trap,7,10371,1,267,0,322.88,20.58,0,0,0.0,11.483,48
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,0,20000,1,261,0,363.15,108.71,0,0,0.0,9.614,52
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,4,20212,1,204,0,467.79,89.94,0,0,0.0,7.377,27
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,1,30053,1,77,0,375.02,66.23,0,0,0.0,5.675,8
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,5,20265,1,407,0,284.63,110.49,0,0,0.0,3.684,24
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,2,30106,1,156,0,420.94,145.74,0,0,0.0,4.009,16
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,0,30000,1,285,0,434.75,84.64,0,0,0.0,2.892,28
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,6,20318,1,419,7,250.64,122.73,0,0,0.0,4.342,52
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,9,20477,1,321,0,255.84,59.25,0,0,0.0,5.164,23
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,7,30371,1,134,0,552.11,79.52,0,0,0.0,2.378,7
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,3,30159,1,199,0,462.27,175.16,0,0,0.0,6.923,19
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,5,30265,1,240,0,487.36,104.34,0,0,0.0,2.145,6
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,8,20424,1,368,0,280.96,159.72,0,0,0.0,12.207,62
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",dense_maze,7,20371,1,384,26,152.64,17.78,0,0,0.0,13.983,76
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,6,30318,1,536,0,501.21,127.72,0,0,0.0,4.44,25
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,9,30477,1,374,5,330.95,65.54,0,0,0.0,4.707,42
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,1,40053,1,507,0,473.83,79.31,0,0,0.0,2.026,29
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,5,40265,1,130,0,408.15,17.53,0,0,0.0,7.173,17
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,6,40318,1,186,0,386.2,4.78,0,0,0.0,4.813,36
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,4,30212,1,361,0,401.29,144.05,0,0,0.0,16.584,150
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",bimodal_fork,8,30424,1,474,0,448.54,151.69,0,0,0.0,10.527,97
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,2,40106,1,474,0,390.26,90.7,0,0,0.0,5.989,43
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,0,40000,1,544,198,115.5,43.69,0,0,0.0,8.868,90
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,3,40159,1,349,0,301.7,138.22,0,0,0.0,9.849,75
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,9,40477,1,320,0,526.8,3.32,0,0,0.0,2.124,12
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,7,40371,1,260,0,336.56,87.79,0,0,0.0,8.173,31
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,0,50000,1,197,0,369.98,115.86,0,0,0.0,7.006,22
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,8,40424,1,236,0,492.4,11.44,0,0,0.0,11.453,27
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",figure_8,4,40212,1,606,0,457.51,83.6,0,0,0.0,5.014,32
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,1,50053,1,270,0,384.8,18.79,0,0,0.0,5.673,42
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,2,50106,1,162,0,202.34,82.82,0,0,0.0,13.799,32
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,4,50212,1,123,0,211.69,7.83,0,0,0.0,15.781,23
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,7,50371,1,160,0,274.33,11.56,0,0,0.0,10.279,25
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,6,50318,1,277,0,294.91,64.36,0,0,0.0,4.39,51
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,8,50424,1,256,0,356.36,94.88,0,0,0.0,5.712,38
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,5,50265,1,367,0,195.95,88.5,0,0,0.0,6.177,26
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,9,50477,1,162,0,307.99,75.37,0,0,0.0,11.253,28
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",procedural_clutter,3,50159,1,264,131,71.22,107.2,0,0,0.0,12.824,62

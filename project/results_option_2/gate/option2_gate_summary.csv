@@ -1,0 +1,12 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mcnemar_p_raw,mcnemar_p_holm,ref_minus_pol_pp
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,50,41,82.0,69.2,90.23,362.8,20.34,0.01562,0.03125,14.0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,50,44,88.0,76.19,94.38,360.8,20.18,0.125,0.125,8.0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),50,29,58.0,44.23,70.63,339.7,72.38,0.0,1e-05,38.0
+gate,gate_goal_seeking,GeoCut-BS (Ours),50,48,96.0,86.54,98.9,256.9,14.7,1.0,1.0,0.0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,30,24,80.0,62.69,90.5,301.0,65.67,0.72656,1.0,6.67
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,30,28,93.33,78.68,98.15,366.4,58.3,0.6875,1.0,-6.67
+gate,gate_n3_scaling,GeoCut-BS (Ours),30,26,86.67,70.32,94.69,292.4,83.37,1.0,1.0,0.0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,50,48,96.0,86.54,98.9,344.9,4.18,0.5,0.5,4.0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,50,47,94.0,83.78,97.94,319.2,20.02,0.25,0.5,6.0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),50,39,78.0,64.76,87.25,363.2,74.9,0.00098,0.00293,22.0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),50,50,100.0,92.86,100.0,304.6,12.26,1.0,1.0,0.0

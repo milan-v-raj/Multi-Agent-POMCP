@@ -1,0 +1,491 @@
+suite,condition,policy,preset,episode,seed,captured,ttc,overlap_steps
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,0,10000,1,203,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,1,10053,1,206,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,7,10371,1,203,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,5,10265,1,222,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,3,10159,1,271,14
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,2,10106,1,252,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,4,10212,1,290,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,9,10477,1,152,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,8,10424,1,227,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,196,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,u_trap,6,10318,1,487,5
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,2,20106,1,403,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,5,20265,1,387,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,3,20159,1,491,31
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,1,20053,1,457,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,8,20424,1,339,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,9,20477,1,369,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,1,30053,1,266,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,0,30000,1,349,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,2,30106,1,294,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,4,20212,1,527,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,7,20371,1,425,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,4,30212,1,329,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,7,30371,1,191,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,dense_maze,6,20318,0,800,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,3,30159,1,412,19
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,5,30265,1,371,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,9,30477,1,271,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,8,30424,1,344,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,217,56
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,bimodal_fork,6,30318,1,462,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,2,40106,1,364,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,6,40318,1,227,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,3,40159,1,390,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,7,40371,1,358,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,8,40424,1,358,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,0,50000,1,188,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,4,40212,1,609,24
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,1,50053,1,269,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,2,50106,1,255,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,4,50212,1,241,2
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,5,40265,1,586,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,1,40053,0,800,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,7,50371,1,166,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,figure_8,9,40477,1,719,24
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,5,50265,1,444,15
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,203,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,8,50424,1,286,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,9,50477,1,315,13
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,6,50318,1,539,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,3,10159,1,282,27
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,1,10053,1,285,38
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,2,10106,1,278,10
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,5,10265,1,223,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,7,10371,1,214,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,8,10424,1,227,0
+gate,gate_rl_adaptive,Euclidean Voronoi + BS-PF,procedural_clutter,3,50159,1,628,6
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,196,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,6,10318,1,293,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,4,10212,1,323,16
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,u_trap,9,10477,1,290,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,1,20053,1,425,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,6,20318,1,330,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,5,20265,1,374,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,8,20424,1,296,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,2,20106,1,442,3
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,1,30053,1,204,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,0,30000,1,247,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,2,30106,1,191,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,9,20477,1,369,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,4,20212,1,374,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,3,20159,1,734,425
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,7,30371,1,122,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,4,30212,1,159,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,3,30159,1,375,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,9,30477,1,271,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,dense_maze,7,20371,1,474,46
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,290,56
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,5,30265,1,516,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,2,40106,1,364,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,3,40159,1,416,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,8,30424,1,662,279
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,6,40318,1,217,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,7,40371,1,358,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,4,40212,1,573,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,bimodal_fork,6,30318,0,800,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,0,50000,1,181,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,1,40053,0,800,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,2,50106,1,187,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,4,50212,1,129,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,9,40477,1,504,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,8,40424,1,456,101
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,3,50159,1,192,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,1,50053,1,362,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,6,50318,1,262,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,7,50371,1,163,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,5,50265,1,389,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,8,50424,1,286,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,procedural_clutter,9,50477,1,294,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,3,10159,1,255,0
+gate,gate_rl_adaptive,Geodesic Voronoi + BS-PF,figure_8,5,40265,0,800,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,8,10424,1,262,8
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,4,10212,1,404,70
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,2,10106,1,740,438
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,7,10371,1,411,76
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,0,20000,1,194,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,6,10318,1,480,39
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,5,10265,0,800,438
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,3,20159,1,263,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,1,20053,1,306,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,0,10000,0,800,264
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,2,20106,1,373,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,6,20318,1,330,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,1,10053,0,800,329
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,9,20477,1,368,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,5,20265,1,555,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,0,30000,1,237,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,1,30053,1,154,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,8,20424,1,606,89
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),u_trap,9,10477,1,783,74
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,2,30106,1,290,34
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,7,30371,1,122,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,3,30159,1,294,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,0,40000,1,209,56
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,6,30318,1,462,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,8,30424,1,335,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,4,30212,1,361,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,4,20212,0,800,182
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,9,30477,1,468,124
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,2,40106,1,364,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,3,40159,1,346,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,6,40318,1,181,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),bimodal_fork,5,30265,0,800,198
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,4,40212,1,611,52
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),dense_maze,7,20371,0,800,240
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,9,40477,1,409,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,2,50106,1,218,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,3,50159,1,160,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,1,50053,1,274,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,1,40053,0,800,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,8,40424,1,703,143
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,0,50000,1,512,8
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,6,50318,1,275,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,7,50371,1,208,24
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,7,40371,0,800,111
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),figure_8,5,40265,0,800,8
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,9,50477,1,292,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,0,10000,1,203,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,8,50424,1,348,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,1,10053,1,151,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,4,10212,1,152,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,2,10106,1,224,0
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,5,50265,0,800,347
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,5,10265,1,222,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,7,10371,1,155,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,3,10159,1,300,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,0,20000,1,194,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,8,10424,1,231,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,9,10477,1,192,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,1,20053,1,274,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),u_trap,6,10318,1,398,30
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,2,20106,1,373,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,5,20265,1,350,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,6,20318,1,330,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,3,20159,1,402,81
+gate,gate_rl_adaptive,Hierarchical MAPPO (3-Seed),procedural_clutter,4,50212,0,800,393
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,8,20424,1,263,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,1,30053,1,154,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,9,20477,1,374,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,0,30000,1,237,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,2,30106,1,184,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,7,30371,1,122,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,5,30265,1,237,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,4,20212,1,539,56
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,4,30212,1,371,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,6,30318,1,466,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,0,40000,1,208,56
+gate,gate_rl_adaptive,GeoCut-BS (Ours),dense_maze,7,20371,1,479,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,8,30424,1,390,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,9,30477,1,374,6
+gate,gate_rl_adaptive,GeoCut-BS (Ours),bimodal_fork,3,30159,1,546,115
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,1,40053,1,501,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,2,40106,1,364,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,3,40159,1,346,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,6,40318,1,181,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,8,40424,1,212,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,5,40265,1,238,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,7,40371,1,379,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,9,40477,1,368,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,3,50159,1,149,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),figure_8,4,40212,1,591,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,2,50106,1,255,18
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,4,50212,1,217,54
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,6,50318,1,243,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,5,50265,1,389,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,1,10053,1,96,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,0,50000,1,308,41
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,8,50424,1,209,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,1,50053,1,373,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,9,50477,1,294,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,0,10000,1,317,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,3,10159,1,443,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,5,10265,1,372,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,7,10371,1,304,71
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,2,10106,1,463,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,9,10477,1,124,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,8,10424,1,279,0
+gate,gate_rl_adaptive,GeoCut-BS (Ours),procedural_clutter,7,50371,1,516,156
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,237,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,5,20265,1,299,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,3,20159,1,302,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,1,20053,1,355,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,2,20106,1,462,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,6,10318,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,6,20318,1,423,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,u_trap,4,10212,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,8,20424,1,383,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,2,30106,1,197,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,3,30159,1,246,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,4,30212,1,127,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,4,20212,1,683,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,0,30000,1,454,17
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,7,20371,1,389,1
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,8,30424,1,188,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,9,30477,1,222,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,dense_maze,9,20477,1,683,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,5,30265,1,562,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,6,30318,1,668,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,423,100
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,2,40106,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,6,40318,1,145,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,1,40053,1,780,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,5,40265,1,294,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,1,30053,0,800,235
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,7,40371,1,364,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,0,50000,1,226,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,3,50159,1,72,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,4,50212,1,68,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,8,40424,1,515,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,2,50106,0,800,593
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,bimodal_fork,7,30371,1,665,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,4,40212,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,3,40159,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,7,50371,1,150,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,9,50477,1,164,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,1,10053,1,96,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,0,10000,1,214,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,4,10212,1,94,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,8,50424,1,405,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,5,10265,1,139,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,figure_8,9,40477,0,800,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,6,50318,1,735,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,7,10371,1,128,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,3,10159,1,464,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,226,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,2,10106,1,461,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,8,10424,1,357,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,1,20053,1,270,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,1,50053,1,591,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,2,20106,1,399,25
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,4,20212,1,296,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,3,20159,1,311,107
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,5,20265,1,303,0
+gate,gate_goal_seeking,Euclidean Voronoi + BS-PF,procedural_clutter,5,50265,0,800,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,9,20477,1,308,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,8,20424,1,383,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,9,10477,1,633,24
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,6,20318,1,392,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,u_trap,6,10318,1,756,20
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,1,30053,1,212,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,2,30106,1,209,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,5,30265,1,217,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,0,30000,1,415,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,9,30477,1,222,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,dense_maze,7,20371,1,435,38
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,6,30318,1,501,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,8,30424,1,302,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,240,100
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,1,40053,1,572,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,4,30212,1,516,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,6,40318,1,145,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,2,40106,0,800,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,7,40371,1,366,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,4,40212,1,669,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,3,30159,1,770,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,9,40477,1,453,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,3,40159,0,800,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,0,50000,1,224,9
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,3,50159,1,72,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,5,40265,0,800,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,figure_8,8,40424,1,434,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,2,50106,0,800,593
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,5,50265,1,296,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,6,50318,1,258,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,1,10053,1,96,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,4,50212,1,403,81
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,3,10159,1,208,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,bimodal_fork,7,30371,0,800,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,9,50477,1,419,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,7,50371,1,616,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,7,10371,1,110,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,8,50424,1,678,12
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,5,10265,1,374,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,9,10477,1,102,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,0,20000,1,230,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,2,20106,1,266,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,0,10000,0,800,322
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,2,10106,0,800,223
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,6,10318,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,1,20053,0,800,295
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,6,20318,1,280,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,8,10424,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,8,20424,1,383,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),u_trap,4,10212,1,738,16
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,9,20477,1,397,12
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,4,20212,0,800,211
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,5,20265,0,800,201
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,3,30159,1,314,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,3,20159,0,800,216
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),dense_maze,7,20371,0,800,11
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,6,30318,1,500,0
+gate,gate_goal_seeking,Geodesic Voronoi + BS-PF,procedural_clutter,1,50053,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,4,30212,1,492,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,0,30000,0,800,96
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,5,30265,1,708,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,9,30477,1,222,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,0,40000,1,155,124
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,1,30053,1,707,9
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,5,40265,1,181,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,4,40212,1,428,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,2,40106,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,6,40318,1,127,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,7,30371,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,1,40053,0,800,87
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,3,40159,1,450,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,2,30106,0,800,377
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,0,50000,1,311,17
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,3,50159,1,72,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),bimodal_fork,8,30424,0,800,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,5,50265,1,213,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,2,50106,0,800,593
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,7,40371,0,800,19
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,6,50318,1,227,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,9,50477,1,176,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,0,10000,1,163,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,1,10053,1,96,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,2,10106,1,102,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,4,10212,1,95,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,3,10159,1,208,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,8,50424,1,632,224
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,8,40424,0,800,221
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,5,10265,1,138,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,6,10318,1,191,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,7,10371,1,110,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,9,10477,1,102,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),u_trap,8,10424,1,171,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),figure_8,9,40477,0,800,147
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,0,20000,1,240,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,7,50371,0,800,97
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,2,20106,1,268,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,3,20159,1,176,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,1,20053,1,246,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,4,20212,1,279,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,1,50053,0,800,86
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,5,20265,1,307,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,6,20318,1,281,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,9,20477,1,315,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,8,20424,1,383,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,1,30053,1,212,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,2,30106,1,197,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,4,30212,1,79,0
+gate,gate_goal_seeking,Hierarchical MAPPO (3-Seed),procedural_clutter,4,50212,1,753,15
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,5,30265,1,217,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,3,30159,1,338,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,8,30424,1,247,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,0,40000,1,154,123
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,0,30000,1,484,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,6,30318,1,500,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,9,30477,1,288,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,6,40318,1,127,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),dense_maze,7,20371,1,468,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,5,40265,1,146,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,1,40053,1,606,10
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,2,40106,0,800,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,4,40212,1,431,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,9,40477,1,222,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,7,40371,1,418,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,1,50053,1,123,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,3,50159,1,72,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,8,40424,1,275,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,4,50212,1,68,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),bimodal_fork,7,30371,1,573,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,0,50000,1,333,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,2,50106,0,800,593
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,6,50318,1,166,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,8,50424,1,228,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,5,50265,1,324,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,9,50477,1,182,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,0,20000,1,233,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),figure_8,3,40159,1,419,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,2,20142,1,333,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,4,20284,1,279,0
+gate,gate_goal_seeking,GeoCut-BS (Ours),procedural_clutter,7,50371,1,564,9
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,6,20426,1,263,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,5,20355,1,382,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,7,20497,1,327,22
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,8,20568,1,272,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,0,40000,1,215,125
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,2,40142,1,162,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,3,40213,1,179,19
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,4,40284,1,161,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,1,40071,1,430,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,6,40426,1,262,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,1,20071,0,800,471
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,8,40568,1,178,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,3,20213,0,800,156
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,5,40355,1,503,62
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,3,50213,1,245,123
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,7,40497,1,379,73
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,2,50142,1,266,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,dense_maze,9,20639,0,800,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,0,50000,1,381,75
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,5,50355,1,233,3
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,6,50426,1,214,20
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,8,50568,1,204,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,0,20000,1,340,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,1,50071,0,800,244
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,2,20142,1,291,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,9,50639,1,392,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,4,20284,1,417,110
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,6,20426,1,222,0
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,7,50497,1,730,215
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,1,20071,1,735,318
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,5,20355,1,323,2
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,3,20213,1,444,40
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,0,40000,1,264,125
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,2,40142,1,162,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,8,20568,1,272,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,7,20497,1,292,38
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,1,40071,1,382,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,3,40213,1,174,19
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,4,40284,1,162,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,dense_maze,9,20639,1,474,14
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,6,40426,1,282,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,8,40568,1,391,61
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,5,40355,1,544,62
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,1,50071,1,358,199
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,procedural_clutter,4,50284,0,800,137
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,3,50213,1,245,123
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,0,50000,1,404,87
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,5,50355,1,225,5
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,6,50426,1,187,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,9,40639,1,581,19
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,8,50568,1,272,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,figure_8,7,40497,0,800,80
+gate,gate_n3_scaling,Euclidean Voronoi + BS-PF,figure_8,9,40639,0,800,225
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,0,20000,1,344,19
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,3,20213,1,264,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,7,50497,1,590,295
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,4,50284,0,800,152
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,2,50142,1,780,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,2,20142,1,360,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,1,20071,1,450,163
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,6,20426,1,206,0
+gate,gate_n3_scaling,Geodesic Voronoi + BS-PF,procedural_clutter,9,50639,1,445,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,4,20284,1,393,95
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,5,20355,1,306,38
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,9,20639,1,239,34
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,8,20568,1,289,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,2,40142,1,165,4
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,1,40071,1,209,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,3,40213,1,167,19
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,6,40426,1,158,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,5,40355,1,247,62
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,8,40568,1,143,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),dense_maze,7,20497,1,512,162
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,3,50213,1,226,107
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,2,50142,1,199,11
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,0,50000,1,285,86
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,7,40497,1,365,176
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,9,40639,1,382,100
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,4,50284,1,190,78
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,5,50355,1,280,11
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,6,50426,1,252,3
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,8,50568,1,235,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,1,50071,0,800,179
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,0,40000,0,800,369
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,9,50639,1,736,0
+gate,gate_n3_scaling,GeoCut-BS (Ours),procedural_clutter,7,50497,0,800,528
+gate,gate_n3_scaling,GeoCut-BS (Ours),figure_8,4,40284,0,800,257

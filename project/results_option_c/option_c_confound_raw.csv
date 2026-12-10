@@ -1,0 +1,701 @@
+suite,condition,policy,preset,episode,seed,captured,ttc,overlap_steps,mean_sep,flank_angle,bytes_belief,bytes_intent,bandwidth_Bps,plan_ms_per_step,mcts_calls
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,3,10111,1,198,0,388.21,93.11,0,0,0.0,7.536,10
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,7,10259,1,317,0,394.83,83.29,0,0,0.0,8.848,17
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,8,10296,0,1000,0,274.44,0.0,0,0,0.0,1.465,4
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,4,10148,1,779,0,424.28,138.65,0,0,0.0,14.202,78
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,1,10037,1,813,0,409.68,25.93,0,0,0.0,13.941,71
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,6,10222,0,1000,0,339.12,0.0,0,0,0.0,11.708,72
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,10,10370,1,457,0,389.44,14.43,0,0,0.0,10.071,36
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,0,10000,0,1000,0,466.11,0.0,0,0,0.0,14.512,94
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,5,10185,0,1000,155,226.02,0.0,0,0,0.0,14.112,94
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,9,10333,0,1000,0,426.29,0.0,0,0,0.0,9.694,70
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,2,10074,0,1000,0,554.55,0.0,0,0,0.0,16.996,116
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,17,10629,1,546,0,338.32,57.49,0,0,0.0,5.104,24
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,12,10444,0,1000,0,335.89,0.0,0,0,0.0,6.833,57
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,18,10666,1,482,0,496.79,41.33,0,0,0.0,11.216,49
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,20,10740,1,317,0,436.03,50.16,0,0,0.0,3.977,10
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,14,10518,0,1000,0,483.22,0.0,0,0,0.0,7.518,64
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,11,10407,0,1000,50,476.26,0.0,0,0,0.0,12.46,109
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,16,10592,0,1000,0,527.08,0.0,0,0,0.0,7.853,64
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,15,10555,0,1000,0,439.38,0.0,0,0,0.0,8.02,68
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,13,10481,0,1000,51,456.45,0.0,0,0,0.0,11.347,97
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,22,10814,1,388,0,399.93,109.55,0,0,0.0,8.648,29
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,19,10703,0,1000,0,371.62,0.0,0,0,0.0,4.975,40
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,24,10888,1,330,0,516.32,20.27,0,0,0.0,8.093,22
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,2,20074,1,757,0,307.63,77.3,0,0,0.0,2.844,11
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,3,20111,1,334,0,354.48,48.41,0,0,0.0,7.456,17
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,0,20000,1,472,0,437.11,117.15,0,0,0.0,12.857,49
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,21,10777,0,1000,0,457.77,0.0,0,0,0.0,7.81,77
+confound,mujoco_confound,Local PF Only (No Comm),u_trap,23,10851,1,857,0,505.99,18.01,0,0,0.0,8.805,72
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,1,20037,1,588,0,252.42,74.75,0,0,0.0,13.658,61
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,5,20185,1,327,7,155.1,8.8,0,0,0.0,17.514,44
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,4,20148,0,1000,0,234.29,0.0,0,0,0.0,6.405,59
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,7,20259,1,725,0,355.76,24.79,0,0,0.0,8.257,47
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,9,20333,0,1000,0,264.79,0.0,0,0,0.0,2.047,13
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,11,20407,1,714,0,329.7,53.34,0,0,0.0,3.847,22
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,6,20222,1,647,0,334.96,107.59,0,0,0.0,10.347,51
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,10,20370,0,1000,0,299.68,0.0,0,0,0.0,4.423,43
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,12,20444,0,1000,0,222.33,0.0,0,0,0.0,3.268,25
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,8,20296,0,1000,0,419.51,0.0,0,0,0.0,9.643,101
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,18,20666,1,248,0,249.42,42.99,0,0,0.0,4.027,7
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,21,20777,1,670,0,315.04,19.81,0,0,0.0,5.874,29
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,13,20481,0,1000,0,317.4,0.0,0,0,0.0,10.659,96
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,17,20629,0,1000,15,208.05,0.0,0,0,0.0,10.504,88
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,19,20703,1,695,222,154.38,4.3,0,0,0.0,13.103,65
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,15,20555,0,1000,0,253.64,0.0,0,0,0.0,11.151,80
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,16,20592,0,1000,0,306.11,0.0,0,0,0.0,12.743,98
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,20,20740,0,1000,0,232.64,0.0,0,0,0.0,7.059,56
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,22,20814,1,556,0,230.07,78.58,0,0,0.0,4.5,18
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,14,20518,0,1000,227,301.04,0.0,0,0,0.0,15.099,84
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,2,30074,1,317,0,530.01,24.91,0,0,0.0,7.97,20
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,23,20851,1,500,0,285.55,4.66,0,0,0.0,12.989,54
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,0,30000,0,1000,0,345.51,0.0,0,0,0.0,2.807,19
+confound,mujoco_confound,Local PF Only (No Comm),dense_maze,24,20888,0,1000,0,299.25,0.0,0,0,0.0,5.331,49
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,1,30037,0,1000,0,404.77,0.0,0,0,0.0,5.547,51
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,5,30185,1,790,0,499.16,59.97,0,0,0.0,9.218,52
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,0,0.0,0.755,0
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,6,30222,0,1000,0,453.79,0.0,0,0,0.0,4.46,34
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,7,30259,1,557,0,378.63,2.54,0,0,0.0,13.521,57
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,4,30148,0,1000,0,405.68,0.0,0,0,0.0,9.649,73
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,3,30111,0,1000,0,519.28,0.0,0,0,0.0,11.957,93
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,9,30333,0,1000,0,361.29,0.0,0,0,0.0,2.598,15
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,0,0.0,0.55,0
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,10,30370,1,681,0,440.78,48.28,0,0,0.0,11.196,54
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,14,30518,0,1000,0,331.07,0.0,0,0,0.0,0.942,3
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,18,30666,1,339,0,307.76,164.81,0,0,0.0,11.346,24
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,12,30444,0,1000,0,200.87,0.0,0,0,0.0,7.512,67
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,19,30703,1,315,0,341.11,78.53,0,0,0.0,8.83,21
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,15,30555,0,1000,0,485.4,0.0,0,0,0.0,5.732,45
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,16,30592,0,1000,0,442.06,0.0,0,0,0.0,6.963,52
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,20,30740,1,849,0,437.51,86.38,0,0,0.0,2.627,13
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,13,30481,0,1000,0,451.73,0.0,0,0,0.0,11.185,86
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,17,30629,0,1000,0,365.51,0.0,0,0,0.0,7.489,57
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,0,40000,1,312,19,109.17,97.47,0,0,0.0,10.087,25
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,21,30777,0,1000,0,305.18,0.0,0,0,0.0,4.163,33
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,23,30851,0,1000,0,397.28,0.0,0,0,0.0,6.628,28
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,24,30888,0,1000,0,405.48,0.0,0,0,0.0,5.258,35
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,2,40074,1,713,0,495.91,39.46,0,0,0.0,6.886,36
+confound,mujoco_confound,Local PF Only (No Comm),bimodal_fork,22,30814,0,1000,0,396.52,0.0,0,0,0.0,10.672,85
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,5,40185,1,914,0,334.89,36.19,0,0,0.0,2.031,13
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,3,40111,0,1000,0,367.59,0.0,0,0,0.0,5.083,35
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,1,40037,0,1000,0,260.4,0.0,0,0,0.0,8.766,66
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,4,40148,0,1000,0,324.36,0.0,0,0,0.0,5.834,47
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,8,40296,1,454,0,348.99,34.47,0,0,0.0,10.215,45
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,7,40259,0,1000,13,270.45,0.0,0,0,0.0,5.036,46
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,6,40222,1,946,0,461.67,22.98,0,0,0.0,7.491,67
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,9,40333,0,1000,0,389.3,0.0,0,0,0.0,3.432,30
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,10,40370,0,1000,0,384.95,0.0,0,0,0.0,4.548,43
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,17,40629,1,360,0,343.02,73.79,0,0,0.0,1.738,5
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,12,40444,0,1000,0,491.17,0.0,0,0,0.0,4.178,40
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,11,40407,0,1000,61,232.44,0.0,0,0,0.0,8.019,74
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,13,40481,0,1000,0,269.57,0.0,0,0,0.0,4.381,39
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,15,40555,0,1000,0,100.04,0.0,0,0,0.0,0.501,0
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,16,40592,1,782,0,344.4,102.79,0,0,0.0,3.87,29
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,23,40851,1,350,0,496.75,42.55,0,0,0.0,9.721,36
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,19,40703,0,1000,0,248.67,0.0,0,0,0.0,2.298,19
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,14,40518,0,1000,56,390.95,0.0,0,0,0.0,10.56,113
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,20,40740,1,693,47,177.05,57.28,0,0,0.0,6.149,39
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,18,40666,0,1000,8,287.9,0.0,0,0,0.0,5.564,51
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,24,40888,0,1000,0,105.28,0.0,0,0,0.0,0.491,0
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,22,40814,0,1000,0,291.25,0.0,0,0,0.0,5.145,52
+confound,mujoco_confound,Local PF Only (No Comm),figure_8,21,40777,0,1000,91,236.72,0.0,0,0,0.0,5.875,52
+confound,mujoco_confound,Belief Only,u_trap,7,10259,1,185,0,266.35,40.37,2032,0,439.35,8.184,15
+confound,mujoco_confound,Belief Only,u_trap,4,10148,1,832,0,548.31,1.31,11392,0,547.69,10.395,83
+confound,mujoco_confound,Belief Only,u_trap,3,10111,1,815,0,475.94,59.77,19056,0,935.26,12.328,98
+confound,mujoco_confound,Belief Only,u_trap,1,10037,0,1000,0,337.85,0.0,3952,0,158.08,9.736,112
+confound,mujoco_confound,Belief Only,u_trap,8,10296,0,1000,0,274.44,0.0,896,0,35.84,1.287,8
+confound,mujoco_confound,Belief Only,u_trap,0,10000,0,1000,118,201.56,0.0,13696,0,547.84,12.31,118
+confound,mujoco_confound,Belief Only,u_trap,2,10074,0,1000,0,217.73,0.0,4800,0,192.0,11.682,109
+confound,mujoco_confound,Belief Only,u_trap,5,10185,0,1000,0,213.07,0.0,4368,0,174.72,11.634,109
+confound,mujoco_confound,Belief Only,u_trap,10,10370,1,345,0,344.04,91.63,6688,0,775.42,13.444,39
+confound,mujoco_confound,Belief Only,u_trap,6,10222,0,1000,0,384.66,0.0,15712,0,628.48,12.11,110
+confound,mujoco_confound,Belief Only,u_trap,12,10444,1,496,0,312.38,82.38,5584,0,450.32,9.299,40
+confound,mujoco_confound,Belief Only,u_trap,13,10481,1,634,0,462.19,6.09,7936,0,500.69,9.892,56
+confound,mujoco_confound,Belief Only,u_trap,16,10592,1,396,0,470.09,21.81,5600,0,565.66,12.715,42
+confound,mujoco_confound,Belief Only,u_trap,9,10333,0,1000,0,303.73,0.0,8320,0,332.8,9.829,82
+confound,mujoco_confound,Belief Only,u_trap,20,10740,1,317,0,490.59,51.96,2496,0,314.95,8.379,21
+confound,mujoco_confound,Belief Only,u_trap,17,10629,1,616,0,411.1,18.63,6896,0,447.79,11.988,58
+confound,mujoco_confound,Belief Only,u_trap,11,10407,0,1000,0,442.62,0.0,13344,0,533.76,14.065,113
+confound,mujoco_confound,Belief Only,u_trap,14,10518,0,1000,0,336.24,0.0,5440,0,217.6,12.94,122
+confound,mujoco_confound,Belief Only,u_trap,15,10555,0,1000,0,410.56,0.0,14464,0,578.56,11.126,91
+confound,mujoco_confound,Belief Only,u_trap,22,10814,1,419,0,375.91,62.38,6176,0,589.59,9.182,36
+confound,mujoco_confound,Belief Only,u_trap,21,10777,1,499,0,554.01,56.75,6768,0,542.53,13.169,60
+confound,mujoco_confound,Belief Only,u_trap,18,10666,0,1000,26,233.49,0.0,2880,0,115.2,13.539,117
+confound,mujoco_confound,Belief Only,u_trap,19,10703,0,1000,0,434.22,0.0,12960,0,518.4,9.543,78
+confound,mujoco_confound,Belief Only,u_trap,24,10888,1,349,0,384.09,23.01,7648,0,876.56,14.97,45
+confound,mujoco_confound,Belief Only,dense_maze,5,20185,1,98,0,216.73,89.18,2304,0,940.41,17.938,13
+confound,mujoco_confound,Belief Only,u_trap,23,10851,0,1000,0,248.54,0.0,2384,0,95.36,9.856,99
+confound,mujoco_confound,Belief Only,dense_maze,2,20074,0,1000,0,311.75,0.0,6720,0,268.8,6.682,56
+confound,mujoco_confound,Belief Only,dense_maze,1,20037,1,743,54,185.99,27.25,14528,0,782.13,14.97,85
+confound,mujoco_confound,Belief Only,dense_maze,0,20000,0,1000,23,244.18,0.0,6064,0,242.56,13.303,115
+confound,mujoco_confound,Belief Only,dense_maze,4,20148,0,1000,28,373.14,0.0,16320,0,652.8,14.434,110
+confound,mujoco_confound,Belief Only,dense_maze,7,20259,0,1000,0,474.94,0.0,11328,0,453.12,11.512,84
+confound,mujoco_confound,Belief Only,dense_maze,3,20111,0,1000,0,301.38,0.0,11568,0,462.72,16.158,119
+confound,mujoco_confound,Belief Only,dense_maze,9,20333,0,1000,0,257.72,0.0,176,0,7.04,3.562,26
+confound,mujoco_confound,Belief Only,dense_maze,6,20222,0,1000,0,291.61,0.0,10688,0,427.52,13.557,88
+confound,mujoco_confound,Belief Only,dense_maze,8,20296,1,851,139,174.22,64.63,3312,0,155.68,12.557,99
+confound,mujoco_confound,Belief Only,dense_maze,11,20407,1,923,0,321.61,36.45,1584,0,68.65,6.362,49
+confound,mujoco_confound,Belief Only,dense_maze,10,20370,0,1000,0,234.06,0.0,1728,0,69.12,9.781,80
+confound,mujoco_confound,Belief Only,dense_maze,12,20444,0,1000,0,247.21,0.0,1472,0,58.88,6.142,47
+confound,mujoco_confound,Belief Only,dense_maze,14,20518,1,706,0,477.76,31.5,7952,0,450.54,16.426,87
+confound,mujoco_confound,Belief Only,dense_maze,13,20481,0,1000,19,205.97,0.0,11600,0,464.0,13.103,109
+confound,mujoco_confound,Belief Only,dense_maze,17,20629,1,968,0,267.2,54.58,7952,0,328.6,11.216,87
+confound,mujoco_confound,Belief Only,dense_maze,15,20555,0,1000,0,340.98,0.0,592,0,23.68,11.576,83
+confound,mujoco_confound,Belief Only,dense_maze,16,20592,1,971,0,301.2,64.31,4992,0,205.64,15.02,119
+confound,mujoco_confound,Belief Only,dense_maze,18,20666,1,875,0,267.89,14.18,13808,0,631.22,15.184,94
+confound,mujoco_confound,Belief Only,dense_maze,19,20703,0,1000,0,377.17,0.0,5440,0,217.6,12.637,104
+confound,mujoco_confound,Belief Only,bimodal_fork,0,30000,0,1000,0,372.53,0.0,304,0,12.16,4.431,34
+confound,mujoco_confound,Belief Only,dense_maze,22,20814,1,784,0,287.12,109.51,4464,0,227.76,9.067,62
+confound,mujoco_confound,Belief Only,dense_maze,20,20740,0,1000,0,329.97,0.0,2688,0,107.52,13.655,111
+confound,mujoco_confound,Belief Only,dense_maze,21,20777,0,1000,0,285.2,0.0,2144,0,85.76,10.699,85
+confound,mujoco_confound,Belief Only,bimodal_fork,2,30074,1,418,0,553.89,104.53,4240,0,405.74,13.624,51
+confound,mujoco_confound,Belief Only,dense_maze,23,20851,1,892,210,188.25,11.86,9856,0,441.97,12.614,101
+confound,mujoco_confound,Belief Only,dense_maze,24,20888,0,1000,36,239.72,0.0,1936,0,77.44,11.912,98
+confound,mujoco_confound,Belief Only,bimodal_fork,1,30037,0,1000,0,489.36,0.0,5184,0,207.36,10.081,85
+confound,mujoco_confound,Belief Only,bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,0,0.0,0.66,0
+confound,mujoco_confound,Belief Only,bimodal_fork,3,30111,1,715,0,322.62,32.21,14272,0,798.43,11.848,65
+confound,mujoco_confound,Belief Only,bimodal_fork,9,30333,0,1000,0,353.67,0.0,1952,0,78.08,2.44,16
+confound,mujoco_confound,Belief Only,bimodal_fork,6,30222,0,1000,0,392.79,0.0,864,0,34.56,8.149,70
+confound,mujoco_confound,Belief Only,bimodal_fork,7,30259,1,679,0,409.7,75.86,12736,0,750.28,15.844,81
+confound,mujoco_confound,Belief Only,bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,0,0.0,0.601,0
+confound,mujoco_confound,Belief Only,bimodal_fork,5,30185,0,1000,0,582.67,0.0,11184,0,447.36,11.851,87
+confound,mujoco_confound,Belief Only,bimodal_fork,4,30148,0,1000,0,466.97,0.0,17696,0,707.84,14.388,105
+confound,mujoco_confound,Belief Only,bimodal_fork,10,30370,1,618,0,460.97,69.7,10112,0,654.5,15.967,69
+confound,mujoco_confound,Belief Only,bimodal_fork,12,30444,1,555,0,434.1,167.9,6624,0,477.41,14.213,60
+confound,mujoco_confound,Belief Only,bimodal_fork,14,30518,0,1000,0,331.52,0.0,640,0,25.6,1.311,6
+confound,mujoco_confound,Belief Only,bimodal_fork,15,30555,1,519,0,563.33,124.9,4432,0,341.58,13.981,52
+confound,mujoco_confound,Belief Only,bimodal_fork,20,30740,1,880,0,450.0,63.09,3712,0,168.73,4.023,25
+confound,mujoco_confound,Belief Only,bimodal_fork,17,30629,0,1000,0,475.43,0.0,432,0,17.28,10.48,91
+confound,mujoco_confound,Belief Only,bimodal_fork,13,30481,0,1000,0,351.57,0.0,5920,0,236.8,15.297,126
+confound,mujoco_confound,Belief Only,bimodal_fork,21,30777,0,1000,0,258.85,0.0,160,0,6.4,7.248,65
+confound,mujoco_confound,Belief Only,bimodal_fork,18,30666,0,1000,0,344.14,0.0,4768,0,190.72,11.999,111
+confound,mujoco_confound,Belief Only,bimodal_fork,16,30592,0,1000,0,645.72,0.0,14608,0,584.32,15.142,116
+confound,mujoco_confound,Belief Only,bimodal_fork,22,30814,0,1000,0,437.91,0.0,15872,0,634.88,10.478,87
+confound,mujoco_confound,Belief Only,bimodal_fork,23,30851,0,1000,0,345.74,0.0,6784,0,271.36,7.417,53
+confound,mujoco_confound,Belief Only,bimodal_fork,19,30703,0,1000,0,246.53,0.0,30560,0,1222.4,18.445,134
+confound,mujoco_confound,Belief Only,bimodal_fork,24,30888,0,1000,0,464.07,0.0,5792,0,231.68,7.136,59
+confound,mujoco_confound,Belief Only,figure_8,2,40074,1,888,12,389.37,80.17,12784,0,575.86,9.065,72
+confound,mujoco_confound,Belief Only,figure_8,6,40222,1,548,0,339.67,11.87,2400,0,175.18,8.528,23
+confound,mujoco_confound,Belief Only,figure_8,3,40111,0,1000,0,470.72,0.0,10912,0,436.48,11.171,66
+confound,mujoco_confound,Belief Only,figure_8,8,40296,1,233,0,315.89,85.94,3424,0,587.81,20.625,18
+confound,mujoco_confound,Belief Only,figure_8,1,40037,0,1000,0,356.0,0.0,4400,0,176.0,14.805,111
+confound,mujoco_confound,Belief Only,figure_8,5,40185,0,1000,0,372.57,0.0,4528,0,181.12,6.898,34
+confound,mujoco_confound,Belief Only,figure_8,0,40000,1,960,19,196.52,116.54,8192,0,341.33,16.954,109
+confound,mujoco_confound,Belief Only,figure_8,7,40259,1,713,0,353.92,22.39,4752,0,266.59,9.969,37
+confound,mujoco_confound,Belief Only,figure_8,4,40148,0,1000,17,318.46,0.0,3712,0,148.48,15.124,114
+confound,mujoco_confound,Belief Only,figure_8,9,40333,0,1000,0,336.22,0.0,4512,0,180.48,5.392,53
+confound,mujoco_confound,Belief Only,figure_8,15,40555,0,1000,0,100.04,0.0,0,0,0.0,0.5,0
+confound,mujoco_confound,Belief Only,figure_8,12,40444,1,757,0,474.32,17.09,7232,0,382.14,7.261,53
+confound,mujoco_confound,Belief Only,figure_8,16,40592,1,426,0,310.02,106.96,1376,0,129.2,2.728,10
+confound,mujoco_confound,Belief Only,figure_8,17,40629,1,360,0,337.34,80.88,1408,0,156.44,3.111,11
+confound,mujoco_confound,Belief Only,figure_8,11,40407,0,1000,0,246.58,0.0,656,0,26.24,6.359,65
+confound,mujoco_confound,Belief Only,figure_8,10,40370,1,916,0,526.76,113.04,10992,0,480.0,8.707,74
+confound,mujoco_confound,Belief Only,figure_8,18,40666,1,499,0,320.19,113.67,2656,0,212.91,4.702,22
+confound,mujoco_confound,Belief Only,figure_8,13,40481,0,1000,0,327.92,0.0,6864,0,274.56,8.219,78
+confound,mujoco_confound,Belief Only,figure_8,14,40518,0,1000,131,216.56,0.0,2432,0,97.28,8.114,92
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,1,10037,1,182,0,424.1,74.38,2224,0,488.79,9.338,17
+confound,mujoco_confound,Belief Only,figure_8,24,40888,0,1000,0,105.28,0.0,0,0,0.0,0.509,0
+confound,mujoco_confound,Belief Only,figure_8,19,40703,0,1000,0,271.9,0.0,2048,0,81.92,4.521,36
+confound,mujoco_confound,Belief Only,figure_8,20,40740,0,1000,47,244.05,0.0,944,0,37.76,6.998,70
+confound,mujoco_confound,Belief Only,figure_8,22,40814,0,1000,18,186.82,0.0,1072,0,42.88,10.603,89
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,3,10111,1,437,0,368.06,5.62,8640,0,790.85,14.406,50
+confound,mujoco_confound,Belief Only,figure_8,21,40777,1,950,0,403.16,94.87,15344,0,646.06,14.432,122
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,7,10259,1,185,0,263.53,40.91,2032,0,439.35,8.755,15
+confound,mujoco_confound,Belief Only,figure_8,23,40851,0,1000,19,322.86,0.0,1184,0,47.36,13.574,120
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,0,10000,0,1000,7,460.64,0.0,12128,0,485.12,12.964,114
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,2,10074,0,1000,0,226.6,0.0,9728,0,389.12,13.918,119
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,4,10148,1,874,0,474.07,26.62,15568,0,712.49,12.405,93
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,10,10370,1,345,0,341.69,79.48,6704,0,777.28,11.285,39
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,8,10296,0,1000,0,274.49,0.0,896,0,35.84,1.236,8
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,5,10185,0,1000,0,324.08,0.0,6032,0,241.28,12.454,111
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,11,10407,1,533,0,391.6,89.67,6992,0,524.73,11.964,56
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,13,10481,1,379,0,467.5,81.15,3856,0,406.97,9.961,28
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,14,10518,1,308,0,481.47,6.33,4832,0,627.53,13.297,33
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,6,10222,0,1000,0,304.54,0.0,13040,0,521.6,11.682,101
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,9,10333,0,1000,0,273.8,0.0,13104,0,524.16,10.29,91
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,12,10444,1,641,0,261.61,54.87,12464,0,777.78,11.978,66
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,15,10555,1,782,0,322.12,132.89,6544,0,334.73,9.058,61
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,21,10777,1,227,0,462.27,45.11,2416,0,425.73,13.1,28
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,22,10814,1,387,0,509.79,56.94,4576,0,472.97,9.702,36
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,16,10592,0,1000,351,194.05,0.0,3072,0,122.88,9.518,102
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,17,10629,0,1000,0,385.85,0.0,2240,0,89.6,8.418,97
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,19,10703,0,1000,0,259.56,0.0,1424,0,56.96,7.865,75
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,18,10666,0,1000,0,351.75,0.0,1648,0,65.92,11.194,118
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,20,10740,1,943,0,451.07,66.61,12512,0,530.73,9.837,90
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,23,10851,0,1000,0,244.85,0.0,1040,0,41.6,7.827,87
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,5,20185,1,192,0,188.26,11.21,3392,0,706.67,13.623,22
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,2,20074,1,794,0,310.34,71.19,3424,0,172.49,3.853,28
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),u_trap,24,10888,1,871,0,346.3,24.89,18032,0,828.11,13.173,112
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,0,20000,0,1000,0,316.05,0.0,1856,0,74.24,12.957,122
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,8,20296,1,418,0,349.53,4.99,2176,0,208.23,13.078,48
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,4,20148,1,824,0,426.54,42.4,14432,0,700.58,13.07,89
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,1,20037,0,1000,86,163.68,0.0,7680,0,307.2,13.848,113
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,9,20333,0,1000,0,259.77,0.0,176,0,7.04,3.148,26
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,3,20111,0,1000,174,225.15,0.0,3872,0,154.88,14.783,117
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,7,20259,0,1000,0,432.02,0.0,10704,0,428.16,10.859,82
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,6,20222,0,1000,0,240.58,0.0,13312,0,532.48,13.219,105
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,11,20407,0,1000,0,280.21,0.0,4976,0,199.04,6.809,62
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,10,20370,0,1000,0,312.57,0.0,2304,0,92.16,8.964,82
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,12,20444,0,1000,0,270.01,0.0,6576,0,263.04,5.761,46
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,17,20629,1,631,47,199.54,51.64,4560,0,289.06,8.043,47
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,13,20481,0,1000,0,309.4,0.0,5776,0,231.04,11.265,103
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,15,20555,1,877,0,252.41,88.1,5056,0,230.6,11.083,76
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,19,20703,1,442,0,216.68,39.39,3728,0,337.38,9.942,32
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,16,20592,0,1000,70,231.59,0.0,4928,0,197.12,12.717,119
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,14,20518,0,1000,0,450.71,0.0,11072,0,442.88,16.45,124
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,20,20740,0,1000,0,298.67,0.0,944,0,37.76,10.564,83
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,18,20666,0,1000,0,304.34,0.0,21808,0,872.32,15.96,111
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,21,20777,0,1000,72,235.68,0.0,1104,0,44.16,11.317,86
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,0,30000,0,1000,0,355.54,0.0,304,0,12.16,4.637,34
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,22,20814,1,987,66,207.89,0.61,3488,0,141.36,11.084,86
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,24,20888,0,1000,0,297.75,0.0,1120,0,44.8,11.149,99
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),dense_maze,23,20851,0,1000,143,177.66,0.0,7824,0,312.96,14.197,115
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,3,30111,1,481,0,372.83,39.84,4096,0,340.62,8.517,34
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,7,30259,1,191,0,337.59,28.65,3072,0,643.35,15.601,26
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,1,30037,0,1000,238,228.11,0.0,3136,0,125.44,11.717,95
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,0,0.0,0.592,0
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,10,30370,1,291,0,429.79,22.41,3952,0,543.23,12.522,30
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,2,30074,0,1000,0,418.4,0.0,688,0,27.52,14.061,108
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,0,0.0,0.539,0
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,6,30222,0,1000,0,319.28,0.0,864,0,34.56,7.588,72
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,9,30333,0,1000,0,357.2,0.0,2144,0,85.76,2.373,16
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,5,30185,0,1000,0,409.41,0.0,1008,0,40.32,10.173,84
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,4,30148,0,1000,33,237.68,0.0,13600,0,544.0,12.257,103
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,14,30518,0,1000,0,331.52,0.0,640,0,25.6,2.09,6
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,15,30555,1,599,0,528.59,86.98,2432,0,162.4,12.854,60
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,12,30444,0,1000,94,318.62,0.0,944,0,37.76,12.12,103
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,20,30740,1,879,0,412.52,42.96,3696,0,168.19,4.019,28
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,13,30481,1,774,0,471.12,94.75,23504,0,1214.68,18.503,104
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,16,30592,0,1000,0,381.79,0.0,8208,0,328.32,13.275,109
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,19,30703,1,702,169,120.47,55.4,12880,0,733.9,16.649,90
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,17,30629,0,1000,0,250.49,0.0,2928,0,117.12,14.103,126
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,0,40000,1,206,19,115.43,50.8,1376,0,267.18,6.765,12
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,18,30666,0,1000,0,316.3,0.0,5104,0,204.16,15.491,115
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,21,30777,0,1000,0,339.76,0.0,2864,0,114.56,8.261,75
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,24,30888,0,1000,0,413.67,0.0,464,0,18.56,5.829,55
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,23,30851,0,1000,23,312.06,0.0,10224,0,408.96,7.519,53
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),bimodal_fork,22,30814,0,1000,0,488.52,0.0,14736,0,589.44,10.812,82
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,5,40185,0,1000,0,366.66,0.0,4528,0,181.12,4.66,37
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,3,40111,0,1000,0,458.19,0.0,6128,0,245.12,7.955,61
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,2,40074,0,1000,0,333.2,0.0,18992,0,759.68,10.893,94
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,1,40037,0,1000,0,323.32,0.0,10992,0,439.68,14.086,121
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,4,40148,0,1000,48,220.49,0.0,1296,0,51.84,12.567,108
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,7,40259,1,884,166,184.27,31.21,12960,0,586.43,8.113,62
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,6,40222,0,1000,5,310.64,0.0,1360,0,54.4,9.257,75
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,8,40296,1,720,0,317.02,79.87,15600,0,866.67,13.106,83
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,11,40407,1,626,0,301.74,3.17,4384,0,280.13,7.147,38
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,9,40333,0,1000,0,381.75,0.0,5184,0,207.36,6.493,55
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,10,40370,0,1000,0,385.24,0.0,2288,0,91.52,8.472,75
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,16,40592,1,511,0,318.46,11.47,2736,0,214.17,5.088,23
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,15,40555,0,1000,0,100.04,0.0,0,0,0.0,0.551,0
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,12,40444,0,1000,0,507.54,0.0,10656,0,426.24,9.343,85
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,13,40481,0,1000,0,233.21,0.0,3616,0,144.64,8.622,77
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,18,40666,1,742,0,394.05,46.09,6544,0,352.78,8.024,51
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,14,40518,0,1000,465,134.16,0.0,3568,0,142.72,11.396,116
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,19,40703,1,946,0,298.65,42.14,3664,0,154.93,3.851,29
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,17,40629,0,1000,0,247.49,0.0,8480,0,339.2,10.573,93
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,20,40740,0,1000,47,315.77,0.0,1952,0,78.08,8.37,77
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,24,40888,0,1000,0,105.28,0.0,0,0,0.0,0.58,0
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,22,40814,1,687,0,229.61,140.61,5696,0,331.64,11.684,65
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,21,40777,0,1000,56,236.78,0.0,624,0,24.96,11.446,91
+confound,mujoco_confound,ID Tie-Break (No Intent Comm),figure_8,23,40851,1,788,0,442.7,38.3,7168,0,363.86,13.792,100
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,4,10148,1,431,0,502.76,103.43,4640,0,430.63,9.521,34
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,2,10074,1,564,0,321.66,123.42,3760,0,266.67,13.001,61
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,0,10000,1,789,61,338.31,67.74,13104,0,664.33,13.677,92
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,7,10259,1,185,0,266.35,40.37,2032,0,439.35,8.904,15
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,1,10037,0,1000,0,337.85,0.0,3952,0,158.08,11.517,112
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,8,10296,0,1000,0,274.44,0.0,896,0,35.84,1.539,8
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,12,10444,1,474,0,306.35,90.61,5232,0,441.52,10.113,38
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,3,10111,1,968,0,448.89,56.33,25104,0,1037.36,15.491,122
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,5,10185,0,1000,0,318.92,0.0,9184,0,367.36,13.941,115
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,6,10222,0,1000,0,283.82,0.0,2144,0,85.76,11.858,104
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,9,10333,0,1000,0,317.08,0.0,8320,0,332.8,10.344,85
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,11,10407,1,812,0,478.52,48.53,8016,0,394.88,13.382,89
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,17,10629,1,387,0,342.67,75.18,4032,0,416.74,9.082,27
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,10,10370,0,1000,8,359.18,0.0,17280,0,691.2,14.216,112
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,16,10592,1,386,0,385.37,80.94,5440,0,563.73,12.934,38
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,13,10481,0,1000,0,498.32,0.0,13792,0,551.68,13.158,103
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,21,10777,1,311,0,515.84,67.59,3760,0,483.6,15.437,39
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,19,10703,1,761,0,357.36,35.03,5744,0,301.92,8.761,48
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,20,10740,1,500,0,563.82,40.84,5424,0,433.92,11.475,42
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,18,10666,1,640,23,219.09,2.29,8768,0,548.0,15.668,80
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,15,10555,0,1000,0,458.63,0.0,18352,0,734.08,11.861,92
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,14,10518,0,1000,0,453.75,0.0,18528,0,741.12,15.126,121
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,22,10814,1,639,0,508.01,72.12,8608,0,538.84,12.806,64
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,24,10888,1,288,16,323.83,40.77,7200,0,1000.0,17.154,39
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,5,20185,1,98,0,216.73,89.18,2304,0,940.41,22.575,13
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,2,20074,1,728,0,304.13,20.08,2368,0,130.11,3.71,19
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,1,20037,1,541,0,239.61,177.61,4576,0,338.34,17.03,59
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,4,20148,1,530,0,456.66,93.38,6480,0,489.06,13.953,54
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),u_trap,23,10851,0,1000,0,238.09,0.0,656,0,26.24,11.585,101
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,0,20000,0,1000,334,148.97,0.0,3760,0,150.4,15.062,118
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,6,20222,1,742,0,271.78,170.86,9184,0,495.09,13.738,63
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,9,20333,0,1000,0,257.35,0.0,224,0,8.96,3.627,25
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,7,20259,0,1000,0,309.34,0.0,12736,0,509.44,12.293,85
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,3,20111,0,1000,51,286.61,0.0,3888,0,155.52,17.633,118
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,8,20296,0,1000,32,246.54,0.0,3472,0,138.88,12.483,111
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,10,20370,0,1000,0,347.04,0.0,1424,0,56.96,7.269,65
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,13,20481,1,459,0,280.35,20.15,2864,0,249.59,8.172,31
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,11,20407,0,1000,0,355.47,0.0,528,0,21.12,7.286,56
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,12,20444,0,1000,0,217.11,0.0,2672,0,106.88,6.709,48
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,19,20703,1,341,0,239.95,28.01,3264,0,382.87,8.732,22
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,18,20666,1,480,53,225.47,38.83,7664,0,638.67,12.135,41
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,17,20629,1,636,0,321.34,51.01,4368,0,274.72,10.025,47
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,16,20592,0,1000,0,284.98,0.0,1216,0,48.64,13.887,119
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,15,20555,0,1000,0,299.13,0.0,3168,0,126.72,13.065,92
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,14,20518,1,763,0,367.28,88.34,13920,0,729.75,20.686,98
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,22,20814,1,860,0,295.39,46.94,5680,0,264.19,10.547,70
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,21,20777,0,1000,0,320.38,0.0,384,0,15.36,9.479,69
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,20,20740,0,1000,0,374.59,0.0,6448,0,257.92,14.493,115
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,24,20888,0,1000,0,267.34,0.0,816,0,32.64,8.865,86
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,0,30000,0,1000,0,372.53,0.0,304,0,12.16,4.777,34
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,2,30074,1,588,0,587.46,136.33,6960,0,473.47,13.628,68
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),dense_maze,23,20851,0,1000,0,273.45,0.0,13872,0,554.88,15.075,122
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,1,30037,1,997,0,391.6,39.34,4896,0,196.43,11.906,94
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,0,0.0,0.593,0
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,5,30185,1,739,0,499.29,62.61,9488,0,513.56,10.464,56
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,3,30111,1,905,0,307.22,106.7,20352,0,899.54,12.933,90
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,7,30259,1,546,0,390.53,39.41,8752,0,641.17,13.687,61
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,6,30222,0,1000,0,392.59,0.0,864,0,34.56,7.8,69
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,9,30333,0,1000,0,353.82,0.0,1952,0,78.08,2.309,16
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,4,30148,0,1000,0,466.64,0.0,17696,0,707.84,13.563,105
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,0,0.0,0.537,0
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,13,30481,1,293,0,373.91,85.76,4704,0,642.18,13.905,35
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,14,30518,0,1000,0,331.52,0.0,640,0,25.6,1.072,6
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,12,30444,1,704,0,368.61,44.91,9456,0,537.27,12.664,80
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,10,30370,1,742,0,483.61,100.06,11168,0,602.05,14.108,85
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,16,30592,1,823,0,673.34,42.41,12912,0,627.56,12.187,92
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,20,30740,0,1000,0,467.07,0.0,5632,0,225.28,5.074,42
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,17,30629,1,923,0,510.56,73.64,5120,0,221.89,11.681,112
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,15,30555,0,1000,0,483.14,0.0,14064,0,562.56,12.28,109
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,22,30814,1,700,0,534.94,122.54,5840,0,333.71,7.326,46
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,21,30777,0,1000,0,391.99,0.0,5760,0,230.4,7.517,69
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,18,30666,0,1000,0,448.4,0.0,18416,0,736.64,14.757,123
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,23,30851,1,900,0,395.15,102.37,5184,0,230.4,4.374,39
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,19,30703,0,1000,0,258.06,0.0,16160,0,646.4,14.382,124
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,2,40074,1,512,0,456.66,79.01,3408,0,266.25,5.266,28
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),bimodal_fork,24,30888,0,1000,0,464.07,0.0,5792,0,231.68,6.435,59
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,6,40222,1,548,0,339.67,11.87,2400,0,175.18,4.732,23
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,3,40111,1,754,0,429.66,67.11,6720,0,356.5,6.22,44
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,8,40296,1,244,0,314.26,139.5,3776,0,619.02,8.682,20
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,5,40185,0,1000,0,379.51,0.0,4736,0,189.44,4.215,36
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,0,40000,0,1000,199,148.55,0.0,9392,0,375.68,11.95,112
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,1,40037,0,1000,0,349.64,0.0,4208,0,168.32,11.528,113
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,7,40259,1,797,0,298.3,26.91,6096,0,305.95,6.547,51
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,10,40370,1,572,0,438.66,68.1,4128,0,288.67,5.515,30
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,4,40148,0,1000,241,153.75,0.0,640,0,25.6,10.633,109
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,9,40333,0,1000,0,334.88,0.0,4256,0,170.24,5.86,57
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,17,40629,1,360,0,337.34,80.88,1408,0,156.44,3.517,11
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,15,40555,0,1000,0,100.04,0.0,0,0,0.0,0.496,0
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,12,40444,1,718,0,487.85,135.89,6608,0,368.13,6.949,48
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,18,40666,1,532,0,336.62,158.01,3184,0,239.4,5.376,26
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,11,40407,0,1000,0,224.07,0.0,2080,0,83.2,9.824,86
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,14,40518,0,1000,78,196.19,0.0,304,0,12.16,6.798,79
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,13,40481,0,1000,107,212.6,0.0,5840,0,233.6,8.299,75
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,16,40592,1,891,0,453.95,33.86,9184,0,412.3,7.981,66
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,19,40703,0,1000,0,265.58,0.0,2048,0,81.92,4.3,34
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,20,40740,1,898,47,207.44,104.91,5968,0,265.84,7.803,60
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,24,40888,0,1000,0,105.28,0.0,0,0,0.0,0.512,0
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,3,10111,1,293,0,454.83,52.94,0,864,117.95,7.904,20
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,21,40777,0,1000,333,124.07,0.0,2208,0,88.32,11.097,108
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,22,40814,0,1000,0,240.21,0.0,4752,0,190.08,9.247,88
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,0,10000,0,1000,0,416.94,0.0,0,2688,107.52,9.202,81
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,4,10148,1,662,30,274.52,74.59,0,2016,121.81,9.604,63
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,1,10037,0,1000,0,389.01,0.0,0,2280,91.2,9.871,91
+confound,mujoco_confound,Predicted Partner Shaping (No Comm),figure_8,23,40851,0,1000,20,373.47,0.0,5840,0,233.6,12.598,125
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,7,10259,1,569,0,483.04,88.47,0,1776,124.85,6.377,34
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,2,10074,0,1000,0,562.23,0.0,0,2880,115.2,12.062,116
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,6,10222,1,677,0,550.1,20.66,0,1824,107.77,8.835,60
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,8,10296,0,1000,0,274.44,0.0,0,3192,127.68,1.121,4
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,10,10370,1,477,0,415.37,79.16,0,1440,120.75,8.674,39
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,5,10185,0,1000,10,274.9,0.0,0,2520,100.8,8.479,86
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,12,10444,1,408,0,327.15,15.52,0,1224,120.0,4.863,18
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,17,10629,1,470,0,321.07,88.5,0,1488,126.64,4.822,19
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,9,10333,0,1000,0,425.18,0.0,0,2952,118.08,7.471,70
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,14,10518,1,597,0,449.18,51.32,0,1680,112.56,8.787,49
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,11,10407,1,813,0,581.88,154.22,0,2112,103.91,12.068,89
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,13,10481,1,831,0,561.8,125.32,0,2472,118.99,10.397,76
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,15,10555,0,1000,0,434.49,0.0,0,2976,119.04,8.497,69
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,21,10777,1,499,0,393.05,66.34,0,1344,107.74,10.57,49
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,16,10592,0,1000,0,530.54,0.0,0,3144,125.76,11.099,64
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,19,10703,0,1000,0,410.26,0.0,0,2952,118.08,5.147,40
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,18,10666,1,890,0,467.14,42.36,0,2664,119.73,12.831,103
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,24,10888,1,449,0,535.42,56.43,0,1392,124.01,7.835,30
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,20,10740,0,1000,0,408.54,0.0,0,3144,125.76,8.712,74
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,2,20074,1,851,0,294.87,6.9,0,2688,126.35,2.969,18
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,22,10814,0,1000,130,279.5,0.0,0,2928,117.12,12.103,110
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),u_trap,23,10851,0,1000,0,408.3,0.0,0,2808,112.32,10.474,104
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,0,20000,1,762,0,536.47,88.07,0,2112,110.87,11.548,84
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,4,20148,0,1000,0,309.45,0.0,0,3120,124.8,9.165,84
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,1,20037,0,1000,0,297.52,0.0,0,2712,108.48,13.032,95
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,3,20111,0,1000,35,316.61,0.0,0,2712,108.48,12.406,96
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,9,20333,0,1000,0,264.79,0.0,0,3168,126.72,2.218,13
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,6,20222,0,1000,196,237.39,0.0,0,2880,115.2,11.291,97
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,8,20296,0,1000,0,439.58,0.0,0,2616,104.64,9.623,98
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,11,20407,1,714,0,329.7,53.34,0,2232,125.04,4.213,22
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,7,20259,0,1000,64,272.21,0.0,0,3024,120.96,11.944,84
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,5,20185,0,1000,294,137.18,0.0,0,2880,115.2,16.502,132
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,18,20666,1,248,0,249.37,40.09,0,792,127.74,4.869,7
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,13,20481,1,798,0,252.75,29.12,0,2520,126.32,5.66,39
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,10,20370,0,1000,63,235.51,0.0,0,3024,120.96,6.857,57
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,12,20444,0,1000,0,239.78,0.0,0,2856,114.24,5.013,37
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,22,20814,1,413,0,232.48,51.52,0,1320,127.85,2.405,8
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,19,20703,1,456,0,215.86,148.1,0,1416,124.21,9.669,33
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,17,20629,0,1000,0,334.85,0.0,0,3048,121.92,8.262,82
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,14,20518,0,1000,46,183.39,0.0,0,3000,120.0,10.307,93
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,16,20592,0,1000,0,257.84,0.0,0,2808,112.32,10.512,97
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,20,20740,0,1000,0,233.4,0.0,0,3048,121.92,6.032,56
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,15,20555,0,1000,0,321.49,0.0,0,3072,122.88,10.733,83
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,21,20777,0,1000,0,324.21,0.0,0,2904,116.16,8.172,72
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,23,20851,1,555,0,284.92,51.62,0,1536,110.7,11.783,61
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,2,30074,1,317,0,530.01,24.91,0,888,112.05,9.62,20
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,3,30111,1,473,0,414.45,123.23,0,1464,123.81,8.179,22
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),dense_maze,24,20888,0,1000,0,310.51,0.0,0,3192,127.68,4.611,43
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,0,30000,0,1000,0,345.51,0.0,0,3192,127.68,3.516,19
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,1,30037,0,1000,0,450.75,0.0,0,3192,127.68,8.08,51
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,6,30222,0,1000,0,453.79,0.0,0,2880,115.2,5.114,34
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,3216,128.64,1.127,0
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,7,30259,1,508,0,358.82,41.41,0,1560,122.83,11.792,47
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,9,30333,0,1000,0,352.89,0.0,0,3216,128.64,3.051,15
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,4,30148,0,1000,0,425.59,0.0,0,3048,121.92,10.136,71
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,3216,128.64,0.918,0
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,5,30185,0,1000,0,508.56,0.0,0,2928,117.12,11.158,80
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,14,30518,0,1000,0,331.07,0.0,0,3216,128.64,1.189,3
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,10,30370,0,1000,0,289.13,0.0,0,2832,113.28,12.552,96
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,12,30444,1,988,0,289.6,133.2,0,2736,110.77,7.754,64
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,15,30555,0,1000,0,393.62,0.0,0,2880,115.2,4.788,32
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,16,30592,0,1000,0,451.29,0.0,0,2784,111.36,6.623,50
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,13,30481,1,909,0,462.27,25.64,0,2688,118.28,10.942,74
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,17,30629,0,1000,0,375.96,0.0,0,3024,120.96,7.1,57
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,20,30740,1,849,0,443.02,120.97,0,2712,127.77,3.739,13
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,21,30777,1,832,0,358.3,76.14,0,2520,121.15,4.246,24
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,19,30703,0,1000,0,406.04,0.0,0,2856,114.24,8.676,84
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,23,30851,1,847,0,400.1,81.85,0,2712,128.08,4.579,18
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,18,30666,1,928,0,307.85,132.04,0,2616,112.76,17.405,96
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,24,30888,0,1000,0,414.9,0.0,0,3048,121.92,6.24,49
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),bimodal_fork,22,30814,0,1000,0,396.68,0.0,0,2808,112.32,10.152,85
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,3,40111,0,1000,0,367.59,0.0,0,3048,121.92,4.842,35
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,2,40074,0,1000,0,451.22,0.0,0,3168,126.72,6.172,47
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,5,40185,1,844,0,312.88,86.15,0,2688,127.39,2.249,9
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,1,40037,0,1000,0,264.83,0.0,0,2976,119.04,8.605,71
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,6,40222,1,664,0,389.26,39.5,0,2064,124.34,6.062,32
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,4,40148,0,1000,0,324.36,0.0,0,3072,122.88,5.609,47
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,0,40000,0,1000,24,214.38,0.0,0,2832,113.28,14.387,112
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,7,40259,0,1000,13,295.32,0.0,0,3000,120.0,4.786,41
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,9,40333,0,1000,0,398.33,0.0,0,3168,126.72,3.655,30
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,10,40370,0,1000,0,381.24,0.0,0,3072,122.88,4.927,43
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,16,40592,1,431,0,306.97,80.16,0,1368,126.96,2.287,6
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,13,40481,1,937,0,342.55,64.19,0,2832,120.9,4.448,36
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,12,40444,0,1000,0,491.17,0.0,0,3072,122.88,4.079,40
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,15,40555,0,1000,0,100.04,0.0,0,3216,128.64,0.693,0
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,17,40629,1,360,0,343.02,73.79,0,1152,128.0,1.923,5
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,11,40407,0,1000,140,212.2,0.0,0,2712,108.48,7.601,69
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,8,40296,0,1000,52,312.41,0.0,0,2736,109.44,12.38,116
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,21,40777,1,378,17,233.76,77.69,0,960,101.59,8.466,30
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,14,40518,0,1000,0,288.24,0.0,0,2664,106.56,11.198,116
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,23,40851,1,365,0,511.9,49.6,0,1080,118.36,10.27,38
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,19,40703,0,1000,0,248.67,0.0,0,3216,128.64,2.63,19
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,18,40666,0,1000,0,297.22,0.0,0,3144,125.76,5.551,44
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,24,40888,0,1000,0,105.28,0.0,0,3216,128.64,0.769,0
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,22,40814,0,1000,0,306.29,0.0,0,2832,113.28,6.925,62
+confound,mujoco_confound,Intention Only (Local PF + 24B Bus),figure_8,20,40740,0,1000,47,232.92,0.0,0,3000,120.0,8.446,78
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,0,10000,1,571,0,336.43,28.69,5088,1536,464.03,10.955,57
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,4,10148,1,378,0,433.69,94.47,4032,1104,543.49,8.486,27
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,7,10259,1,185,0,266.35,40.37,2032,456,537.95,8.855,15
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,10,10370,1,297,0,275.28,54.16,6272,888,964.31,10.911,33
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,8,10296,0,1000,0,274.44,0.0,896,3192,163.52,1.511,8
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,1,10037,0,1000,0,336.66,0.0,3952,2736,267.52,10.509,113
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,2,10074,0,1000,0,274.92,0.0,4656,2664,292.8,12.138,117
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,3,10111,0,1000,0,364.36,0.0,17248,2376,784.96,14.143,123
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,12,10444,1,474,0,306.35,90.61,5232,1272,548.86,10.017,38
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,9,10333,0,1000,0,323.61,0.0,8320,2304,424.96,9.313,83
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,5,10185,0,1000,137,176.03,0.0,3872,2520,255.68,13.989,121
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,6,10222,0,1000,0,440.09,0.0,12256,2424,587.2,12.647,109
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,11,10407,1,812,0,478.55,55.06,8016,1944,490.64,12.955,89
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,14,10518,1,623,0,519.47,91.5,9312,1704,707.29,12.934,71
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,16,10592,1,428,0,434.53,14.21,6112,984,663.18,12.159,43
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,17,10629,1,499,0,371.8,114.73,5024,1512,523.93,10.384,42
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,13,10481,0,1000,0,498.32,0.0,13792,2736,661.12,12.826,103
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,19,10703,1,736,0,352.11,89.68,5344,2208,410.43,8.491,45
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,21,10777,1,311,0,515.84,67.59,3760,672,570.03,14.793,39
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,20,10740,1,500,0,563.47,38.64,5424,1344,541.44,11.323,41
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,15,10555,0,1000,0,458.63,0.0,18352,2904,850.24,11.708,92
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,18,10666,0,1000,68,276.4,0.0,3856,2472,253.12,14.539,120
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,2,20074,1,728,0,310.92,28.52,2368,2232,252.75,4.6,19
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,5,20185,1,98,0,216.73,89.18,2304,312,1067.76,17.628,13
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,23,10851,1,873,101,233.86,24.8,4128,2472,302.41,14.277,115
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,22,10814,1,909,0,401.58,139.12,18560,2376,921.28,15.328,97
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,1,20037,1,631,0,296.86,40.67,9968,1848,749.03,16.651,73
+confound,mujoco_confound,Belief + Intention (Ours),u_trap,24,10888,0,1000,80,214.8,0.0,7184,2232,376.64,14.106,116
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,0,20000,0,1000,0,305.05,0.0,4048,2688,269.44,13.562,118
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,6,20222,1,423,0,288.37,96.43,4080,1248,503.83,9.508,29
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,9,20333,0,1000,0,251.55,0.0,176,3192,134.72,3.771,27
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,3,20111,0,1000,0,354.8,0.0,4112,2832,277.76,16.776,122
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,4,20148,0,1000,0,476.82,0.0,14000,2856,674.24,14.398,107
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,7,20259,0,1000,0,341.84,0.0,8112,2736,433.92,11.221,76
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,12,20444,0,1000,0,252.85,0.0,1520,2760,171.2,5.993,38
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,14,20518,1,293,0,412.92,63.77,4304,720,685.87,19.032,35
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,8,20296,0,1000,533,101.94,0.0,3232,2784,240.64,15.18,126
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,11,20407,0,1000,35,265.96,0.0,1168,2976,165.76,8.64,59
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,10,20370,0,1000,0,213.68,0.0,10832,2904,549.44,10.562,78
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,13,20481,1,762,0,260.41,30.71,3504,2016,289.76,10.819,65
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,19,20703,1,549,0,242.1,76.02,4192,1608,422.59,12.586,49
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,15,20555,0,1000,62,284.34,0.0,3792,3072,274.56,13.256,93
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,21,20777,0,1000,0,316.68,0.0,384,2712,123.84,8.742,69
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,17,20629,0,1000,0,317.16,0.0,8528,2976,460.16,11.531,98
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,18,20666,1,710,16,226.33,170.16,15024,2136,966.76,15.073,72
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,16,20592,0,1000,0,494.87,0.0,1072,2712,151.36,13.063,121
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,22,20814,1,805,0,305.37,50.1,6736,2400,453.96,10.282,67
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,20,20740,0,1000,232,228.1,0.0,4464,2904,294.72,14.284,116
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,3,30111,1,403,0,396.31,159.88,4288,1224,547.1,8.494,23
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,0,30000,0,1000,0,391.85,0.0,416,2976,135.68,4.305,31
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,7,30259,1,220,0,428.99,2.7,3536,624,756.36,18.832,28
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,24,20888,0,1000,0,267.34,0.0,816,3192,160.32,9.206,86
+confound,mujoco_confound,Belief + Intention (Ours),dense_maze,23,20851,0,1000,0,253.71,0.0,576,2952,141.12,14.376,122
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,2,30074,1,780,0,540.87,58.38,12816,1968,758.15,17.284,92
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,1,30037,0,1000,0,341.27,0.0,9824,2712,501.44,12.145,96
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,5,30185,1,837,0,507.27,86.09,9360,2280,556.27,12.234,68
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,8,30296,0,1000,0,371.45,0.0,0,3216,128.64,1.069,0
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,6,30222,0,1000,0,362.18,0.0,880,2592,138.88,11.09,90
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,4,30148,0,1000,0,466.64,0.0,17696,3192,835.52,14.369,105
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,9,30333,0,1000,0,352.1,0.0,1952,3144,203.84,2.606,16
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,11,30407,0,1000,0,345.3,0.0,0,3216,128.64,0.886,0
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,14,30518,0,1000,0,331.52,0.0,640,3168,152.32,1.494,6
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,12,30444,1,561,0,448.69,45.17,9520,1560,790.02,13.666,62
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,10,30370,1,624,0,446.97,46.35,9280,1536,693.33,13.945,69
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,15,30555,1,519,0,554.99,19.7,5088,1296,492.02,11.038,52
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,20,30740,1,825,0,450.59,126.09,2832,2520,259.49,3.818,20
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,13,30481,0,1000,0,452.54,0.0,3840,2592,257.28,11.216,94
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,16,30592,1,823,0,673.34,42.41,12912,2232,736.04,12.864,92
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,18,30666,1,761,0,512.72,151.49,14768,2232,893.56,14.709,91
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,22,30814,1,700,0,534.81,115.86,5840,1920,443.43,7.883,46
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,21,30777,0,1000,0,273.54,0.0,2896,2808,228.16,7.051,64
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,17,30629,0,1000,0,530.52,0.0,6352,2760,364.48,12.505,123
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,23,30851,1,775,0,365.1,44.16,3184,2376,286.97,4.394,24
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,19,30703,1,982,0,320.5,11.18,30352,2928,1355.6,16.957,131
+confound,mujoco_confound,Belief + Intention (Ours),bimodal_fork,24,30888,0,1000,0,464.07,0.0,5792,3120,356.48,7.523,59
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,0,40000,1,801,28,129.54,8.03,4000,2160,307.62,11.672,85
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,5,40185,0,1000,0,379.51,0.0,4736,3120,314.24,4.577,36
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,3,40111,0,1000,0,472.75,0.0,10656,2832,539.52,8.06,72
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,2,40074,0,1000,0,433.86,0.0,11056,2640,547.84,9.008,82
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,8,40296,1,244,0,314.26,139.5,3776,768,744.92,8.988,20
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,6,40222,1,548,0,339.67,11.87,2400,1680,297.81,4.956,23
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,1,40037,0,1000,0,349.64,0.0,4208,2448,266.24,12.251,113
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,4,40148,0,1000,0,220.33,0.0,9200,2544,469.76,11.906,109
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,7,40259,1,1000,0,362.85,115.61,12112,2736,593.92,8.55,73
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,12,40444,1,718,0,487.85,135.89,6608,2112,485.79,7.254,48
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,10,40370,1,760,0,483.18,24.63,7376,2232,505.68,7.569,55
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,9,40333,0,1000,0,391.68,0.0,3200,3096,251.84,5.691,57
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,15,40555,0,1000,0,100.04,0.0,0,3216,128.64,0.726,0
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,17,40629,1,360,0,337.34,80.88,1408,1152,284.44,3.478,11
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,11,40407,0,1000,0,477.12,0.0,2528,2952,219.2,8.273,88
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,13,40481,0,1000,69,214.14,0.0,2752,2976,229.12,7.759,77
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,18,40666,1,532,0,336.62,158.01,3184,1656,363.91,5.794,26
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,14,40518,0,1000,0,244.62,0.0,2000,2808,192.32,10.453,112
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,19,40703,0,1000,0,272.76,0.0,2048,3120,206.72,4.394,36
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,21,40777,1,491,0,475.62,13.62,6464,1320,634.13,14.129,60
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,24,40888,0,1000,0,105.28,0.0,0,3216,128.64,0.744,0
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,20,40740,1,839,47,184.68,135.59,7568,2400,475.23,9.612,56
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,16,40592,0,1000,0,429.52,0.0,9904,2712,504.64,9.829,79
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,23,40851,0,1000,7,196.95,0.0,336,2808,125.76,7.816,74
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,3,10111,1,395,0,425.16,115.49,5584,1224,689.42,14.236,46
+confound,mujoco_confound,Belief + Intention (Ours),figure_8,22,40814,0,1000,0,292.12,0.0,3744,2832,263.04,11.482,103
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,0,10000,0,1000,0,322.34,0.0,4320,2496,272.64,12.539,106
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,2,10074,1,757,0,456.88,121.05,10912,2136,689.46,12.512,84
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,7,10259,1,424,0,371.63,48.71,6080,984,666.42,11.57,48
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,1,10037,0,1000,0,382.57,0.0,14272,2256,661.12,13.073,113
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,4,10148,0,1000,0,501.41,0.0,6592,2808,376.0,11.052,96
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,5,10185,0,1000,0,245.66,0.0,416,2304,108.8,12.377,122
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,6,10222,0,1000,0,307.39,0.0,5696,2640,333.44,10.382,96
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,9,10333,1,491,0,494.75,71.19,9056,1368,849.21,11.845,50
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,8,10296,1,892,0,426.05,144.19,10080,1920,538.12,11.777,98
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,11,10407,1,511,0,450.03,163.94,13376,1440,1159.77,13.898,61
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,13,10481,1,579,0,529.97,49.06,7216,1536,604.63,9.75,52
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,14,10518,1,431,0,480.43,10.08,6544,1080,707.56,13.368,51
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,12,10444,1,772,9,325.84,14.56,15568,2112,916.06,11.716,82
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,15,10555,1,669,0,376.52,61.65,5216,1992,430.97,8.379,46
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,17,10629,0,1000,0,295.46,0.0,0,3216,128.64,0.824,0
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,16,10592,1,602,0,352.07,56.67,8752,1320,669.24,12.008,66
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,10,10370,0,1000,0,383.47,0.0,19792,2664,898.24,13.068,119
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,20,10740,0,1000,0,407.1,0.0,5488,2928,336.64,4.249,38
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,22,10814,1,511,0,528.98,85.91,7808,1464,725.79,11.711,56
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,24,10888,1,523,0,308.68,60.39,8496,1056,730.55,12.683,62
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,19,10703,0,1000,0,398.11,0.0,16976,2904,795.2,9.221,80
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,18,10666,0,1000,0,545.38,0.0,19680,2544,888.96,13.028,126
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,2,20074,1,706,0,293.55,49.41,1248,2256,198.53,2.279,11
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,5,20185,1,90,0,225.4,44.53,1760,240,888.89,14.886,12
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,21,10777,0,1000,86,205.21,0.0,1280,2256,141.44,11.41,113
+confound,mujoco_confound,Sequential Dec-MCTS,u_trap,23,10851,0,1000,134,290.88,0.0,6848,2688,381.44,12.336,125
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,0,20000,0,1000,0,239.5,0.0,3952,2952,276.16,13.537,123
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,3,20111,1,800,0,251.65,72.87,9504,2184,584.4,13.335,90
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,9,20333,0,1000,0,274.59,0.0,1520,3192,188.48,2.364,14
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,1,20037,0,1000,78,202.27,0.0,14800,2952,710.08,14.343,126
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,4,20148,0,1000,0,413.33,0.0,5792,2808,344.0,12.032,115
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,8,20296,1,886,0,254.75,56.64,1216,2616,173.0,9.627,94
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,15,20555,1,273,0,334.35,16.27,1456,864,339.93,5.116,10
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,10,20370,0,1000,0,265.79,0.0,4896,3000,315.84,8.008,73
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,7,20259,0,1000,23,305.62,0.0,14928,2784,708.48,13.536,113
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,6,20222,0,1000,428,134.87,0.0,21792,3072,994.56,14.419,113
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,14,20518,1,416,4,224.8,44.18,8288,1152,907.69,15.413,52
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,11,20407,0,1000,0,335.64,0.0,1552,3024,183.04,5.035,36
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,12,20444,1,983,0,280.43,47.88,5280,2952,334.97,5.612,46
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,17,20629,1,439,0,240.52,90.1,4192,1368,506.61,6.289,24
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,13,20481,0,1000,0,235.51,0.0,9376,2880,490.24,7.183,70
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,18,20666,1,530,0,290.28,23.3,4960,1512,488.45,8.127,35
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,16,20592,0,1000,0,392.63,0.0,1024,2928,158.08,9.108,95
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,0,30000,1,644,0,332.62,98.34,1360,2016,209.69,2.661,10
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,22,20814,0,1000,0,249.53,0.0,8592,2688,451.2,7.305,69
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,20,20740,0,1000,0,347.55,0.0,864,2880,149.76,7.911,81
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,21,20777,0,1000,0,305.24,0.0,2832,2496,213.12,10.178,96
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,24,20888,0,1000,0,311.15,0.0,10176,2880,522.24,8.616,74
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,3,30111,1,370,0,398.34,95.44,3568,1152,510.27,7.091,18
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,23,20851,1,989,0,284.97,38.39,1968,2688,188.31,10.258,95
+confound,mujoco_confound,Sequential Dec-MCTS,dense_maze,19,20703,0,1000,0,257.61,0.0,10832,2880,548.48,13.878,114
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,7,30259,1,173,0,397.38,34.37,2784,528,765.78,14.77,22
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,1,30037,0,1000,47,406.14,0.0,5808,2760,342.72,7.402,65
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,4,30148,1,528,0,337.22,33.52,8304,1560,747.27,10.186,42
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,8,30296,1,718,0,386.19,117.69,1152,2304,192.53,2.836,8
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,2,30074,1,895,0,399.28,30.85,7568,1896,422.97,10.815,90
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,5,30185,1,653,0,476.7,108.41,9296,1920,687.04,9.862,46
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,9,30333,0,1000,0,357.75,0.0,1424,3120,181.76,2.594,16
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,13,30481,1,156,0,326.99,47.36,3488,456,1011.28,16.302,22
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,11,30407,1,559,0,388.34,89.85,2704,1728,317.14,5.438,22
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,14,30518,1,450,0,339.01,22.09,4432,1320,511.29,6.426,24
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,6,30222,0,1000,0,498.31,0.0,672,2448,124.8,7.594,59
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,15,30555,1,304,0,458.7,2.88,2528,840,443.16,11.741,30
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,10,30370,1,565,0,499.51,23.73,8368,1488,697.77,15.241,64
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,21,30777,0,1000,0,311.27,0.0,0,3216,128.64,0.792,0
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,16,30592,1,574,0,487.12,125.92,4656,1608,436.52,13.148,64
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,12,30444,0,1000,0,266.03,0.0,576,2736,132.48,10.785,94
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,22,30814,1,489,0,341.03,90.04,3616,1440,413.58,6.575,26
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,20,30740,0,1000,0,443.51,0.0,5632,3024,346.24,6.94,41
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,24,30888,1,601,0,442.14,148.04,2640,1776,293.91,6.152,31
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,18,30666,0,1000,0,391.24,0.0,4768,2736,300.16,11.921,113
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,17,30629,0,1000,0,460.13,0.0,8496,2664,446.4,12.896,124
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,19,30703,0,1000,41,208.97,0.0,11312,2688,560.0,12.429,120
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,0,40000,1,627,42,230.13,102.43,8640,1968,676.75,12.045,68
+confound,mujoco_confound,Sequential Dec-MCTS,bimodal_fork,23,30851,0,1000,0,381.06,0.0,6784,3072,394.24,8.224,50
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,3,40111,0,1000,0,378.45,0.0,0,3216,128.64,0.659,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,6,40222,1,713,0,285.91,85.95,1664,2280,221.26,2.286,13
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,1,40037,0,1000,31,227.2,0.0,2816,2184,200.0,10.993,103
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,5,40185,0,1000,0,340.08,0.0,2336,3168,220.16,4.072,32
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,2,40074,0,1000,0,399.21,0.0,720,2688,136.32,7.348,77
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,8,40296,0,1000,0,371.08,0.0,0,3216,128.64,0.594,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,9,40333,0,1000,0,214.5,0.0,0,3216,128.64,0.598,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,4,40148,0,1000,0,221.74,0.0,1120,2616,149.44,10.333,105
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,7,40259,0,1000,29,145.95,0.0,4992,2856,313.92,6.24,56
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,12,40444,1,454,0,489.14,120.25,5744,1320,622.38,6.426,26
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,10,40370,1,708,0,485.65,40.18,6240,2112,471.86,7.336,48
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,15,40555,0,1000,0,164.82,0.0,0,3216,128.64,0.8,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,17,40629,1,405,0,354.5,12.23,2000,1248,320.79,4.606,16
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,11,40407,0,1000,0,334.84,0.0,1184,2568,150.08,6.384,63
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,13,40481,1,958,0,322.34,36.69,13392,2688,671.4,9.465,83
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,19,40703,0,1000,0,241.98,0.0,400,2928,133.12,4.31,39
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,20,40740,0,1000,187,139.52,0.0,1792,3144,197.44,3.019,23
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,14,40518,1,833,0,265.07,15.71,20384,2328,1090.61,14.37,110
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,18,40666,0,1000,0,392.9,0.0,9296,2976,490.88,7.48,71
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,22,40814,0,1000,0,125.7,0.0,0,3216,128.64,0.695,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,16,40592,0,1000,212,233.51,0.0,6368,3024,375.68,9.523,90
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,24,40888,0,1000,0,102.93,0.0,0,3216,128.64,0.537,0
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,23,40851,1,752,0,358.01,49.45,9920,2016,634.89,8.116,91
+confound,mujoco_confound,Sequential Dec-MCTS,figure_8,21,40777,0,1000,0,431.61,0.0,12944,2856,632.0,10.385,129

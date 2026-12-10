@@ -1,0 +1,7 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mean_flank_angle,mean_bandwidth_Bps,mean_plan_ms_per_step,mcnemar_p_vs_ref,ref_minus_pol_pp
+wireless,wireless_stress,"p_drop=0%, lat=0ms",100,64,64.0,54.24,72.73,364.8,44.56,93.8,274.0,9.673,1.0,0.0
+wireless,wireless_stress,"p_drop=20%, lat=0ms",100,58,58.0,48.21,67.2,370.6,80.17,94.62,261.44,10.542,0.34493,6.0
+wireless,wireless_stress,"p_drop=50%, lat=0ms",100,72,72.0,62.51,79.86,374.3,56.24,97.83,275.56,9.492,0.18493,-8.0
+wireless,wireless_stress,"p_drop=0%, lat=80ms",100,63,63.0,53.22,71.82,368.6,63.35,97.29,273.72,9.988,1.0,1.0
+wireless,wireless_stress,"p_drop=0%, lat=160ms",100,67,67.0,57.31,75.44,381.3,44.46,92.84,273.57,11.473,0.70111,-3.0
+wireless,wireless_stress,Zero-Comm (0 B/s),100,59,59.0,49.2,68.13,341.6,39.0,108.14,0.0,9.234,0.45826,5.0

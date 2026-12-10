@@ -1,0 +1,13 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mean_flank_angle,mean_bandwidth_Bps,mean_plan_ms_per_step,mcnemar_p_vs_ref,ref_minus_pol_pp
+generalization,fast_evader_alpha1.20,Reactive A*,80,54,67.5,56.64,76.76,333.0,81.45,83.72,241.93,1.213,1.0,1.25
+generalization,fast_evader_alpha1.20,Voronoi Pursuit (Zhou 2016),80,58,72.5,61.86,81.08,381.6,28.19,100.47,286.73,1.407,0.70111,-3.75
+generalization,fast_evader_alpha1.20,POMCPOW (N=40),80,48,60.0,49.05,70.04,360.1,28.71,85.41,264.77,23.658,0.18925,8.75
+generalization,fast_evader_alpha1.20,GS-DAG-POMCP (Ours),80,55,68.75,57.93,77.85,351.7,41.42,87.08,253.97,9.41,1.0,0.0
+generalization,minimax_noisy_sim2real,Reactive A*,80,68,85.0,75.59,91.21,303.6,99.78,74.89,333.23,1.111,0.28906,5.0
+generalization,minimax_noisy_sim2real,Voronoi Pursuit (Zhou 2016),80,70,87.5,78.5,93.07,336.7,56.02,87.19,317.84,1.31,0.72656,2.5
+generalization,minimax_noisy_sim2real,POMCPOW (N=40),80,65,81.25,71.34,88.29,372.0,80.69,78.75,365.99,24.174,0.06543,8.75
+generalization,minimax_noisy_sim2real,GS-DAG-POMCP (Ours),80,72,90.0,81.49,94.85,315.0,80.04,68.55,343.83,7.142,1.0,0.0
+generalization,n3_pursuers_scaling,Reactive A*,60,48,80.0,68.22,88.17,329.1,153.52,60.66,777.76,1.778,1.0,1.67
+generalization,n3_pursuers_scaling,Voronoi Pursuit (Zhou 2016),60,56,93.33,84.07,97.38,367.0,65.8,91.51,823.1,2.232,0.06543,-11.67
+generalization,n3_pursuers_scaling,POMCPOW (N=40),60,46,76.67,64.56,85.56,384.0,96.2,67.69,773.94,43.133,0.62906,5.0
+generalization,n3_pursuers_scaling,GS-DAG-POMCP (Ours),60,49,81.67,70.08,89.44,324.5,125.83,67.03,797.12,13.965,1.0,0.0

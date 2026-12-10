@@ -1,0 +1,7 @@
+suite,condition,policy,episodes,wins,win_rate_pct,ci_95_low,ci_95_high,captured_ttc,mean_overlap_steps,mean_flank_angle,mean_bandwidth_Bps,mean_plan_ms_per_step,mcnemar_p_vs_ref,ref_minus_pol_pp
+gs_ablation,mujoco_gs_ablation,GS Base (Geodesic Path Only),50,49,98.0,89.5,99.65,230.3,30.56,61.49,506.6,0.679,1.0,2.0
+gs_ablation,mujoco_gs_ablation,+ Unicycle Smooth Only,50,50,100.0,92.86,100.0,284.2,29.5,71.03,529.84,1.404,1.0,0.0
+gs_ablation,mujoco_gs_ablation,+ Shadow PF (BS-PF),50,50,100.0,92.86,100.0,273.7,23.8,72.98,521.44,2.03,1.0,0.0
+gs_ablation,mujoco_gs_ablation,+ Geodesic Cut-Off Roles,50,50,100.0,92.86,100.0,268.4,14.74,78.22,477.34,4.221,1.0,0.0
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Full, Ours)",50,50,100.0,92.86,100.0,269.9,16.0,74.29,484.36,9.746,1.0,0.0
+gs_ablation,mujoco_gs_ablation,"GS-DAG-POMCP (Local PF, 0 B/s)",50,50,100.0,92.86,100.0,274.8,7.34,79.77,0.0,7.282,1.0,0.0
