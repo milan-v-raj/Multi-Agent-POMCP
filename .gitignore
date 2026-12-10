@@ -2,8 +2,9 @@
 # Git Ignore for Deep-POMCP (B.Tech Capstone Project)
 # =============================================================================
 
-# Unrelated Coursework (Clean Reference Free Denoising & Shift Algebra)
+# Unrelated Coursework (Clean Reference Free Denoising, Shift Algebra, Minor Project & ARIA)
 AI for text , image and video processing/
+AI Minor Project/
 Shift_Algebra_Paper/
 DATASET_LINKS.txt
 Page2_Planned_Experiment.tex
@@ -14,6 +15,17 @@ project/workspace-01a106db-73d2-71cf-8f7f-b3ad051ea41a/
 workspace-*/
 project/workspace-*/
 opeg_partial_observability_study/
+opeg_belief_sharing_study/
+project/ARIA_*
+project/RL_aftermidsem*
+project/deep_rl_miguel.pdf
+project/Group8_Midsem (3).pptx
+
+# Personal / Duplicate Scratch Files
+/naithen sign.png
+/main (3).tex
+/National_Institute_of_Technology,_Calicut_Logo.png
+/cooperative_benchmarks_table.png
 
 # Python & Environment
 __pycache__/
@@ -68,3 +80,6 @@ Desktop.ini
 !project/deep_pomcp_weights.pth
 !project/deep_pomcp_weights_v2.pth
 !project/deep_pomcp_weights_v1_backup.pth
+!project/rl_evader_weights/*.pth
+!project/hier_mappo_weights/*.pth
+!project/mappo_weights/*.pth
