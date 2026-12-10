@@ -1,3 +1,4 @@
+import os
 import math
 import random
 from abc import ABC, abstractmethod
@@ -405,4 +406,497 @@ class DeceptiveFeintingEvader(StrategicAdversarialEvader):
 
         if vel_norm > 0.1:
             return (evader_vel / vel_norm) * self.max_force
+        return np.array([self.max_force, 0.0], dtype=np.float32)
+
+
+class MinimaxVisibilityEvader(BaseEvader):
+    """
+    Held-Out Non-Feinting Rational Evader (Suite F Generalization Test).
+
+    Unlike `DeceptiveFeintingEvader`, this adversary does NOT execute scripted J-hook
+    reversals. Instead, it maximizes a 2-step minimax safety margin against the closest
+    pursuer while seeking obstacle occlusion and maximizing exit degrees-of-freedom.
+    Used to verify that Counter-Deception + Intention Sharing generalize cleanly to
+    unseen rational evader policies.
+    """
+
+    def __init__(self, max_force: float = 0.50, num_rays: int = 16, step_dist: float = 45.0):
+        self.max_force = max_force
+        self.num_rays = num_rays
+        self.step_dist = step_dist
+
+    @staticmethod
+    def _los_blocked(p1: np.ndarray, p2: np.ndarray, obstacles: List[Obstacle]) -> bool:
+        x1, y1 = float(p1[0]), float(p1[1])
+        x2, y2 = float(p2[0]), float(p2[1])
+        for obs in obstacles:
+            if obs.collides_line(x1, y1, x2, y2):
+                return True
+        return False
+
+    def _exit_clearance(self, pos: np.ndarray, obstacles: List[Obstacle], width: int, height: int) -> int:
+        open_dirs = 0
+        for ang in range(0, 360, 45):
+            r = math.radians(ang)
+            tp = pos + np.array([math.cos(r), math.sin(r)], dtype=np.float32) * 35.0
+            if not (25.0 < tp[0] < width - 25.0 and 25.0 < tp[1] < height - 25.0):
+                continue
+            blocked = any(obs.collides_point(float(tp[0]), float(tp[1]), buffer=8.0) for obs in obstacles)
+            if not blocked:
+                open_dirs += 1
+        return open_dirs
+
+    def get_action(
+        self,
+        evader_pos: np.ndarray,
+        evader_vel: np.ndarray,
+        hunter_positions: List[np.ndarray],
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> np.ndarray:
+        best_score = -float("inf")
+        best_force = np.array([0.0, 0.0], dtype=np.float32)
+        vel_norm = float(np.linalg.norm(evader_vel))
+
+        for i in range(self.num_rays):
+            ang = math.radians((360.0 / self.num_rays) * i)
+            d_vec = np.array([math.cos(ang), math.sin(ang)], dtype=np.float32)
+            p1 = evader_pos + d_vec * self.step_dist
+            p2 = evader_pos + d_vec * (self.step_dist * 1.9)
+
+            if not (22.0 < p1[0] < width - 22.0 and 22.0 < p1[1] < height - 22.0):
+                continue
+            if any(obs.collides_point(float(p1[0]), float(p1[1]), buffer=12.0) for obs in obstacles):
+                continue
+
+            # Minimax: maximize distance to the CLOSEST pursuer after 1-step and 2-step lookahead
+            min_d1 = min((float(np.linalg.norm(p1 - hp)) for hp in hunter_positions), default=500.0)
+            min_d2 = min((float(np.linalg.norm(p2 - hp)) for hp in hunter_positions), default=500.0)
+            mean_d1 = float(np.mean([float(np.linalg.norm(p1 - hp)) for hp in hunter_positions])) if hunter_positions else 500.0
+
+            # Occlusion & escape mobility bonuses
+            occluded_all = all(self._los_blocked(p1, hp, obstacles) for hp in hunter_positions) if hunter_positions else False
+            vis_bonus = 120.0 if occluded_all else 0.0
+            mobility_bonus = 22.0 * self._exit_clearance(p1, obstacles, width, height)
+
+            # Soft boundary margin penalty
+            margin_x = min(p1[0], width - p1[0])
+            margin_y = min(p1[1], height - p1[1])
+            wall_pen = max(0.0, 65.0 - min(margin_x, margin_y)) * 3.5
+
+            mom_bonus = (float(np.dot(evader_vel / vel_norm, d_vec)) * 20.0) if vel_norm > 0.8 else 0.0
+
+            score = (1.8 * min_d1 + 0.7 * min_d2 + 0.4 * mean_d1 + vis_bonus + mobility_bonus + mom_bonus - wall_pen)
+            if score > best_score:
+                best_score = score
+                best_force = d_vec * self.max_force
+
+        if float(np.linalg.norm(best_force)) > 0.01:
+            return best_force
+        if vel_norm > 0.1:
+            return (evader_vel / vel_norm) * self.max_force
+        return np.array([self.max_force, 0.0], dtype=np.float32)
+
+
+class GeodesicAdversarialEvader(BaseEvader):
+    """
+    Competent Non-Corner-Trapped Geodesic Adversarial Evader (Pursuit-Evasion Game Standard).
+
+    Uses the arena's static obstacle geometry to compute geodesic shortest-path distances
+    from all pursuers, routing smoothly along high-clearance escape loops toward walkable
+    cells maximizing:
+        min_j d_geo(cell, hunter_j) + occlusion_bonus + corridor_clearance - travel_cost
+    with LOS string-pulling and proprioceptive stall recovery. Never gets trivially wedged
+    in corners, forcing genuine multi-agent topological encirclement and belief tracking!
+    """
+
+    def __init__(self, max_force: float = 0.55, replan_interval: int = 8):
+        self.max_force = max_force
+        self.replan_interval = replan_interval
+        self._gmap = None
+        self._step = 0
+        self._path: List[np.ndarray] = []
+        self._target: Optional[np.ndarray] = None
+        self._prev_pos: Optional[np.ndarray] = None
+        self._stuck_count: int = 0
+
+    def reset_state(self):
+        self._step = 0
+        self._path = []
+        self._target = None
+        self._prev_pos = None
+        self._stuck_count = 0
+
+    def get_action(
+        self,
+        evader_pos: np.ndarray,
+        evader_vel: np.ndarray,
+        hunter_positions: List[np.ndarray],
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> np.ndarray:
+        from .baselines.geodesic_belief_graph_pomcp import GeodesicMapCache
+
+        if self._gmap is None or self._gmap.obstacles != obstacles:
+            self._gmap = GeodesicMapCache(obstacles, width, height, grid_size=20)
+        gmap = self._gmap
+        self._step += 1
+
+        if self._prev_pos is not None and float(np.linalg.norm(evader_pos - self._prev_pos)) < 0.7:
+            self._stuck_count += 1
+        else:
+            self._stuck_count = 0
+        self._prev_pos = evader_pos.copy()
+
+        # Replan escape goal along geodesic escape graph
+        need_replan = (
+            (self._step % self.replan_interval == 1)
+            or (not self._path)
+            or (self._stuck_count >= 5)
+        )
+
+        if need_replan and hunter_positions:
+            d_self = gmap.distance_field(evader_pos)
+            d_hunters = [gmap.distance_field(hp) for hp in hunter_positions]
+
+            rr = gmap.walkable_rc[:, 0]
+            cc = gmap.walkable_rc[:, 1]
+            ds = d_self[rr, cc]
+            clr = gmap.clearance[rr, cc]
+            pts = gmap.walkable_xy
+
+            d_min_h = np.min(np.stack([dh[rr, cc] for dh in d_hunters], axis=0), axis=0)
+            d_sum_h = np.sum(np.stack([dh[rr, cc] for dh in d_hunters], axis=0), axis=0)
+
+            # Evader ONLY picks cells it can safely reach BEFORE any hunter arrives (strict dominance!)
+            safe_margin = d_min_h - 0.85 * ds
+            valid = (ds >= 40.0) & (ds <= 420.0) & (safe_margin > 15.0)
+            if not np.any(valid):
+                valid = (ds >= 25.0) & (ds <= 420.0)
+
+            v_pts = pts[valid]
+            v_ds = ds[valid]
+            v_dmin = d_min_h[valid]
+            v_dsum = d_sum_h[valid]
+            v_clr = clr[valid]
+            v_margin = safe_margin[valid]
+
+            # Penalize arena corners/walls (keep evader cycling on interior obstacle loops!)
+            wall_dist = np.minimum(
+                np.minimum(v_pts[:, 0], width - v_pts[:, 0]),
+                np.minimum(v_pts[:, 1], height - v_pts[:, 1]),
+            )
+            corner_pen = np.where(wall_dist < 65.0, (65.0 - wall_dist) * 2.5, 0.0)
+
+            # Bonus for cells occluded from the closest hunter (breaks hunter LOS!)
+            occ_bonus = np.zeros(len(v_pts), dtype=np.float32)
+            # Evaluate LOS occlusion on top-30 candidates for speed (< 0.15 ms)
+            pre_score = (
+                1.35 * v_dmin
+                + 0.25 * v_dsum
+                + 0.60 * np.minimum(v_margin, 200.0)
+                + 95.0 * v_clr
+                - 0.35 * v_ds
+                - corner_pen
+            )
+            top_k = np.argsort(pre_score)[-min(30, len(pre_score)):]
+            best_idx = int(top_k[-1])
+            best_tot = -1e9
+            for idx in top_k:
+                pt = v_pts[idx]
+                occluded_all = all(not gmap.has_los(hp, pt) for hp in hunter_positions)
+                tot = float(pre_score[idx]) + (110.0 if occluded_all else 0.0)
+                if tot > best_tot:
+                    best_tot = tot
+                    best_idx = int(idx)
+
+            self._target = v_pts[best_idx].copy()
+            d_tgt = gmap.distance_field(self._target)
+            new_path = gmap.extract_path(evader_pos, self._target, d_goal=d_tgt)
+            if new_path:
+                self._path = new_path
+
+        while self._path and float(np.linalg.norm(evader_pos - self._path[0])) < 24.0:
+            self._path.pop(0)
+
+        if self._path:
+            aim = gmap.string_pull_waypoint(evader_pos, self._path, max_lookahead_px=150.0)
+            dvec = aim - evader_pos
+            dn = float(np.linalg.norm(dvec))
+            if dn > 1e-3:
+                return (dvec / dn).astype(np.float32) * self.max_force
+
+        # Fallback: move away from nearest hunter along highest-clearance neighbor
+        r0, c0 = gmap.nearest_walkable_rc(evader_pos)
+        best_pt = gmap.rc_to_xy(r0, c0)
+        best_sc = -1e9
+        for nr, nc, _ in gmap.neighbors[r0 * gmap.cols + c0]:
+            pt = gmap.rc_to_xy(nr, nc)
+            sc = min((float(np.linalg.norm(pt - hp)) for hp in hunter_positions), default=0.0) + 40.0 * float(gmap.clearance[nr, nc])
+            if sc > best_sc:
+                best_sc = sc
+                best_pt = pt
+        dvec = best_pt - evader_pos
+        dn = float(np.linalg.norm(dvec))
+        return ((dvec / dn) * self.max_force).astype(np.float32) if dn > 1e-3 else np.array([self.max_force, 0.0], dtype=np.float32)
+
+
+class StealthHidingEvader(BaseEvader):
+    """
+    Hide-and-Seek / Visibility-Minimizing Evader (Option 2 Regime B).
+
+    Instead of continuously fleeing in the open, this evader actively seeks deep
+    occlusion shadows outside hunter line-of-sight and holds position quietly until
+    a pursuer approaches within `trigger_dist` (215 px), then slips silently behind
+    a different obstacle to break tracking and induce multi-modal shadow beliefs.
+    """
+
+    def __init__(self, max_force: float = 0.55, trigger_dist: float = 215.0, replan_interval: int = 12):
+        self.max_force = max_force
+        self.trigger_dist = trigger_dist
+        self.replan_interval = replan_interval
+        self._gmap = None
+        self._step = 0
+        self._path: List[np.ndarray] = []
+        self._hide_spot: Optional[np.ndarray] = None
+
+    def reset_state(self):
+        self._step = 0
+        self._path = []
+        self._hide_spot = None
+
+    def get_action(
+        self,
+        evader_pos: np.ndarray,
+        evader_vel: np.ndarray,
+        hunter_positions: List[np.ndarray],
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> np.ndarray:
+        from .baselines.geodesic_belief_graph_pomcp import GeodesicMapCache
+
+        if self._gmap is None or self._gmap.obstacles != obstacles:
+            self._gmap = GeodesicMapCache(obstacles, width, height, grid_size=20)
+        gmap = self._gmap
+        self._step += 1
+
+        if not hunter_positions:
+            return np.array([0.0, 0.0], dtype=np.float32)
+
+        min_h_dist = min(float(np.linalg.norm(evader_pos - hp)) for hp in hunter_positions)
+        is_hidden_now = all((float(np.linalg.norm(evader_pos - hp)) > 250.0 or not gmap.has_los(hp, evader_pos)) for hp in hunter_positions)
+
+        # Hold silently in deep shadow when safely undetected and no hunter is close
+        if is_hidden_now and min_h_dist > self.trigger_dist and self._hide_spot is not None:
+            if float(np.linalg.norm(evader_pos - self._hide_spot)) < 35.0:
+                return np.array([0.0, 0.0], dtype=np.float32)
+
+        need_replan = (
+            (self._hide_spot is None)
+            or (not is_hidden_now)
+            or (min_h_dist <= self.trigger_dist and self._step % self.replan_interval == 0)
+            or (not self._path)
+        )
+
+        if need_replan:
+            d_self = gmap.distance_field(evader_pos)
+            d_hunters = [gmap.distance_field(hp) for hp in hunter_positions]
+            rr, cc = gmap.walkable_rc[:, 0], gmap.walkable_rc[:, 1]
+            ds = d_self[rr, cc]
+            dmin = np.min(np.stack([dh[rr, cc] for dh in d_hunters], axis=0), axis=0)
+            pts = gmap.walkable_xy
+
+            # Prefer cells safely reachable before hunters that are far from hunters and occluded
+            valid = (ds >= 40.0) & (ds <= 480.0) & ((dmin - 0.80 * ds) > 20.0)
+            if not np.any(valid):
+                valid = (ds >= 30.0) & (ds <= 480.0)
+            v_pts, v_ds, v_dmin = pts[valid], ds[valid], dmin[valid]
+
+            pre = 1.15 * v_dmin - 0.45 * v_ds
+            top_k = np.argsort(pre)[-min(45, len(pre)):]
+            best_idx = int(top_k[-1])
+            best_sc = -1e9
+            for idx in top_k:
+                pt = v_pts[idx]
+                occluded = all(not gmap.has_los(hp, pt) for hp in hunter_positions)
+                sc = float(pre[idx]) + (260.0 if occluded else -150.0)
+                if sc > best_sc:
+                    best_sc = sc
+                    best_idx = int(idx)
+            self._hide_spot = v_pts[best_idx].copy()
+            self._path = gmap.extract_path(evader_pos, self._hide_spot)
+
+        while self._path and float(np.linalg.norm(evader_pos - self._path[0])) < 24.0:
+            self._path.pop(0)
+        if self._path:
+            aim = gmap.string_pull_waypoint(evader_pos, self._path, max_lookahead_px=150.0)
+            dv = aim - evader_pos
+            dn = float(np.linalg.norm(dv))
+            if dn > 1e-3:
+                return (dv / dn).astype(np.float32) * self.max_force
+        return np.array([0.0, 0.0], dtype=np.float32)
+
+
+class GoalSeekingEvader(BaseEvader):
+    """
+    Perimeter-Breach / Checkpoint-Seeking Evader (Option 2 Regime C).
+
+    Unlike a pure fleeing evader, this adversary races between opposing arena
+    checkpoints/exits while taking obstacle-aware detours around nearby hunters
+    (willing to slip PAST a pursuer rather than only retreating from it).
+    """
+
+    def __init__(self, max_force: float = 0.55, replan_interval: int = 10):
+        self.max_force = max_force
+        self.replan_interval = replan_interval
+        self._gmap = None
+        self._step = 0
+        self._goals: List[np.ndarray] = []
+        self._goal_idx = 0
+        self._path: List[np.ndarray] = []
+
+    def reset_state(self):
+        self._step = 0
+        self._goals = []
+        self._goal_idx = 0
+        self._path = []
+
+    def get_action(
+        self,
+        evader_pos: np.ndarray,
+        evader_vel: np.ndarray,
+        hunter_positions: List[np.ndarray],
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> np.ndarray:
+        from .baselines.geodesic_belief_graph_pomcp import GeodesicMapCache
+
+        if self._gmap is None or self._gmap.obstacles != obstacles:
+            self._gmap = GeodesicMapCache(obstacles, width, height, grid_size=20)
+        gmap = self._gmap
+        self._step += 1
+
+        if not self._goals:
+            raw_pts = [
+                np.array([70.0, 70.0], dtype=np.float32),
+                np.array([width - 70.0, height - 70.0], dtype=np.float32),
+                np.array([70.0, height - 70.0], dtype=np.float32),
+                np.array([width - 70.0, 70.0], dtype=np.float32),
+            ]
+            self._goals = [gmap.rc_to_xy(*gmap.nearest_walkable_rc(p)) for p in raw_pts]
+            # Pick the checkpoint farthest from the evader initially
+            self._goal_idx = int(np.argmax([float(np.linalg.norm(g - evader_pos)) for g in self._goals]))
+
+        cur_goal = self._goals[self._goal_idx]
+        if float(np.linalg.norm(evader_pos - cur_goal)) < 45.0:
+            # Advance to the checkpoint maximizing distance from hunters
+            best_g = (self._goal_idx + 1) % len(self._goals)
+            best_sc = -1e9
+            for gi, gpt in enumerate(self._goals):
+                if gi == self._goal_idx:
+                    continue
+                d_h = min((float(np.linalg.norm(gpt - hp)) for hp in hunter_positions), default=500.0)
+                if d_h > best_sc:
+                    best_sc = d_h
+                    best_g = gi
+            self._goal_idx = best_g
+            cur_goal = self._goals[self._goal_idx]
+            self._path = []
+
+        if self._step % self.replan_interval == 1 or not self._path:
+            # If a hunter sits directly on the current goal, switch to the safest alternative checkpoint
+            if hunter_positions and min(float(np.linalg.norm(cur_goal - hp)) for hp in hunter_positions) < 110.0:
+                self._goal_idx = int(np.argmax([
+                    min(float(np.linalg.norm(g - hp)) for hp in hunter_positions) for g in self._goals
+                ]))
+                cur_goal = self._goals[self._goal_idx]
+
+            # Build hunter-avoiding path toward checkpoint using weighted geodesic descent
+            d_goal = gmap.distance_field(cur_goal).copy()
+            if hunter_positions:
+                rr, cc = gmap.walkable_rc[:, 0], gmap.walkable_rc[:, 1]
+                pts = gmap.walkable_xy
+                d_h_min = np.min(np.stack([np.linalg.norm(pts - hp[None, :], axis=1) for hp in hunter_positions], axis=0), axis=0)
+                # Soft danger field around hunters so evader slips around them toward its goal
+                danger = np.where(d_h_min < 160.0, (160.0 - d_h_min) * 3.0, 0.0)
+                d_goal[rr, cc] += danger
+            self._path = gmap.extract_path(evader_pos, cur_goal, d_goal=d_goal)
+
+        while self._path and float(np.linalg.norm(evader_pos - self._path[0])) < 24.0:
+            self._path.pop(0)
+        if self._path:
+            aim = gmap.string_pull_waypoint(evader_pos, self._path, max_lookahead_px=150.0)
+            dv = aim - evader_pos
+            dn = float(np.linalg.norm(dv))
+            if dn > 1e-3:
+                return (dv / dn).astype(np.float32) * self.max_force
+        return np.array([self.max_force, 0.0], dtype=np.float32)
+
+
+class RLAdaptiveEvader(BaseEvader):
+    """
+    Independent PPO-Trained Adaptive Evader (Option 2 — Zero Self-Authorship Bias).
+
+    Loads a frozen PPO hierarchical evader checkpoint trained exclusively against
+    `Voronoi + BS-PF` and `Reactive A*` (never exposed to `GeoCut-BS`).
+    """
+
+    def __init__(self, weights_path: str, max_force: float = 0.55, replan_interval: int = 10, deterministic: bool = True):
+        import torch
+        from .train.train_rl_evader import RLEvaderNet
+        self.max_force = max_force
+        self.replan_interval = replan_interval
+        self.deterministic = deterministic
+        self.net = RLEvaderNet(obs_dim=20, num_actions=12, hidden=128)
+        if weights_path and os.path.exists(weights_path):
+            ckpt = torch.load(weights_path, map_location="cpu")
+            state = ckpt["model_state_dict"] if isinstance(ckpt, dict) and "model_state_dict" in ckpt else ckpt
+            self.net.load_state_dict(state)
+        self.net.eval()
+        self._gmap = None
+        self._step = 0
+        self._path: List[np.ndarray] = []
+
+    def reset_state(self):
+        self._step = 0
+        self._path = []
+
+    def get_action(
+        self,
+        evader_pos: np.ndarray,
+        evader_vel: np.ndarray,
+        hunter_positions: List[np.ndarray],
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> np.ndarray:
+        import torch
+        from .baselines.geodesic_belief_graph_pomcp import GeodesicMapCache
+        from .train.train_rl_evader import extract_evader_obs, evader_macro_target
+
+        if self._gmap is None or self._gmap.obstacles != obstacles:
+            self._gmap = GeodesicMapCache(obstacles, width, height, grid_size=20)
+        gmap = self._gmap
+        self._step += 1
+
+        if self._step % self.replan_interval == 1 or not self._path:
+            ev_obs = extract_evader_obs(evader_pos, evader_vel, hunter_positions, gmap)
+            with torch.no_grad():
+                logits = self.net.actor(torch.from_numpy(ev_obs).unsqueeze(0)).squeeze(0).numpy()
+            act = int(np.argmax(logits)) if self.deterministic else int(np.random.choice(len(logits), p=np.exp(logits - np.max(logits)) / np.sum(np.exp(logits - np.max(logits)))))
+            tgt = evader_macro_target(act, evader_pos, gmap, hunter_positions=hunter_positions)
+            self._path = gmap.extract_path(evader_pos, tgt)
+
+        while self._path and float(np.linalg.norm(evader_pos - self._path[0])) < 24.0:
+            self._path.pop(0)
+        if self._path:
+            aim = gmap.string_pull_waypoint(evader_pos, self._path, max_lookahead_px=150.0)
+            dv = aim - evader_pos
+            dn = float(np.linalg.norm(dv))
+            if dn > 1e-3:
+                return (dv / dn).astype(np.float32) * self.max_force
         return np.array([self.max_force, 0.0], dtype=np.float32)

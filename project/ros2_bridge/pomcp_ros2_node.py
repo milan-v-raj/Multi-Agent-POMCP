@@ -18,6 +18,7 @@ Published Topics:
 import os
 import sys
 import math
+import time
 from typing import Optional, List, Tuple
 import numpy as np
 
@@ -34,6 +35,7 @@ try:
     from geometry_msgs.msg import Twist, PoseStamped
     from nav_msgs.msg import Odometry
     from sensor_msgs.msg import LaserScan, PointCloud2
+    from std_msgs.msg import Float32MultiArray
     ROS2_AVAILABLE = True
 except ImportError:
     ROS2_AVAILABLE = False
@@ -45,6 +47,9 @@ except ImportError:
         def __init__(self):
             self.linear = Vector3()
             self.angular = Vector3()
+    class Float32MultiArray:
+        def __init__(self, data=None):
+            self.data = list(data) if data is not None else []
     class Node:  # type: ignore
         def __init__(self, name: str):
             self.name = name
@@ -70,13 +75,16 @@ class PomcpRos2Node(Node):
         weights_path: Optional[str] = None,
         arena_width_m: float = 8.0,
         arena_height_m: float = 6.0,
-        control_freq_hz: float = 20.0
+        control_freq_hz: float = 20.0,
+        enable_intention_sharing: bool = True
     ):
         super().__init__(f"pomcp_pursuer_{agent_id}")
         self.agent_id = agent_id
+        self.peer_id = 1 if agent_id == 0 else 0
         self.width_m = arena_width_m
         self.height_m = arena_height_m
         self.control_freq = control_freq_hz
+        self.enable_intention_sharing = enable_intention_sharing
 
         # Scale: 0.01 m per pixel -> 8.0 m = 800 px, 6.0 m = 600 px
         self.scale = 0.01
@@ -98,6 +106,12 @@ class PomcpRos2Node(Node):
         self.can_see_target = False
         self.last_seen_step = 0
         self.current_step = 0
+        self._last_published_commit_step = -1
+        self.intention_bytes_published: int = 0
+        self.tick_latencies_ms: List[float] = []
+        self.last_obs_vec: Optional[np.ndarray] = None
+        self.last_info: Optional[dict] = None
+        self.last_intention_msg: Optional[Float32MultiArray] = None
 
         # Load Neural MCTS Policy
         if weights_path is None or not os.path.exists(weights_path):
@@ -110,7 +124,8 @@ class PomcpRos2Node(Node):
             enable_dag_merging=True,
             enable_event_trigger=True,
             enable_counter_deception=True,
-            name=f"CD-ET-DAG-Agent-{agent_id}"
+            enable_intention_sharing=enable_intention_sharing,
+            name=f"IS-CD-ET-DAG-Agent-{agent_id}"
         )
         self.policy.reset()
 
@@ -134,23 +149,48 @@ class PomcpRos2Node(Node):
             self.sub_scan = self.create_subscription(
                 LaserScan, f"/hunter_{agent_id}/scan", self._on_scan, qos
             )
-            peer_id = 1 if agent_id == 0 else 0
             self.sub_peer = self.create_subscription(
-                Odometry, f"/hunter_{peer_id}/odom", self._on_peer_odom, qos
+                Odometry, f"/hunter_{self.peer_id}/odom", self._on_peer_odom, qos
             )
             self.sub_detection = self.create_subscription(
                 PoseStamped, "/team/evader_detection", self._on_evader_detection, qos
             )
+            self.sub_peer_intention = self.create_subscription(
+                Float32MultiArray, f"/hunter_{self.peer_id}/intention", self._on_peer_intention, qos
+            )
             self.pub_cmd_vel = self.create_publisher(
                 Twist, f"/hunter_{agent_id}/cmd_vel", 10
             )
+            self.pub_intention = self.create_publisher(
+                Float32MultiArray, f"/hunter_{agent_id}/intention", 10
+            )
             self.timer = self.create_timer(1.0 / self.control_freq, self._control_loop)
-            self.get_logger().info(f"Initialized POMCP ROS 2 Node for Agent {agent_id} at {control_freq_hz} Hz")
+            self.get_logger().info(f"Initialized IS-CD-ET-DAG ROS 2 Node for Agent {agent_id} at {control_freq_hz} Hz")
 
     def _m_to_px(self, x_m: float, y_m: float) -> Tuple[float, float]:
         px = (x_m / self.scale) + (self.width_px / 2.0)
         py = (-y_m / self.scale) + (self.height_px / 2.0)
         return px, py
+
+    def _px_to_m(self, px: float, py: float) -> Tuple[float, float]:
+        x_m = (px - self.width_px / 2.0) * self.scale
+        y_m = -(py - self.height_px / 2.0) * self.scale
+        return x_m, y_m
+
+    def _on_peer_intention(self, msg: Float32MultiArray):
+        """Deserializes peer's 24-byte (6 x float32) teleological intention packet."""
+        if not self.enable_intention_sharing or msg is None or len(msg.data) < 6:
+            return
+        wx_px, wy_px = self._m_to_px(float(msg.data[0]), float(msg.data[1]))
+        hx, hy = float(msg.data[2]), float(msg.data[3])
+        commit_step = int(msg.data[4])
+        alpha_hat = float(msg.data[5])
+        self.policy.shared_intentions[self.peer_id] = {
+            "waypoint": np.array([wx_px, wy_px], dtype=np.float32),
+            "heading": np.array([hx, hy], dtype=np.float32),
+            "commit_step": commit_step,
+            "alpha_hat": alpha_hat,
+        }
 
     def _on_odom(self, msg):
         x_m = msg.pose.pose.position.x
@@ -210,12 +250,14 @@ class PomcpRos2Node(Node):
             self.pf.update(obs_pos, np.zeros(2, dtype=np.float32), np.random.default_rng())
 
     def _control_loop(self):
-        """20 Hz periodic decision loop."""
+        """20 Hz periodic decision loop with 24-byte ROS 2 Intention Bus publishing."""
+        t0 = time.perf_counter()
         self.current_step += 1
 
-        if not self.can_see_target and self.pf.is_initialized:
+        # Preserve sighting flag for this tick before resetting at end of loop
+        can_see_now = bool(self.can_see_target)
+        if not can_see_now and self.pf.is_initialized:
             self.pf.predict(self.obstacles, np.random.default_rng())
-        self.can_see_target = False  # Reset for next detection cycle
 
         b_mean, b_std, b_spread = self.pf.get_belief_stats()
         blind_time_ratio = min(1.0, (self.current_step - self.last_seen_step) / 600.0)
@@ -239,23 +281,74 @@ class PomcpRos2Node(Node):
             b_std[0] / self.width_px,
             b_std[1] / self.height_px,
             b_spread / 500.0,
-            1.0 if self.can_see_target else 0.0,
+            1.0 if can_see_now else 0.0,
             blind_time_ratio
         ]
         obs_vec = np.array(self_feat + peer_feat + belief_feat + list(self.local_grid), dtype=np.float32)
 
+        # Index hunter_positions & hunter_velocities consistently by global agent_id (0, 1)
+        if self.agent_id == 0:
+            hunter_positions = np.array([self.pos_px, self.peer_pos_px], dtype=np.float32)
+            hunter_velocities = np.array([self.vel_px, self.peer_vel_px], dtype=np.float32)
+        else:
+            hunter_positions = np.array([self.peer_pos_px, self.pos_px], dtype=np.float32)
+            hunter_velocities = np.array([self.peer_vel_px, self.vel_px], dtype=np.float32)
+
+        particles = None
+        if self.pf.is_initialized:
+            norm_pos = self.pf.particles_pos / np.array([self.width_px, self.height_px], dtype=np.float32)
+            norm_vel = self.pf.particles_vel / 7.0
+            particles = np.hstack([norm_pos, norm_vel]).astype(np.float32)
+
+        own_belief = {
+            "belief_mean": b_mean if self.pf.is_initialized else None,
+            "belief_spread": float(b_spread) if self.pf.is_initialized else 0.0,
+            "is_belief_active": bool(self.pf.is_initialized),
+            "can_see": can_see_now,
+            "particles": particles,
+        }
+        agent_beliefs = [own_belief, own_belief]
+
         info = {
-            "hunter_positions": np.array([self.pos_px, self.peer_pos_px]),
-            "hunter_velocities": np.array([self.vel_px, self.peer_vel_px]),
+            "hunter_positions": hunter_positions,
+            "hunter_velocities": hunter_velocities,
             "belief_mean": b_mean if self.pf.is_initialized else None,
             "belief_spread": b_spread if self.pf.is_initialized else 0.0,
             "is_belief_active": self.pf.is_initialized,
-            "can_see_global": self.can_see_target,
+            "can_see_global": can_see_now,
+            "agent_beliefs": agent_beliefs,
+            "particles": particles,
             "current_step": self.current_step
         }
+        self.last_obs_vec = obs_vec
+        self.last_info = info
 
         # Query frozen neural policy
         action_idx = self.policy.get_action(obs_vec, info, self.agent_id, self.obstacles, self.width_px, self.height_px)
+
+        # Publish compact 24-byte intention packet when commitment updates
+        if self.enable_intention_sharing and self.agent_id in self.policy.shared_intentions:
+            intent = self.policy.shared_intentions[self.agent_id]
+            c_step = int(intent.get("commit_step", -1))
+            if c_step != self._last_published_commit_step:
+                self._last_published_commit_step = c_step
+                wp_px = intent["waypoint"]
+                wx_m, wy_m = self._px_to_m(float(wp_px[0]), float(wp_px[1]))
+                h_dir = intent.get("heading", np.array([1.0, 0.0], dtype=np.float32))
+                alpha_hat = float(intent.get("alpha_hat", 1.0))
+                intent_msg = Float32MultiArray()
+                intent_msg.data = [
+                    float(wx_m), float(wy_m),
+                    float(h_dir[0]), float(h_dir[1]),
+                    float(c_step), float(alpha_hat)
+                ]
+                self.last_intention_msg = intent_msg
+                self.intention_bytes_published += 24  # 6 x float32
+                if ROS2_AVAILABLE:
+                    self.pub_intention.publish(intent_msg)
+
+        # Reset detection latch for next cycle AFTER policy & obs have read it
+        self.can_see_target = False
 
         # Map discrete action to desired world velocity (m/s)
         # 0: UP (-Y), 1: DOWN (+Y), 2: LEFT (-X), 3: RIGHT (+X), 4: WAIT
@@ -285,6 +378,8 @@ class PomcpRos2Node(Node):
         if ROS2_AVAILABLE:
             self.pub_cmd_vel.publish(twist)
 
+        elapsed_ms = (time.perf_counter() - t0) * 1000.0
+        self.tick_latencies_ms.append(elapsed_ms)
         return twist
 
 

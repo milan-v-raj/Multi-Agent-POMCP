@@ -6,18 +6,36 @@ import pygame
 from .scenarios import Obstacle
 
 class Pathfinder:
-    """A* Grid Pathfinder for navigating around obstacles."""
+    """Fast Cached A* Grid Pathfinder for navigating around obstacles."""
 
-    def __init__(self, obstacles: List[Obstacle], width: int = 800, height: int = 600, grid_size: int = 20):
+    def __init__(self, obstacles: List[Obstacle], width: int = 800, height: int = 600, grid_size: int = 20, buffer: float = 13.0):
         self.obstacles = obstacles
         self.width = width
         self.height = height
         self.grid_size = grid_size
+        self.buffer = buffer
         self.cols = width // grid_size
         self.rows = height // grid_size
+        self._walkable = np.ones((self.cols, self.rows), dtype=bool)
+        self._rebuild_grid()
+
+    def _rebuild_grid(self):
+        self._walkable.fill(True)
+        for c in range(self.cols):
+            cx = c * self.grid_size + self.grid_size * 0.5
+            for r in range(self.rows):
+                cy = r * self.grid_size + self.grid_size * 0.5
+                if cx < 18.0 or cx > self.width - 18.0 or cy < 18.0 or cy > self.height - 18.0:
+                    self._walkable[c, r] = False
+                    continue
+                for obs in self.obstacles:
+                    if obs.collides_point(cx, cy, buffer=self.buffer):
+                        self._walkable[c, r] = False
+                        break
 
     def update_obstacles(self, obstacles: List[Obstacle]):
         self.obstacles = obstacles
+        self._rebuild_grid()
 
     def get_grid_pos(self, pos: np.ndarray) -> Tuple[int, int]:
         c = int(np.clip(pos[0] // self.grid_size, 0, self.cols - 1))
@@ -34,16 +52,7 @@ class Pathfinder:
         c, r = grid_pos
         if c < 0 or c >= self.cols or r < 0 or r >= self.rows:
             return False
-        cell_rect = pygame.Rect(
-            c * self.grid_size - int(buffer),
-            r * self.grid_size - int(buffer),
-            self.grid_size + int(buffer * 2),
-            self.grid_size + int(buffer * 2)
-        )
-        for obs in self.obstacles:
-            if cell_rect.colliderect(obs.rect):
-                return False
-        return True
+        return bool(self._walkable[c, r])
 
     def get_nearest_walkable(self, pos: np.ndarray) -> np.ndarray:
         start_node = self.get_grid_pos(pos)

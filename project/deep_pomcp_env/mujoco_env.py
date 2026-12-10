@@ -55,7 +55,15 @@ class MujocoPursuitEvasionEnv(gym.Env):
         config: Optional[ScenarioConfig] = None,
         evader_policy: Optional[BaseEvader] = None,
         render_mode: Optional[str] = None,
-        physics_substeps: int = 8
+        physics_substeps: int = 8,
+        comm_mode: str = "belief_plus_intention",
+        comm_dropout: float = 0.0,
+        comm_latency_steps: int = 0,
+        comm_range_px: Optional[float] = None,
+        obs_noise_std: float = 1.0,
+        friction_scale: float = 1.0,
+        yaw_damping_scale: float = 1.0,
+        sensor_range_px: Optional[float] = None
     ):
         super().__init__()
         self.config = config if config is not None else ScenarioConfig()
@@ -63,6 +71,16 @@ class MujocoPursuitEvasionEnv(gym.Env):
         self.evader_policy = evader_policy if evader_policy is not None else SmartRaycastEvader()
         self.physics_substeps = physics_substeps
         self.dt_step = self.physics_substeps * 0.005  # 0.040s (25 Hz control loop)
+
+        # Decentralized communication & sim-to-real randomization settings
+        self.comm_mode = comm_mode
+        self.comm_dropout = float(np.clip(comm_dropout, 0.0, 1.0))
+        self.comm_latency_steps = max(0, int(comm_latency_steps))
+        self.comm_range_px = comm_range_px
+        self.obs_noise_std = float(max(0.0, obs_noise_std))
+        self.friction_scale = float(max(0.1, friction_scale))
+        self.yaw_damping_scale = float(max(0.1, yaw_damping_scale))
+        self.sensor_range_px = float(sensor_range_px) if sensor_range_px is not None else None
 
         self.width = self.config.width
         self.height = self.config.height
@@ -77,11 +95,22 @@ class MujocoPursuitEvasionEnv(gym.Env):
         self.np_rng = np.random.default_rng()
 
         self.obstacles: List[Obstacle] = []
-        self.pf = ParticleFilterInternal(num_particles=200, width=self.width, height=self.height)
+        # Decentralized per-agent particle filters
+        self.pfs: List[ParticleFilterInternal] = [
+            ParticleFilterInternal(num_particles=200, width=self.width, height=self.height)
+            for _ in range(self.num_hunters)
+        ]
         self.can_see_agents = [False] * self.num_hunters
         self.can_see_global = False
+        self.last_seen_steps = [0] * self.num_hunters
         self.last_seen_step = 0
         self.current_step = 0
+        self._sighting_queues: List[List[Tuple[int, np.ndarray, np.ndarray]]] = [
+            [] for _ in range(self.num_hunters)
+        ]
+        self.bytes_transmitted_belief: int = 0
+        self.sighting_packets_sent: int = 0
+        self.sighting_packets_dropped: int = 0
 
         # MuJoCo Engine Objects
         self.model: Optional[mujoco.MjModel] = None
@@ -160,7 +189,9 @@ class MujocoPursuitEvasionEnv(gym.Env):
             )
 
         # Add Pursuer Robots (Hunters) - Non-Holonomic Differential Drive
-        hunter_colors = ["0.22 0.52 0.95 1.0", "0.10 0.78 0.85 1.0"]
+        hunter_colors = ["0.22 0.52 0.95 1.0", "0.10 0.78 0.85 1.0", "0.55 0.35 0.90 1.0"]
+        h_fric = 0.8 * self.friction_scale
+        h_yaw_damp = 0.8 * self.yaw_damping_scale
         for i in range(self.num_hunters):
             h_m = self._px_to_m(h_spawns[i])
             c_rgba = hunter_colors[i % len(hunter_colors)]
@@ -168,8 +199,8 @@ class MujocoPursuitEvasionEnv(gym.Env):
                 f"    <body name='hunter_{i}' pos='{h_m[0]:.3f} {h_m[1]:.3f} 0.12'>",
                 f"      <joint name='h{i}_x' type='slide' axis='1 0 0' damping='1.2'/>",
                 f"      <joint name='h{i}_y' type='slide' axis='0 1 0' damping='1.2'/>",
-                f"      <joint name='h{i}_yaw' type='hinge' axis='0 0 1' damping='0.8'/>",
-                f"      <geom name='h{i}_geom' type='cylinder' size='0.14 0.07' mass='1.2' rgba='{c_rgba}' friction='0.8 0.1 0.1'/>",
+                f"      <joint name='h{i}_yaw' type='hinge' axis='0 0 1' damping='{h_yaw_damp:.3f}'/>",
+                f"      <geom name='h{i}_geom' type='cylinder' size='0.14 0.07' mass='1.2' rgba='{c_rgba}' friction='{h_fric:.3f} 0.1 0.1'/>",
                 f"      <geom name='h{i}_dome' type='sphere' size='0.07' pos='0 0 0.07' mass='0.05' rgba='0.95 0.95 0.95 1.0'/>",
                 f"      <geom name='h{i}_nose' type='box' size='0.06 0.035 0.02' pos='0.12 0 0.04' mass='0.02' rgba='0.95 0.95 0.20 1.0'/>",
                 f"      <geom name='h{i}_wleft' type='cylinder' size='0.05 0.02' pos='0 0.13 -0.02' zaxis='0 1 0' material='wheel_mat' mass='0.1'/>",
@@ -199,6 +230,11 @@ class MujocoPursuitEvasionEnv(gym.Env):
 
         return "\n".join(xml_lines)
 
+    @property
+    def pf(self) -> ParticleFilterInternal:
+        """Backward-compatible alias to agent 0's particle filter."""
+        return self.pfs[0]
+
     def reset(
         self,
         seed: Optional[int] = None,
@@ -211,6 +247,11 @@ class MujocoPursuitEvasionEnv(gym.Env):
 
         self.current_step = 0
         self.last_seen_step = 0
+        self.last_seen_steps = [0] * self.num_hunters
+        self._sighting_queues = [[] for _ in range(self.num_hunters)]
+        self.bytes_transmitted_belief = 0
+        self.sighting_packets_sent = 0
+        self.sighting_packets_dropped = 0
 
         # Generate scenario obstacles & spawns
         self.obstacles, h_spawns, e_spawn = ScenarioGenerator.generate(self.config, self.rng)
@@ -225,7 +266,8 @@ class MujocoPursuitEvasionEnv(gym.Env):
         if hasattr(self.evader_policy, "reset_state"):
             self.evader_policy.reset_state()
 
-        self.pf.clear()
+        for pf in self.pfs:
+            pf.clear()
         self._update_sensing()
 
         if self.render_mode in ("rgb_array", "human"):
@@ -434,7 +476,9 @@ class MujocoPursuitEvasionEnv(gym.Env):
             ray_len = float(np.linalg.norm(ray_dir))
 
             can_see = True
-            if ray_len > 1e-4:
+            if self.sensor_range_px is not None and ray_len > (self.sensor_range_px * self.SCALE):
+                can_see = False
+            elif ray_len > 1e-4:
                 ray_unit = ray_dir / ray_len
                 geom_id = np.zeros(1, dtype=np.int32)
                 h_body_id = mujoco.mj_name2id(self.model, mujoco.mjtObj.mjOBJ_BODY, f"hunter_{i}")
@@ -458,20 +502,67 @@ class MujocoPursuitEvasionEnv(gym.Env):
 
         e_pos_px = self._get_evader_pos_px()
         e_vel_px = self._get_evader_vel_px()
+        h_positions = [self._get_hunter_pos_px(i) for i in range(self.num_hunters)]
+        share_beliefs = self.comm_mode in ("belief_only", "belief_plus_intention")
 
         if self.can_see_global:
             self.last_seen_step = self.current_step
-            obs = e_pos_px + self.np_rng.normal(0, 1.0, size=2)
-            if not self.pf.is_initialized:
-                self.pf.initialize(obs, e_vel_px, self.np_rng)
-            else:
-                self.pf.update(obs, e_vel_px, self.np_rng)
-        else:
-            if self.pf.is_initialized:
-                if (self.current_step - self.last_seen_step) > 600:
-                    self.pf.clear()
+
+        # Step 1: Local onboard sightings + optional wireless sighting broadcast
+        local_obs: List[Optional[Tuple[np.ndarray, np.ndarray]]] = [None] * self.num_hunters
+        for i in range(self.num_hunters):
+            if self.can_see_agents[i]:
+                obs = e_pos_px + self.np_rng.normal(0.0, self.obs_noise_std, size=2)
+                vel_obs = e_vel_px + self.np_rng.normal(0.0, self.obs_noise_std * 0.15, size=2)
+                local_obs[i] = (obs.astype(np.float32), vel_obs.astype(np.float32))
+                if share_beliefs:
+                    for j in range(self.num_hunters):
+                        if j == i:
+                            continue
+                        if self.comm_range_px is not None:
+                            if float(np.linalg.norm(h_positions[i] - h_positions[j])) > self.comm_range_px:
+                                self.sighting_packets_dropped += 1
+                                continue
+                        # 16 bytes: 4 x float32 (obs_x, obs_y, vel_x, vel_y)
+                        self.bytes_transmitted_belief += 16
+                        self.sighting_packets_sent += 1
+                        if self.comm_dropout > 0.0 and self.np_rng.random() < self.comm_dropout:
+                            self.sighting_packets_dropped += 1
+                            continue
+                        deliver_step = self.current_step + self.comm_latency_steps
+                        self._sighting_queues[j].append((deliver_step, obs.astype(np.float32), vel_obs.astype(np.float32)))
+
+        # Step 2: Update each agent's own decentralized particle filter
+        for i in range(self.num_hunters):
+            pf_i = self.pfs[i]
+            received_obs: List[Tuple[np.ndarray, np.ndarray]] = []
+            if local_obs[i] is not None:
+                received_obs.append(local_obs[i])
+
+            if share_beliefs and self._sighting_queues[i]:
+                remaining = []
+                for deliver_step, rx_pos, rx_vel in self._sighting_queues[i]:
+                    if deliver_step <= self.current_step:
+                        received_obs.append((rx_pos, rx_vel))
+                    else:
+                        remaining.append((deliver_step, rx_pos, rx_vel))
+                self._sighting_queues[i] = remaining
+
+            if received_obs:
+                self.last_seen_steps[i] = self.current_step
+                # Fuse all received sightings for this tick (average position/velocity)
+                obs_fused = np.mean([r[0] for r in received_obs], axis=0).astype(np.float32)
+                vel_fused = np.mean([r[1] for r in received_obs], axis=0).astype(np.float32)
+                if not pf_i.is_initialized:
+                    pf_i.initialize(obs_fused, vel_fused, self.np_rng)
                 else:
-                    self.pf.predict(self.obstacles, self.np_rng)
+                    pf_i.update(obs_fused, vel_fused, self.np_rng)
+            else:
+                if pf_i.is_initialized:
+                    if (self.current_step - self.last_seen_steps[i]) > 600:
+                        pf_i.clear()
+                    else:
+                        pf_i.predict(self.obstacles, self.np_rng)
 
     def _build_occupancy_map(self):
         res = 10.0
@@ -526,14 +617,13 @@ class MujocoPursuitEvasionEnv(gym.Env):
         return rewards
 
     def _get_observations(self) -> Dict[str, np.ndarray]:
-        b_mean, b_std, b_spread = self.pf.get_belief_stats()
-        blind_time_ratio = min(1.0, (self.current_step - self.last_seen_step) / 600.0)
-
         h_positions = [self._get_hunter_pos_px(i) for i in range(self.num_hunters)]
         h_velocities = [self._get_hunter_vel_px(i) for i in range(self.num_hunters)]
 
         obs_dict = {}
         for i in range(self.num_hunters):
+            b_mean, b_std, b_spread = self.pfs[i].get_belief_stats()
+            blind_time_ratio = min(1.0, (self.current_step - self.last_seen_steps[i]) / 600.0)
             self_feat = [
                 h_positions[i][0] / self.width,
                 h_positions[i][1] / self.height,
@@ -561,29 +651,51 @@ class MujocoPursuitEvasionEnv(gym.Env):
             obs_dict[f"agent_{i}"] = full_vec
         return obs_dict
 
-    def get_particle_array(self) -> np.ndarray:
-        norm_pos = self.pf.particles_pos / np.array([self.width, self.height], dtype=np.float32)
-        norm_vel = self.pf.particles_vel / self.max_speed_evader
+    def get_particle_array(self, agent_id: int = 0) -> np.ndarray:
+        pf_i = self.pfs[agent_id]
+        norm_pos = pf_i.particles_pos / np.array([self.width, self.height], dtype=np.float32)
+        norm_vel = pf_i.particles_vel / self.max_speed_evader
         return np.hstack([norm_pos, norm_vel]).astype(np.float32)
 
     def _get_info(self) -> Dict[str, Any]:
-        b_mean, _, b_spread = self.pf.get_belief_stats()
+        b_mean, _, b_spread = self.pfs[0].get_belief_stats()
         h_positions = np.array([self._get_hunter_pos_px(i) for i in range(self.num_hunters)], dtype=np.float32)
         h_velocities = np.array([self._get_hunter_vel_px(i) for i in range(self.num_hunters)], dtype=np.float32)
         h_headings = [self._get_hunter_heading(i) for i in range(self.num_hunters)]
+
+        agent_beliefs = []
+        for i in range(self.num_hunters):
+            bm_i, _, bs_i = self.pfs[i].get_belief_stats()
+            agent_beliefs.append({
+                "belief_mean": np.copy(bm_i) if self.pfs[i].is_initialized else None,
+                "belief_spread": float(bs_i) if self.pfs[i].is_initialized else 0.0,
+                "is_belief_active": bool(self.pfs[i].is_initialized),
+                "can_see": bool(self.can_see_agents[i]),
+                "last_seen_step": int(self.last_seen_steps[i]),
+                "particles": self.get_particle_array(i) if self.pfs[i].is_initialized else None,
+            })
 
         return {
             "current_step": self.current_step,
             "evader_ground_truth": np.copy(self._get_evader_pos_px()),
             "evader_heading": self._get_evader_heading(),
             "hunter_headings": h_headings,
-            "belief_mean": np.copy(b_mean) if self.pf.is_initialized else None,
-            "belief_spread": b_spread if self.pf.is_initialized else 0.0,
-            "is_belief_active": self.pf.is_initialized,
+            "belief_mean": np.copy(b_mean) if self.pfs[0].is_initialized else None,
+            "belief_spread": b_spread if self.pfs[0].is_initialized else 0.0,
+            "is_belief_active": self.pfs[0].is_initialized,
             "can_see_global": self.can_see_global,
+            "can_see_agents": list(self.can_see_agents),
+            "agent_beliefs": agent_beliefs,
+            "comm_mode": self.comm_mode,
+            "comm_dropout": self.comm_dropout,
+            "comm_latency_steps": self.comm_latency_steps,
+            "sensor_range_px": self.sensor_range_px,
+            "bytes_transmitted_belief": self.bytes_transmitted_belief,
+            "sighting_packets_sent": self.sighting_packets_sent,
+            "sighting_packets_dropped": self.sighting_packets_dropped,
             "hunter_positions": h_positions,
             "hunter_velocities": h_velocities,
-            "particles": self.get_particle_array() if self.pf.is_initialized else None,
+            "particles": self.get_particle_array(0) if self.pfs[0].is_initialized else None,
             "kinematics": "non_holonomic_unicycle"
         }
 

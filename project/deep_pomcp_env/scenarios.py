@@ -128,6 +128,69 @@ class ScenarioGenerator:
             return obstacles
 
     @staticmethod
+    def generate_procedural_obstacles(
+        preset: str,
+        rng: random.Random,
+        width: int = 800,
+        height: int = 600
+    ) -> List[Obstacle]:
+        """
+        Generates held-out procedural obstacle layouts unseen during neural network training.
+        Ensures navigable corridors around outer margins and between interior pillars.
+        """
+        obstacles = ScenarioGenerator.get_preset_obstacles("open", width, height)
+
+        if preset == "procedural_corridor":
+            # Random staggered baffles creating 2-3 alternate parallel corridors
+            num_cols = 3
+            col_xs = [210, 400, 580]
+            for idx, cx in enumerate(col_xs):
+                x_jit = cx + rng.uniform(-25.0, 25.0)
+                gap_y = rng.uniform(130.0, height - 130.0)
+                gap_h = rng.uniform(115.0, 145.0)
+                thick = rng.uniform(35.0, 50.0)
+                top_h = max(0.0, gap_y - gap_h / 2.0 - 15.0)
+                bot_y = min(float(height - 15.0), gap_y + gap_h / 2.0)
+                bot_h = max(0.0, (height - 15.0) - bot_y)
+                if top_h > 35.0:
+                    obstacles.append(Obstacle(x_jit, 15.0, thick, top_h))
+                if bot_h > 35.0:
+                    obstacles.append(Obstacle(x_jit, bot_y, thick, bot_h))
+            # Optional central horizontal divider
+            if rng.random() < 0.7:
+                div_y = rng.uniform(210.0, height - 250.0)
+                obstacles.append(Obstacle(310.0, div_y, 180.0, 40.0))
+            return obstacles
+
+        elif preset == "procedural_clutter":
+            # Non-overlapping random rectangular pillars in interior zone [140, 660] x [70, 530]
+            target_pillars = rng.randint(6, 9)
+            attempts = 0
+            placed: List[Obstacle] = []
+            while len(placed) < target_pillars and attempts < 200:
+                attempts += 1
+                pw = rng.uniform(45.0, 130.0)
+                ph = rng.uniform(45.0, 130.0)
+                px = rng.uniform(150.0, width - 150.0 - pw)
+                py = rng.uniform(65.0, height - 65.0 - ph)
+                cand = Obstacle(px, py, pw, ph)
+                # Enforce at least 65px navigable gap between pillars
+                clear = True
+                for other in placed:
+                    if (cand.x < other.x + other.width + 65.0 and
+                        cand.x + cand.width + 65.0 > other.x and
+                        cand.y < other.y + other.height + 65.0 and
+                        cand.y + cand.height + 65.0 > other.y):
+                        clear = False
+                        break
+                if clear:
+                    placed.append(cand)
+            obstacles.extend(placed)
+            return obstacles
+
+        return obstacles
+
+    @staticmethod
     def is_valid_position(pos: np.ndarray, obstacles: List[Obstacle], radius: float = 20.0,
                            width: int = 800, height: int = 600, margin: float = 30.0) -> bool:
         x, y = pos[0], pos[1]
@@ -143,6 +206,10 @@ class ScenarioGenerator:
         """Generates obstacles and valid non-overlapping initial spawns."""
         if config.custom_obstacles is not None:
             obstacles = config.custom_obstacles
+        elif config.density_preset in ("procedural_corridor", "procedural_clutter"):
+            obstacles = cls.generate_procedural_obstacles(
+                config.density_preset, rng, config.width, config.height
+            )
         else:
             obstacles = cls.get_preset_obstacles(config.density_preset, config.width, config.height)
 

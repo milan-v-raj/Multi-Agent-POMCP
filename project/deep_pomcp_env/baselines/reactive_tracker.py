@@ -1,83 +1,68 @@
-import math
 from typing import Dict, Any, List, Optional
 import numpy as np
-import pygame
 from .base_policy import BasePursuerPolicy
+from .shared_navigator import SharedUnicycleNavigator
 from ..scenarios import Obstacle
-from ..pathfinder import Pathfinder
+
 
 class ReactiveAStarPolicy(BasePursuerPolicy):
-    def __init__(self, name: str = 'Reactive A*'):
+    """
+    Shortest-Path Reactive Belief-Mean Pursuit Baseline.
+    Uses the identical `SharedUnicycleNavigator` low-level controller & patrol
+    for 100% fair navigation parity against planning methods.
+    """
+
+    def __init__(self, name: str = "Reactive A*", replan_interval: int = 10):
         super().__init__(name)
-        self.pathfinder: Optional[Pathfinder] = None
-        self.current_paths: Dict[int, List[np.ndarray]] = {}
-        self.action_vectors = [
-            np.array([0.0, -0.5], dtype=np.float32),
-            np.array([0.0, 0.5], dtype=np.float32),
-            np.array([-0.5, 0.0], dtype=np.float32),
-            np.array([0.5, 0.0], dtype=np.float32),
-            np.array([0.0, 0.0], dtype=np.float32)
-        ]
+        self.replan_interval = replan_interval
+        self.nav = SharedUnicycleNavigator()
+        self._base_seed = 42
+        self._rngs: Dict[int, np.random.Generator] = {}
 
-    def reset(self):
-        self.current_paths.clear()
+    def _get_rng(self, agent_id: int) -> np.random.Generator:
+        if agent_id not in self._rngs:
+            self._rngs[agent_id] = np.random.default_rng(self._base_seed + 911 * (agent_id + 1))
+        return self._rngs[agent_id]
 
-    def get_action(self, obs: np.ndarray, info: Dict[str, Any], agent_id: int, obstacles: List[Obstacle], width: int, height: int) -> int:
-        if self.pathfinder is None or self.pathfinder.obstacles != obstacles:
-            self.pathfinder = Pathfinder(obstacles, width, height, grid_size=20)
+    def reset(self, seed: Optional[int] = None):
+        if seed is not None:
+            self._base_seed = int(seed)
+        self._rngs.clear()
+        self.nav.reset()
 
-        h_pos = info['hunter_positions'][agent_id]
-        h_vel = info['hunter_velocities'][agent_id]
-        b_mean = info['belief_mean']
-        step = info.get('current_step', 0)
+    def get_action(
+        self,
+        obs: np.ndarray,
+        info: Dict[str, Any],
+        agent_id: int,
+        obstacles: List[Obstacle],
+        width: int,
+        height: int
+    ) -> int:
+        gmap = self.nav.ensure_map(obstacles, width, height)
+        h_positions = info["hunter_positions"]
+        h_velocities = info["hunter_velocities"]
+        h_pos = h_positions[agent_id]
+        h_vel = h_velocities[agent_id]
+        step = int(info.get("current_step", 0))
+        rng = self._get_rng(agent_id)
 
-        if agent_id not in self.current_paths:
-            self.current_paths[agent_id] = []
+        agent_beliefs = info.get("agent_beliefs", None)
+        if agent_beliefs is not None and agent_id < len(agent_beliefs):
+            ab = agent_beliefs[agent_id]
+            b_mean = ab.get("belief_mean", None)
+            is_active = bool(ab.get("is_belief_active", False)) and (b_mean is not None)
+        else:
+            b_mean = info.get("belief_mean", None)
+            is_active = bool(info.get("is_belief_active", False)) and (b_mean is not None)
 
-        is_active = info.get('is_belief_active', False) and (b_mean is not None)
+        if is_active and b_mean is not None:
+            plan_offset = (agent_id * 5) % self.replan_interval
+            if (step + plan_offset) % self.replan_interval == 0 or not self.nav.current_paths.get(agent_id):
+                tr, tc = gmap.nearest_walkable_rc(b_mean)
+                target = gmap.rc_to_xy(tr, tc)
+                self.nav.set_goal(agent_id, h_pos, target)
+        else:
+            self.nav.step_patrol(agent_id, h_pos, step, width, height)
 
-        if step % 15 == 0 or len(self.current_paths[agent_id]) == 0:
-            if is_active:
-                target_pos = b_mean
-                if agent_id == 1:
-                    target_pos = b_mean + np.array([0.0, 35.0 if b_mean[1] < height / 2 else -35.0])
-                walkable_target = self.pathfinder.get_nearest_walkable(target_pos)
-            else:
-                # Target not yet discovered: Patrol searching respective map sectors
-                if agent_id == 0:
-                    patrol_pt = np.array([np.random.uniform(width * 0.4, width - 60), np.random.uniform(60, height * 0.45)])
-                else:
-                    patrol_pt = np.array([np.random.uniform(width * 0.4, width - 60), np.random.uniform(height * 0.55, height - 60)])
-                walkable_target = self.pathfinder.get_nearest_walkable(patrol_pt)
-
-            new_path = self.pathfinder.find_path(h_pos, walkable_target)
-            if new_path:
-                self.current_paths[agent_id] = new_path
-
-        steer_force = np.array([0.0, 0.0], dtype=np.float32)
-        if self.current_paths[agent_id]:
-            if np.linalg.norm(h_pos - self.current_paths[agent_id][0]) < 25.0:
-                self.current_paths[agent_id].pop(0)
-
-            if self.current_paths[agent_id]:
-                desired_dir = self.current_paths[agent_id][0] - h_pos
-                norm_dir = np.linalg.norm(desired_dir)
-                if norm_dir > 0:
-                    desired_vel = (desired_dir / norm_dir) * 4.0
-                    steer_force = desired_vel - h_vel
-
-        for obs_item in obstacles:
-            lookahead = h_pos + h_vel * 8.0
-            if obs_item.collides_point(lookahead[0], lookahead[1], buffer=6.0):
-                steer_force += np.array([-h_vel[1], h_vel[0]], dtype=np.float32) * 2.0
-
-        for j in range(len(info['hunter_positions'])):
-            if j != agent_id:
-                other_pos = info['hunter_positions'][j]
-                dist = np.linalg.norm(h_pos - other_pos)
-                if 0 < dist < 35.0:
-                    steer_force += ((h_pos - other_pos) / dist) * 1.5
-
-        if np.linalg.norm(steer_force) > 0.01:
-            return max(range(4), key=lambda a: np.dot(self.action_vectors[a], steer_force))
-        return 4
+        return self.nav.compute_action(agent_id, h_pos, h_vel, h_positions, rng, smooth=True)

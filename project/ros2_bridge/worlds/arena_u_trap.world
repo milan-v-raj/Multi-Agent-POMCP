@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!--
+  8.0 m x 6.0 m Gazebo SDF World mirroring the Option C MuJoCo `u_trap` arena
+  (1 px = 0.01 m, centered at (0, 0) with X in [-4.0, +4.0], Y in [-3.0, +3.0]).
+-->
+<sdf version="1.6">
+  <world name="deep_pomcp_u_trap">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <!-- Outer Arena Boundary Walls (8.0m x 6.0m, height 0.50m) -->
+    <model name="arena_walls">
+      <static>true</static>
+      <link name="walls_link">
+        <collision name="wall_n_c"><pose>0 3.075 0.25 0 0 0</pose><geometry><box><size>8.30 0.15 0.50</size></box></geometry></collision>
+        <visual name="wall_n_v"><pose>0 3.075 0.25 0 0 0</pose><geometry><box><size>8.30 0.15 0.50</size></box></geometry></visual>
+
+        <collision name="wall_s_c"><pose>0 -3.075 0.25 0 0 0</pose><geometry><box><size>8.30 0.15 0.50</size></box></geometry></collision>
+        <visual name="wall_s_v"><pose>0 -3.075 0.25 0 0 0</pose><geometry><box><size>8.30 0.15 0.50</size></box></geometry></visual>
+
+        <collision name="wall_w_c"><pose>-4.075 0 0.25 0 0 0</pose><geometry><box><size>0.15 6.00 0.50</size></box></geometry></collision>
+        <visual name="wall_w_v"><pose>-4.075 0 0.25 0 0 0</pose><geometry><box><size>0.15 6.00 0.50</size></box></geometry></visual>
+
+        <collision name="wall_e_c"><pose>4.075 0 0.25 0 0 0</pose><geometry><box><size>0.15 6.00 0.50</size></box></geometry></collision>
+        <visual name="wall_e_v"><pose>4.075 0 0.25 0 0 0</pose><geometry><box><size>0.15 6.00 0.50</size></box></geometry></visual>
+
+        <!-- U-Trap Interior Concave Cul-de-Sac (exact 0.01 m/px mapping of scenarios.py) -->
+        <!-- Top arm: px (250, 150, 250x40) -> center (-0.25, +1.30), size (2.50, 0.40) -->
+        <collision name="u_top_c"><pose>-0.25 1.30 0.25 0 0 0</pose><geometry><box><size>2.50 0.40 0.50</size></box></geometry></collision>
+        <visual name="u_top_v"><pose>-0.25 1.30 0.25 0 0 0</pose><geometry><box><size>2.50 0.40 0.50</size></box></geometry></visual>
+
+        <!-- Bottom arm: px (250, 410, 250x40) -> center (-0.25, -1.30), size (2.50, 0.40) -->
+        <collision name="u_bot_c"><pose>-0.25 -1.30 0.25 0 0 0</pose><geometry><box><size>2.50 0.40 0.50</size></box></geometry></collision>
+        <visual name="u_bot_v"><pose>-0.25 -1.30 0.25 0 0 0</pose><geometry><box><size>2.50 0.40 0.50</size></box></geometry></visual>
+
+        <!-- Back wall: px (460, 150, 40x300) -> center (+0.80, 0.00), size (0.40, 3.00) -->
+        <collision name="u_back_c"><pose>0.80 0.00 0.25 0 0 0</pose><geometry><box><size>0.40 3.00 0.50</size></box></geometry></collision>
+        <visual name="u_back_v"><pose>0.80 0.00 0.25 0 0 0</pose><geometry><box><size>0.40 3.00 0.50</size></box></geometry></visual>
+      </link>
+    </model>
+  </world>
+</sdf>
