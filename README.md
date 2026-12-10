@@ -109,6 +109,25 @@ Comprehensive 160-episode head-to-head ablation comparing **Belief Sharing Only 
 
 ![Statistically Rigorous Intention Sharing Benchmark](project/thorough_benchmark_results.png)
 
+### 7. Audited Option 2 Conference Evaluation (`GeoCut-BS`, 9,100 Paired MuJoCo Episodes)
+Following a confound audit that removed the Intention Bus in favor of pure low-bandwidth belief sharing (`16 B/sighting`), **all contenders** were unified on identical `SharedUnicycleNavigator` + `BayesianShadowBeliefFilter` (`BS-PF`) parity and evaluated across **9,100 paired MuJoCo 3-DOF unicycle episodes** (plus a `22,318`-tick isolated CPU Core-0 single-thread timing sweep and `7/7` passing zero-leakage audit tests). See [CONFERENCE_RESULTS_OPTION_2.md](CONFERENCE_RESULTS_OPTION_2.md) for full Holm-Bonferroni statistics and tables.
+
+| High-Power Suite ($N=500$ paired eps/evader) | Policy | Capture Win Rate | Mean Cap TTC (Steps) | Core-0 Latency (Mean / p95) |
+| :--- | :--- | :---: | :---: | :---: |
+| **Goal-Seeking Breach** | **`GeoCut-BS (Ours)`** | **90.4%** (452/500) | **265.3** | **1.91 / 8.2 ms (525 Hz)** |
+| | `Euclidean Voronoi + BS-PF` | 88.0% (440/500) | 329.0 ($p<0.0001^{***}$) | 1.09 / 4.3 ms (918 Hz) |
+| | `Geodesic Voronoi + BS-PF` | 87.4% (437/500) | 303.6 ($p<0.0001^{***}$) | 1.32 / 6.9 ms (759 Hz) |
+| | `Hierarchical MAPPO (3-Seed)` | 62.6% (313/500) | 309.9 ($p<0.0001^{***}$) | 1.31 / 5.7 ms (764 Hz) |
+| **Independent 3-Seed RL-Adaptive** | **`GeoCut-BS (Ours)`** | **99.8%** (499/500) | **287.2** | **1.91 / 8.2 ms (525 Hz)** |
+| | `Euclidean Voronoi + BS-PF` | 98.4% ($p=0.039^*$) | 323.1 ($p<0.0001^{***}$) | 1.09 / 4.3 ms (918 Hz) |
+| | `Geodesic Voronoi + BS-PF` | 96.2% ($p=0.0001^{***}$) | 325.7 ($p<0.0001^{***}$) | 1.32 / 6.9 ms (759 Hz) |
+| | `Hierarchical MAPPO (3-Seed)` | 70.2% ($p<0.0001^{***}$) | 383.7 ($p<0.0001^{***}$) | 1.31 / 5.7 ms (764 Hz) |
+
+*Honest Regime Tradeoff Across 4 Evaders (3,500 eps) & Scaling (1,600 eps):* `Geodesic Voronoi + BS-PF` achieves the highest containment win rate on pure fleeing (`75.2%` vs `65.6%`), $N=3$ fleeing (`92.0%` vs `85.0%`), and stealth (`89.6%` vs `87.2%`), whereas `GeoCut-BS` dominates interception speed across active-evasion and multi-agent suites (`-38` to `-73` steps) and leads win rate on Goal-Seeking (`90.4%`/`93.6%`), Fast `1.2x` Goal-Seeking (`90.0%`), and independent RL-Adaptive (`99.8%`), running `6.9x` faster than `POMCPOW (N=40)` (`13.2 ms` mean, `138.0 ms` p95) and `2.0x` faster than `GS-DAG-POMCP` (`3.82 ms`).
+
+![Option 2 High-Power Results](project/results_option_2/figures/fig_o2_highpower.png)
+![Option 2 Isolated Core-0 Latency](project/results_option_2/figures/fig_o2_isolated_latency.png)
+
 ---
 
 ## 🛠️ Installation & Setup
@@ -165,22 +184,38 @@ python project/deep_pomcp_env/run_thorough_benchmark.py --dec-pomdp 10 --asym 5 
 python project/deep_pomcp_env/plot_thorough_benchmark.py
 ```
 
+### 8. Audited Option 2 Conference Benchmark (`GeoCut-BS`, 9,100 Episodes + Audit Suite)
+```bash
+python project/tests/test_option_c_audit.py
+python project/deep_pomcp_env/run_option2_benchmark.py --suite highpower --n-episodes 100 --workers 8 --out-dir project/results_option_2
+python project/deep_pomcp_env/run_option2_benchmark.py --suite regimes   --n-episodes 25  --workers 8 --out-dir project/results_option_2
+python project/deep_pomcp_env/run_option2_benchmark.py --suite scaling   --n-episodes 25  --workers 8 --out-dir project/results_option_2
+python project/deep_pomcp_env/bench_isolated_latency.py --n-episodes 10 --max-steps 400 --out-dir project/results_option_2
+python project/deep_pomcp_env/plot_option2_figures.py --res-dir project/results_option_2
+```
+
 ---
 
 ## 📂 Repository Structure
 
 ```
 ├── project/
-│   ├── causal_switch_pomdp/     # Epistemic Causal Discovery Dec-POMDP (K=3 latent switches)
-│   ├── switch_door_pomdp/       # Audited Macro-Action Dec-POMDP (Single-switch sacrifice)
-│   ├── deep_pomcp_env/          # Core environment, MuJoCo env, PointNet, AlphaZero PUCT, ET-MCTS
-│   ├── ros2_bridge/             # ROS 2 Humble/Iron node, launch files & Gazebo bridge
-│   ├── deep_pomcp_weights.pth   # Pretrained frozen neural network weights
-│   └── benchmarking.py          # Experimental evaluation suites
-├── midsem_report/               # IEEEtran conference paper source & figures
-├── requirements.txt             # Environment dependencies
-├── WALKTHROUGH.md               # Detailed technical walkthrough
-└── README.md                    # Project documentation
+│   ├── causal_switch_pomdp/       # Epistemic Causal Discovery Dec-POMDP (K=3 latent switches)
+│   ├── switch_door_pomdp/         # Audited Macro-Action Dec-POMDP (Single-switch sacrifice)
+│   ├── deep_pomcp_env/            # Core env, MuJoCo env, GeoCut-BS, Voronoi+BS-PF, POMCPOW, Hier-MAPPO, RL-Evader
+│   ├── ros2_bridge/               # ROS 2 Humble/Iron node, launch files & Gazebo worlds
+│   ├── tests/                     # Automated zero-leakage, PF isolation & determinism audit suite
+│   ├── results_option_2/          # Audited Option 2 CSVs (9,100 eps + Core-0 timing) & 300-DPI IEEE figures
+│   ├── results_option_c/          # Audited Option C confound-control & ablation CSVs and figures
+│   ├── rl_evader_weights/         # Independent 3-seed PPO RL-Adaptive evader checkpoints
+│   ├── hier_mappo_weights/        # Fair 3-seed Hierarchical Subgoal MAPPO checkpoints
+│   ├── mappo_weights/             # Primitive-action MAPPO checkpoints
+│   └── deep_pomcp_weights.pth     # Pretrained PointNet + policy/value network weights
+├── final_report/                  # B.Tech Capstone final LaTeX thesis & figures
+├── midsem_report/                 # IEEEtran paper source & figures
+├── CONFERENCE_RESULTS_OPTION_2.md # Audited Option 2 conference results summary
+├── requirements.txt               # Environment dependencies
+└── README.md                      # Project documentation
 ```
 
 ---

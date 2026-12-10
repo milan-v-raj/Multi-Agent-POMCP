@@ -1,0 +1,1810 @@
+\documentclass[12pt, a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\graphicspath{{./}{figures/}}
+\usepackage{geometry}
+% Native LaTeX full justification (avoid ragged2e \everypar overhead)
+\providecommand{\justify}{}
+\usepackage{setspace}
+ \usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{url}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{bm}
+\usepackage{placeins} % preamble
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{tikz}
+\usepackage{subcaption}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, calc}
+% Lock TikZ font metrics to 10pt single-spaced (matching IEEEtran) so 12pt + spacing{1.3} never inflates boxes
+\newcommand{\tikztenpt}{%
+    \linespread{1.0}%
+    \def\normalsize{\fontsize{10}{12}\selectfont}%
+    \def\small{\fontsize{9}{11}\selectfont}%
+    \def\footnotesize{\fontsize{8}{9.5}\selectfont}%
+    \def\scriptsize{\fontsize{7}{8}\selectfont}%
+    \def\tiny{\fontsize{5}{6}\selectfont}%
+    \normalsize
+}
+\tikzset{every picture/.append style={execute at begin picture={\tikztenpt}}}
+\geometry{left = 1.5in, right = 0.8in, top = 1in, bottom = 1in}
+
+\usepackage{fancyhdr}
+
+% Turn on the fancy page style
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+
+\pagestyle{fancy}
+
+% Clear all default headers and footers
+\fancyhf{} 
+
+% Set the thickness of the horizontal line under the header
+\renewcommand{\headrulewidth}{0.6pt} 
+
+% Format the chapter name so it just says "Introduction" 
+% instead of "CHAPTER 1. INTRODUCTION"
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+% Set the Left [L] and Right [R] headers
+\fancyhead[L]{\textbf{\thepage}} % Bold page number on the left
+\fancyhead[R]{\leftmark}         % Chapter title on the right
+
+% Clear the default page number from the bottom center of the page
+\cfoot{}
+
+% Command to insert a completely blank page
+\newcommand{\blankpage}{
+    \clearpage
+    \null
+    \thispagestyle{empty}
+    \clearpage
+}
+
+\newtheorem{definition}{Definition}[chapter]
+
+\begin{document}
+
+\begin{spacing}{1.3}
+\pagenumbering{roman}
+
+% --------------------------------------------------------
+% PAGE 1: TITLE PAGE
+% --------------------------------------------------------
+\begin{titlepage}
+	\centering
+	{ \Large \bfseries \begin{center}
+			Reinforcement Learning for Multi-Agent Systems with Interaction and Communication\end{center}}
+	\vspace{1.0 cm}
+	{\textbf{A PROJECT REPORT}}
+    {\text{SUBMITTED IN PARTIAL FULFILLMENT OF THE }}
+    {\text{REQUIREMENTS FOR AWARD OF THE DEGREE OF}}\\
+	\vspace{0.6cm}
+	{\textbf{BACHELOR OF TECHNOLOGY}}\\
+	\vspace{0.6cm}
+	{\textit{by}}\\
+	\vspace{0.3cm}
+	{\bf ANGELIA AJU MATHAI} (B230812EC)\\
+	{\bf MILAN V RAJ} (B231080EC)\\
+	{\bf NAITHEN SAM} (B230070EC)\\
+	\vspace{0.8cm}
+			
+	{\it under the supervision of}\\
+	\vspace{0.3cm}
+	{\bf Dr. Anup Aprem}\\
+	
+	\vspace{2.5cm}
+	% Ensure you have the logo image or comment this block out
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.25\linewidth]{nitc_logo.jpg}
+	\end{figure}
+	\vspace{0.4cm}
+	
+	{\textbf{DEPARTMENT OF ELECTRONICS AND COMMUNICATION ENGINEERING\\}}
+	{NATIONAL INSTITUTE OF TECHNOLOGY CALICUT}\\
+	{NIT CAMPUS P.O. - 673601, KOZHIKODE, KERALA, INDIA}\\
+	November 2026
+\end{titlepage}
+
+% --------------------------------------------------------
+% PAGE 2: BLANK PAGE
+% --------------------------------------------------------
+\blankpage
+
+% --------------------------------------------------------
+% PAGE 3: OWNERSHIP / COPYRIGHT PAGE
+% --------------------------------------------------------
+\clearpage
+\vspace*{\fill}
+\begin{center}
+    \textcopyright ANGELIA AJU MATHAI, MILAN V RAJ, NAITHEN SAM, (2026)\\
+    \vspace{0.5cm}
+    \justify
+    NIT Calicut has the sole ownership of Patents and Software Copyrights resulting out of this Project work. NIT Calicut has the royalty-free permission to reproduce and distribute copies of this Project report for teaching and research as well as for dissemination of teaching and research in other academic institutions.
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+% --------------------------------------------------------
+% PAGE 4: BLANK PAGE
+% --------------------------------------------------------
+\blankpage
+
+% --------------------------------------------------------
+% PAGE 5: ACKNOWLEDGEMENTS
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{Acknowledgements}}
+\addcontentsline{toc}{chapter}{Acknowledgements}
+\justify
+This project has been made possible due to the guidance of many people. We take this opportunity to give our thanks to our project guide, Dr. Anup Aprem, Department of Electronics and Communication Engineering, for his ideas, motivation and all the support he could manage to give us for the completion of this project. 
+
+We would also like to thank our other Project panelists for providing us with this opportunity and entrusting us with this task. We are grateful to other faculty, research scholars and M.Tech students, especially Nithin for their keen interest to help us with their valuable advice on the project work. 
+
+We would also like to express our sincere gratitude to the Electronics and Communication Department for the knowledge they have imparted to us over the past years, which has helped us grow as engineers. We thank our family and friends for being a constant source of inspiration and support. 
+
+Above all, we thank the Almighty for blessing us with perseverance in working on our major project.
+
+\vfill
+\begin{flushright}
+\textbf{ANGELIA AJU MATHAI} (B230812EC) \\
+\textbf{MILAN V RAJ} (B231080EC) \\
+\textbf{NAITHEN SAM} (B230070EC)
+\end{flushright}
+
+\clearpage
+
+% --------------------------------------------------------
+% PAGE 6: BLANK PAGE
+% --------------------------------------------------------
+\blankpage
+
+% --------------------------------------------------------
+% PAGE 7: DECLARATION
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{Declaration}}
+\addcontentsline{toc}{chapter}{Declaration}
+\justify
+We hereby declare that except where specific reference is made to the work of others, the contents of this project report are original and have not been submitted in whole or in part for consideration for any other degree or qualification in this, or any other university. This project report is our own work and does not contain any outcome of work done in collaboration with others, except as specified in the text and Acknowledgements.
+
+\vspace{3cm} % Extra space before the first line
+\begin{flushright}
+\rule{6cm}{0.4pt} \\
+ANGELIA AJU MATHAI (B230812EC) \\[2cm]
+
+\rule{6cm}{0.4pt} \\
+MILAN V RAJ (B231080EC) \\[2cm]
+
+\rule{6cm}{0.4pt} \\
+NAITHEN SAM (B230070EC)
+\end{flushright}
+
+\vspace{1.5cm}
+\noindent NIT Calicut \\
+April 2026
+
+\clearpage
+
+% --------------------------------------------------------
+% PAGE 8: BLANK PAGE
+% --------------------------------------------------------
+\blankpage
+
+% --------------------------------------------------------
+% PAGE 9: CERTIFICATE
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{Certificate}}
+\addcontentsline{toc}{chapter}{Certificate}
+\justify
+This is to certify that the project report entitled \textbf{Reinforcement Learning for Multi-Agent Systems with Interaction and Communication} submitted by \textbf{ANGELIA AJU MATHAI (B230812EC)}, \textbf{MILAN V RAJ (B231080EC),} and\textbf{ NAITHEN SAM (B230070EC)} to National Institute of Technology Calicut for the award of the degree of Bachelor of Technology is a bonafide record of the project work carried out by them under my supervision and guidance. 
+
+The content of the project report, in full or parts have not been submitted to any other institute or university for the award of any degree or diploma.
+
+\vspace{2cm}
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+\textbf{Dr. Anup Aprem}\\
+(Project Advisor)\\
+Dept. of Electronics and Communication Engineering\\
+NIT Calicut\\[0.5cm]
+Place : NIT Calicut \\
+Date : \_\_/\_\_/\_\_\_\_
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\raggedleft
+\textbf{Dr. Sreelakha G}\\
+Professor and Head of Department\\
+Dept. of Electronics and Communication Engineering\\
+NIT Calicut
+\end{minipage}
+
+\vspace{1.5cm}
+\begin{center}
+\textit{(Office Seal)}
+\end{center}
+
+\clearpage
+
+% --------------------------------------------------------
+% PAGE 10: BLANK PAGE
+% --------------------------------------------------------
+\blankpage
+
+% --------------------------------------------------------
+% PAGE 11: ABSTRACT
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{Abstract}}
+\addcontentsline{toc}{chapter}{Abstract}
+\justify
+Tracking and intercepting an evasive target inside obstacle-cluttered spaces forces a robot team to plan without full visibility while respecting physical turn and speed limits. Once walls break line-of-sight, standard Markov Decision Processes lose their state input, whereas exact Decentralized POMDP (Dec-POMDP) solvers scale poorly on continuous maps.
+
+This report traces the design and experimental verification of \textbf{Deep-POMCP}, an online belief-space planning and control stack built across two project phases for a two-pursuer autonomous team. Starting from our sixth-semester heuristic POMCP prototype with Time-Division Multiplexing (TDM), we replace slow Monte Carlo rollouts ($189.12\text{ ms}$) with a dual policy-value network driven by a permutation-invariant PointNet encoder over $200$-particle Sequential Monte Carlo clouds. To cut search redundancy, we merge transposed belief histories into a Directed Acyclic Graph (DAG-MCTS) via PointNet cosine hashing ($18.6\times$ faster than Sinkhorn Optimal Transport) and gate replanning through Periodic Event-Triggered Control (PETC), dropping simulation calls by $36.0\%$ while holding 2D decision times near $0.48\text{ ms}$. Against targets that bait pursuers using occluded J-hook reversals, we add a bimodal belief filter with negative-sighting culling ($75.0\%$ capture rate), alongside macro-option causal probing that solves $K=3$ randomized switch-door puzzles ($100.0\%$ win rate where greedy planners score $0.0\%$).
+
+Finally, we port the stack into Google DeepMind's MuJoCo engine under 3-DOF non-holonomic unicycle dynamics ($\dot{x}\sin\theta - \dot{y}\cos\theta = 0$) and introduce a low-bandwidth \textbf{Intention Bus} broadcasting committed waypoints. Across $160$ audited episodes, intention sharing eliminates single-file corridor crowding, speeds up 2D captures by $26.5\%$ ($p = 0.0321$), and lifts continuous MuJoCo capture rates from $40.0\%$ to $70.0\%$. A ROS 2 Humble node wraps the planner for onboard mobile-robot integration.
+
+\vspace{0.4cm}
+\noindent\textbf{Index Terms}---Dec-POMDP, Monte Carlo Tree Search, PointNet, AlphaZero, Belief-Graph DAG, Event-Triggered Control, Counter-Deception, Intention Sharing, Non-Holonomic Unicycle, MuJoCo.
+
+\clearpage
+
+\blankpage
+
+% --------------------------------------------------------
+% TABLE OF CONTENTS & LISTS
+% --------------------------------------------------------
+\pagenumbering{roman}
+\setcounter{page}{12} % Adjust this number based on how many front pages you actually have
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\addcontentsline{toc}{chapter}{\textnormal{List of Figures}}
+\pagebreak
+
+\listoftables
+\addcontentsline{toc}{chapter}{\textnormal{List of Tables}}
+\pagebreak
+
+% --------------------------------------------------------
+% LIST OF ABBREVIATIONS (1 PAGE)
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{List of Abbreviations}}
+\addcontentsline{toc}{chapter}{\textnormal{List of Abbreviations}}
+\markboth{List of Abbreviations}{}
+\vspace{-0.5cm}
+{\linespread{1.0}\selectfont
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} >{\bfseries}p{3.4cm} X @{}}
+\toprule
+\textbf{Abbreviation} & \textbf{Expansion / Meaning} \\
+\midrule
+CD-ET-DAG & Counter-Deceptive Event-Triggered Belief-Graph Deep-POMCP \\
+CTDE & Centralized Training with Decentralized Execution \\
+DAG & Directed Acyclic Graph \\
+Dec-POMDP & Decentralized Partially Observable Markov Decision Process \\
+DOF & Degrees of Freedom \\
+EMD & Earth Mover's Distance (Optimal Transport) \\
+ETC / PETC & Event-Triggered Control / Periodic Event-Triggered Control \\
+GMM & Gaussian Mixture Model \\
+IS-CD-ET-DAG & Intention-Sharing Counter-Deceptive Event-Triggered DAG Deep-POMCP \\
+KL & Kullback--Leibler (Divergence) \\
+LN & Layer Normalization \\
+LOS & Line-of-Sight \\
+Mac-POMCP & Macro-Option Partially Observable Monte Carlo Planning \\
+MARL & Multi-Agent Reinforcement Learning \\
+MCTS & Monte Carlo Tree Search \\
+MDP & Markov Decision Process \\
+MLP & Multi-Layer Perceptron \\
+MSE & Mean Squared Error \\
+MuJoCo & Multi-Joint Dynamics with Contact (Physics Engine) \\
+PD & Proportional--Derivative (Controller) \\
+PEG & Pursuit-Evasion Game \\
+POMCP & Partially Observable Monte Carlo Planning \\
+POMDP & Partially Observable Markov Decision Process \\
+PUCT & Predictor Upper Confidence Bound Applied to Trees \\
+RMSE & Root Mean Square Error \\
+SMC & Sequential Monte Carlo (Particle Filter) \\
+SMDP & Semi-Markov Decision Process \\
+TDM & Time-Division Multiplexing \\
+TTC & Time-to-Capture \\
+UCB1 / UCT & Upper Confidence Bound 1 / Upper Confidence Bounds for Trees \\
+ZOH & Zero-Order Hold \\
+\bottomrule
+\end{tabularx}
+\end{center}}
+\clearpage
+
+% --------------------------------------------------------
+% LIST OF SYMBOLS (1 PAGE)
+% --------------------------------------------------------
+\chapter*{\centering \uppercase{List of Symbols}}
+\addcontentsline{toc}{chapter}{\textnormal{List of Symbols}}
+\markboth{List of Symbols}{}
+\vspace{-0.5cm}
+{\linespread{1.0}\selectfont
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} p{3.5cm} X @{}}
+\toprule
+\textbf{Symbol} & \textbf{Description / Meaning} \\
+\midrule
+$\mathcal{M}$ & Continuous multi-agent Dec-POMDP 8-tuple \\
+$\mathcal{I},\; N$ & Pursuer team set $\mathcal{I} = \{0, 1\}$ and team size ($N=2$) \\
+$\mathcal{S},\; \mathcal{A}_i,\; \Omega_i$ & Continuous state space, agent-$i$ action space, and observation space \\
+$\mathcal{T},\; \mathcal{O},\; \mathcal{R}$ & State transition kernel, observation model, and joint reward function \\
+$\gamma,\; \gamma_{\text{ep}}$ & Online planning discount ($0.95$) and episode value discount ($0.99$) \\
+$\mathcal{W},\; \mathcal{W}_{\text{obs}}$ & Bounded 2D/3D workspace and static polygonal obstacle subset \\
+$\mathbf{p}_i,\; \mathbf{v}_i,\; \theta_i,\; \omega_i$ & Position, velocity, yaw heading, and angular rate of pursuer $i$ \\
+$\mathbf{q}_i \in SE(2)$ & Generalized 3-DOF planar unicycle pose $[x_i, y_i, \theta_i]^\top$ \\
+$\mathbf{M}(\mathbf{q}),\; \mathbf{C}(\mathbf{q},\dot{\mathbf{q}})$ & Rigid-body mass-inertia tensor and Coriolis/damping vector \\
+$\mathbf{J}_c^\top \bm{\lambda},\; \mu$ & Contact constraint impulse vector and Coulomb friction ($\mu=0.8$) \\
+$\tau_{\text{yaw}, i},\; F_{\text{fwd}, i}$ & Closed-loop PD yaw steering torque and alignment-gated thrust \\
+$K_{\text{yaw}},\; D_{\text{yaw}}$ & Proportional ($4.5$) and derivative ($0.60$) yaw control gains \\
+$\alpha$ & Evader-to-pursuer top-speed asymmetry ratio ($v_{e,\max}/v_{p,\max}$) \\
+$\mathcal{B}_t,\; M,\; w_t^{(m)}$ & SMC particle belief cloud, particle count ($M=200$), and weights \\
+$N_{\text{eff}}$ & Effective sample size triggering resampling ($N_{\text{eff}} < M/2$) \\
+$\bm{\mu}_B,\; \mathcal{S}(\mathcal{B}_t)$ & Particle belief spatial centroid and mean pixel dispersion \\
+$\mathbf{G}_{11\times 11}(\mathbf{p}_i)$ & Ego-centric $11 \times 11$ binary local occupancy grid around agent $i$ \\
+$\mathbf{z}_{\text{belief}},\; \mathbf{z}_{\text{fuse}}$ & $128$-d PointNet belief embedding and fused trunk latent vector \\
+$\mathbf{P}_\theta(s, a),\; V_\phi(s)$ & Neural policy-prior head ($\Delta^5$) and leaf-value head ($[-1, +1]$) \\
+$Q_{\text{DAG}}(u, a),\; c_{\text{puct}}$ & Pooled DAG action-value estimate and PUCT exploration constant \\
+$N_{\text{sims}},\; D$ & Online MCTS simulation budget and macro-stepped cutoff ($D=6$) \\
+$\tau_{\text{pos}},\; \tau_z$ & DAG position merge radius ($16.0\text{ px}$) and cosine cutoff ($0.015$) \\
+$\sigma_i(t)$ & Binary PETC information-gating replanning trigger indicator \\
+$\mathbf{b}_\kappa \in \Delta^K$ & Categorical Bayesian causal belief over $K=3$ gate switches \\
+$\mathcal{I}_i = (\mathbf{w}_i^*, \hat{\mathbf{u}}_i, t_{\text{commit}})$ & Broadcast teleological intention tuple (waypoint, heading, time) \\
+$R_{\text{repel}},\; R_{\text{pincer}}$ & Terminal-gated Gaussian deconfliction and pincer flanking rewards \\
+$\Delta\phi,\; \sigma_{\text{repel}}$ & Angular pincer separation at evader and repulsion width ($35\text{ px}$) \\
+\bottomrule
+\end{tabularx}
+\end{center}}
+\clearpage
+
+% --------------------------------------------------------
+% MAIN CHAPTERS START HERE
+% --------------------------------------------------------
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% ========================================================
+% CHAPTER 1: INTRODUCTION
+% ========================================================
+\chapter{Introduction}
+
+\section{Operational Context and Motivation}
+Catching a moving target inside a building, warehouse, or dense urban block looks simple on paper until walls block the camera. In an open field, a pair of mobile robots or low-altitude quadrotors can lock onto an intruder, project its velocity vector, and close the gap using proportional navigation or shortest-path search. Indoor corridors break that loop within seconds. Sensors drop out behind concrete pillars, rangefinders return noisy hits near doorway edges, and a smart target uses every blind corner to shed visual contact \cite{chung2011search, aleksandrov2021pursuit}.
+
+Most textbook control pipelines assume the planner knows where everyone stands at step $t$. Classical Markov Decision Processes (MDPs) and grid pathfinders such as $A^*$ depend on that exact coordinate feed. Once line-of-sight (LOS) snaps, feeding the last seen coordinate into $A^*$ drives the pursuer straight to an empty corner while the target slips down an adjacent hallway. Partially Observable Markov Decision Processes (POMDPs) fix the modeling gap by tracking a probability distribution---a belief state---over all plausible target locations \cite{kaelbling1998planning}. Exact offline POMDP solvers, however, compute value functions over continuous belief simplices and hit PSPACE-hard wall times even on small grids \cite{papadimitriou1987complexity}. Adding a second autonomous pursuer without a central ground station turns the task into a Decentralized POMDP (Dec-POMDP), whose finite-horizon solution jumps to NEXP-complete \cite{bernstein2002complexity, oliehoek2016concise}.
+
+Our interest in this problem comes from an electronics and robotics angle: onboard processors on small mobile platforms cannot afford multi-second planning pauses. If a differential-drive ground robot or indoor micro-UAV runs its control loop at $60\text{ Hz}$ to $100\text{ Hz}$, each control cycle lasts between $10\text{ ms}$ and $16.67\text{ ms}$. Any online planner that burns hundreds of milliseconds rolling out trajectories forces the robot either to coast blindly on stale commands or to stop and wait. Across two semesters of design and testing, we set out to build a decentralized two-pursuer interception stack that reasons over occluded target hypotheses, resists deceptive maneuvers, coordinates corridor coverage over tiny radio packets, and still runs fast enough for continuous rigid-body wheeled physics.
+
+\section{Why Multi-Agent Pursuit Under Occlusion Fails in Practice}
+When we moved beyond toy gridworlds into continuous arenas with non-convex walls ($800 \times 600$ workspace units in 2D and $8.0\text{ m} \times 6.0\text{ m}$ in 3D rigid-body physics), four distinct failure modes kept recurring. Solving one in isolation usually exposed the next.
+
+\subsection{Multimodal Belief Splitting and Centroid Collapse}
+Suppose an evader sprints down a central hallway toward a symmetric T-junction (\texttt{bimodal\_fork}) right after breaking visual contact. Half the plausible trajectories turn north; the other half turn south. A particle filter represents both branches cleanly as two diverging clusters of hypotheses \cite{arulampalam2002tutorial}. Trouble starts when a planner compresses that cloud into a single Gaussian mean and covariance $(\bm{\mu}_t, \bm{\Sigma}_t)$ so a heuristic or low-dimensional controller can read it. Averaging the north cluster and the south cluster places $\bm{\mu}_t$ dead-center inside the solid dividing wall. Planners steered by that mean point either stall against masonry or jitter left and right until the target escapes. Keeping the raw multimodal geometry intact inside the planner---without rasterizing the whole map into a heavy 2D image tensor at every tree node---is the first hurdle.
+
+\subsection{Rollout Divergence, Horizon Limits, and Tree Duplication}
+Online Monte Carlo planners such as POMCP \cite{silver2010monte} avoid offline belief enumeration by sampling particles at the current root and simulating trajectories forward. In continuous rooms packed with U-shaped pockets and narrow doorways, unguided random rollouts clip walls within a few steps and return uselessly noisy value estimates. Hand-tuned geometric rollouts perform better on open maps, yet they still suffer from two structural costs. First, stepping a continuous collision checker forty steps deep across $120$ to $150$ simulations takes tens or hundreds of milliseconds on a CPU. Second, a standard search tree treats action histories as distinct whenever move order differs: stepping \texttt{[North, East]} and stepping \texttt{[East, North]} build two separate subtrees even when the hunter lands on the exact same coordinate facing the exact same target belief. That branching waste starves deeper lookahead when simulation budgets are tight ($N_{\text{sims}} = 20$).
+
+\subsection{Occlusion-Seeking and Deceptive Feinting Targets}
+Testing against passive random-walk evaders flatters weak trackers. Against an adversary that scans $360^\circ$ with range rays, scores obstacle shadows, and deliberately ducks behind corners to zero out pursuer visibility, reactive trackers fall apart. Worse still are Level-2 deceptive maneuvers. In our experiments, an evader breaking LOS around a pillar holds its entry heading briefly so momentum-based particle filters project its cloud straight down the corridor, then snaps back $135^\circ$--$180^\circ$ into a hidden alcove (a ``J-hook'' feint). Standard particle filters lack a mechanism to generate that counter-momentum branch or to recognize that staring down an empty hallway falsifies the straight-line guess.
+
+\subsection{Symmetric Greed and Delayed-Gratification Deadlocks}
+Giving two hunters the exact same shared belief cloud sounds helpful, yet in branching mazes it triggers a subtle coordination bug we call \textbf{Symmetric Greed} \cite{macalpine2018customized}. Because both robots evaluate distances against the same posterior particle cloud, both frequently conclude that the same corridor entrance offers the shortest intercept path. Both robots funnel single-file into one chokepoint, block each other's steering arcs under non-holonomic turn limits, and leave the opposite loop wide open. A related myopia appears in barricaded environments (\texttt{switch\_door}), where one hunter must walk \textit{away} from the target to stand on a momentary pressure pad so its partner can pass through a locked gate. Any greedy distance heuristic or short-horizon planner scores walking away from the evader as strictly negative, trapping every baseline at a $0.0\%$ capture rate.
+
+\section{Two-Phase Engineering Evolution of This Project}
+Rather than jumping straight to a complex neural-symbolic stack, we built and stress-tested our architecture incrementally across two project phases, summarized in Fig.~\ref{fig:project_evolution}.
+
+\begin{figure}[!t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    execute at begin picture={\linespread{1.05}\selectfont},
+    basecard/.style={
+        thick,
+        rounded corners=6pt,
+        text width=5.6cm,
+        minimum height=4.1cm,
+        align=left,
+        inner xsep=8pt,
+        inner ysep=8pt
+    },
+    phasebox/.style={basecard, draw=blue!70!black, fill=blue!4},
+    corebox/.style={basecard, draw=teal!75!black, fill=teal!5},
+    advbox/.style={basecard, draw=purple!75!black, fill=purple!5},
+    physbox/.style={basecard, draw=orange!85!black, fill=orange!6},
+    linkarrow/.style={
+        -{Stealth[length=7pt, width=5.5pt]},
+        very thick,
+        draw=black!75
+    },
+    tagpill/.style={
+        font=\sffamily\scriptsize\bfseries,
+        rounded corners=3pt,
+        inner xsep=6pt,
+        inner ysep=3pt,
+        align=center
+    }
+]
+
+\node[phasebox] (p1) {
+    \textbf{\small Phase I: Sem-6 Baseline}\\[4pt]
+    \scriptsize $\bullet$ Shared $200$-particle SMC filter\\[2pt]
+    \scriptsize $\bullet$ $K$-Means split on high $\sigma_{\text{cloud}}$\\[2pt]
+    \scriptsize $\bullet$ Asynchronous TDM ($t \bmod 30$)\\[2pt]
+    \scriptsize $\bullet$ $\varepsilon$-greedy dot-product rollout\\[2pt]
+    \scriptsize $\bullet$ Soft wall penalty ($90\%$ static win)\\[4pt]
+    \scriptsize \textcolor{red!75!black}{\textbf{Limit:} $189.1\text{ ms}$ call; $0\%$ gate; feint fail}
+};
+
+\node[corebox, right=0.65cm of p1] (p2a) {
+    \textbf{\small Stage A: Neural Belief Search}\\[4pt]
+    \scriptsize $\bullet$ PointNet particle-set encoder\\[2pt]
+    \scriptsize $\bullet$ $11\times 11$ local grid + kinematics\\[2pt]
+    \scriptsize $\bullet$ Dual heads $(\mathbf{P}_\theta, V_\phi)$ at $D=6$\\[2pt]
+    \scriptsize $\bullet$ Zero random rollouts ($0.91\text{ ms}$)\\[2pt]
+    \scriptsize $\bullet$ $100\%$ unseen map capture\\[4pt]
+    \scriptsize \textcolor{teal!70!black}{\textbf{Gain:} $+46.6\%$ KL info; $0.3$ wall hits}
+};
+
+\node[advbox, right=0.65cm of p2a] (p2b) {
+    \textbf{\small Stage B: Graph, PETC \& Causality}\\[4pt]
+    \scriptsize $\bullet$ PointNet cosine DAG merging\\[2pt]
+    \scriptsize $\bullet$ Bellman future-value split\\[2pt]
+    \scriptsize $\bullet$ PETC information-flux gating\\[2pt]
+    \scriptsize $\bullet$ Bimodal J-hook + neg.\ evidence\\[2pt]
+    \scriptsize $\bullet$ Macro-option $K=3$ switch probe\\[4pt]
+    \scriptsize \textcolor{purple!80!black}{\textbf{Gain:} $-36\%$ sims; $75\%$ feint; $100\%$ causal}
+};
+
+\node[physbox, right=0.65cm of p2b] (p2c) {
+    \textbf{\small Stage C: Physics \& Intent Bus}\\[4pt]
+    \scriptsize $\bullet$ MuJoCo 3-DOF unicycle chassis\\[2pt]
+    \scriptsize $\bullet$ Zero-slip constraint + \texttt{mj\_ray}\\[2pt]
+    \scriptsize $\bullet$ Intention tuple $\mathcal{I}_i = (\mathbf{w}_i^*, \hat{\mathbf{u}}_i, t_c)$\\[2pt]
+    \scriptsize $\bullet$ Gaussian deconfliction + pincer\\[2pt]
+    \scriptsize $\bullet$ ROS 2 Humble Twist bridge\\[4pt]
+    \scriptsize \textcolor{orange!80!black}{\textbf{Gain:} $40\% \to \mathbf{70\%}$ MuJoCo capture}
+};
+
+\draw[linkarrow] (p1.east) -- (p2a.west);
+\draw[linkarrow] (p2a.east) -- (p2b.west);
+\draw[linkarrow] (p2b.east) -- (p2c.west);
+
+\node[tagpill, fill=blue!12, draw=blue!65!black, text=blue!85!black, above=5pt of p1.north] {FOUNDATION};
+\node[tagpill, fill=teal!12, draw=teal!65!black, text=teal!85!black, above=5pt of p2a.north] {PERCEPTION \& PRIORS};
+\node[tagpill, fill=purple!12, draw=purple!65!black, text=purple!85!black, above=5pt of p2b.north] {EFFICIENCY \& DECEPTION};
+\node[tagpill, fill=orange!14, draw=orange!75!black, text=orange!85!black, above=5pt of p2c.north] {EMBODIED COOPERATION};
+
+\end{tikzpicture}%
+}
+\caption{Progression of our multi-agent pursuit-evasion architecture from the Semester-6 asynchronous heuristic POMCP baseline to the complete physics-verified \textbf{IS-CD-ET-DAG-Deep-POMCP} framework.}
+\label{fig:project_evolution}
+\end{figure}
+
+During Phase I (Semester 6), we built a custom Python/Pygame continuous kinematics arena and paired a $200$-particle filter with an asynchronous Time-Division Multiplexed (TDM) heuristic POMCP solver. Staggering MCTS updates every $15$ frames between Hunter 1 and Hunter 2 cut the joint action branching factor from $|\mathcal{A}|^2$ down to $|\mathcal{A}|$, while a soft wall-proximity penalty stopped rollouts from dying on corner grazing. That prototype lifted capture success from $42.0\%$ (blunt random POMCP) to $90.0\%$ against standard raycast evaders. Yet profiling exposed hard ceilings: each depth-$40$ heuristic search still took $189.12\text{ ms}$ of CPU time, symmetric T-junctions caused indecisive oscillation, and deceptive or barricaded scenarios defeated the Euclidean rollout gradient completely.
+
+Phase II (Semesters 7 and 8) replaces each of those bottlenecks step by step. First, we swap out depth-$40$ rollouts for a depth-$6$ PUCT search bootstrapped by \textbf{DeepPOMCPNet}, a tri-stream neural network whose PointNet branch ingests unordered $200 \times 4$ particle clouds directly without Gaussian averaging \cite{qi2017pointnet, silver2017mastering}. Second, we convert the search tree into a \textbf{Latent Belief-Graph DAG} by hashing PointNet embeddings via cosine similarity and separating prefix transition rewards from downstream value-to-go, then wrap the planner inside a \textbf{Periodic Event-Triggered Control (PETC)} gate \cite{tabuada2007event} so MCTS fires only when line-of-sight flips, particle dispersion spikes, or target bearing drifts. Third, we equip the swarm for adversarial and non-greedy tasks through a \textbf{Counter-Deceptive Bimodal Filter} (using clear-corridor negative evidence to prune false straight-line tracks) and \textbf{Causal Macro-Option POMCP} for unknown $K=3$ switch-door latches. Finally, we port the agents into \textbf{Google DeepMind's MuJoCo} physics simulator \cite{todorov2012mujoco} as 3-DOF differential-drive unicycles ($\dot{x}\sin\theta - \dot{y}\cos\theta = 0$) coordinated by a lightweight \textbf{Teleological Intention Bus} ($\mathcal{I}_i$), backed by a \textbf{ROS 2 Humble} software-in-the-loop node.
+
+\section{Project Objectives and Core Contributions}
+The central goal of this project is to design, implement, and statistically audit a decentralized multi-agent belief-space planner capable of real-time cooperative interception under visual occlusions, adversarial feints, and non-holonomic robot physics. Concretely, our work delivers seven engineering contributions:
+
+\begin{enumerate}
+    \item \textbf{PointNet-Guided Dual Policy-Value Search (Deep-POMCP):} We design a tri-stream network combining an $11 \times 11$ ego-centric occupancy grid encoder, relative two-agent kinematics, and a permutation-invariant PointNet particle encoder. Trained via balanced offline MCTS distillation, it evaluates depth-$6$ leaves in $O(1)$ time ($0.91\text{ ms}$ per decision), achieving $100.0\%$ zero-shot capture across $20$ unseen procedural maps with $0.30$ wall contacts per episode and $46.6\%$ lower KL divergence loss than Gaussian approximations.
+    \item \textbf{Latent Belief-Graph POMCP (DAG-MCTS):} We merge commutative action histories in continuous belief space using impulse multisets and PointNet cosine similarity ($\cos(\mathbf{z}_1, \mathbf{z}_2) \ge 0.985$), running $18.6\times$ faster per query than $200$-particle Sinkhorn Optimal Transport ($4.22\ \mu\text{s}$ vs.\ $78.4\ \mu\text{s}$) and merging up to $34.3\%$ of search nodes while preventing reward leakage via Bellman future-value decomposition.
+    \item \textbf{Information-Theoretic PETC Planning Gate:} Rather than replanning on a blind clock tick, each pursuer triggers DAG-MCTS only upon LOS transitions, belief dispersion jumps ($|\Delta\mathcal{S}| > 16\text{ px}$), obstacle blockages, or angular bearing drift. Paired with DAG merging (\texttt{ET-DAG}), simulation calls drop by $36.0\%$ ($1895.0 \to 1213.3$ sims/ep) while lifting adversarial capture rate from $50.0\%$ to $83.3\%$.
+    \item \textbf{Level-2 Counter-Deception via Bimodal Splitting and Negative Sighting:} Against targets executing occluded J-hook reversals---where reactive $A^*$ collapses to $0.0\%$--$10.0\%$ capture---our filter anchors occlusion entry states, prunes straight-line momentum modes when unobstructed LOS reveals empty corridor space, and dispatches the trailing hunter to ambush hidden alcoves ($75.0\%$ win rate).
+    \item \textbf{Emergent Cooperative Sacrifice and Active Causal Discovery:} In barricaded switch-door arenas where greedy baselines time out $100\%$ of the time ($0/30$), Deep-POMCP and Macro-Option POMCP (\texttt{Mac-POMCP}) achieve $63.3\%$--$80.0\%$ capture with $100.0\%$ switch activation. Under unknown $K=3$ switch-to-gate wiring, \texttt{Causal Mac-POMCP} actively probes candidate pads and synchronizes partner breaching for a $100.0\%$ ($10/10$) win rate.
+    \item \textbf{Teleological Intention Sharing Across MuJoCo Unicycle Physics:} Broadcasting compact waypoint commitments $\mathcal{I}_i = (\mathbf{w}_i^*, \hat{\mathbf{u}}_i, t_{\text{commit}})$ with terminal-gated Gaussian repulsion and an angular pincer reward ($R_{\text{pincer}} = +3.5\sin^2(\Delta\phi/2)$) eliminates single-file corridor queuing. Over an audited $160$-episode isolation study with zero ground-truth leakage, intention sharing cuts 2D capture times by $26.5\%$ (Welch's $t$-test $p = 0.0321$) and raises continuous 3-DOF MuJoCo unicycle capture rates from $40.0\%$ ($8/20$) to $70.0\%$ ($14/20$).
+    \item \textbf{ROS 2 Humble Software-in-the-Loop Bridge:} We package the inference and planning pipeline inside a standard ROS 2 node subscribing to \texttt{/scan} and \texttt{/odom} and publishing \texttt{geometry\_msgs/Twist} commands within a $3.47\text{ ms}$ full-physics compute envelope suitable for onboard single-board computers.
+\end{enumerate}
+
+\section{Organization of the Report}
+Chapter 2 surveys prior work across POMDPs, Monte Carlo tree search, point-set neural networks, event-triggered control, and deceptive pursuit-evasion, then establishes the mathematical equations of POMCP and reviews our Phase-I TDM heuristic baseline alongside its empirical failure modes. Chapter 3 sets up the continuous multi-agent Dec-POMDP 8-tuple, derives the Euler--Lagrange and Pfaffian non-holonomic equations governing our 3-DOF MuJoCo unicycle robots, details the Sequential Monte Carlo particle filter, and formulates the 16-ray occlusion-seeking J-hook evader. Chapter 4 presents the core Deep-POMCP neural architecture, the offline teacher-distillation training pipeline, Latent Belief-Graph DAG transposition merging, and the PETC information gate. Chapter 5 develops our multi-agent and adversarial extensions: bimodal counter-deception with negative visual evidence, causal macro-option switch discovery, and teleological intention sharing. Chapter 6 reports the complete experimental audit across $480$-episode stability batteries and $160$-episode single-variable isolation trials (with $95\%$ Wilson confidence intervals and Welch $t$-tests), followed by the ROS 2 Humble deployment architecture. Chapter 7 summarizes key findings, examines failure boundaries such as high evader speed asymmetry ($\alpha = 1.15$), and outlines next steps toward physical TurtleBot4 hardware trials.
+\clearpage
+
+% ========================================================
+% CHAPTER 2: LITERATURE SURVEY AND THEORETICAL FOUNDATIONS
+% ========================================================
+\chapter{Literature Survey and Theoretical Foundations}
+
+\section{Review of Prior Work}
+Autonomous pursuit-evasion sits at the crossroads of decision theory under uncertainty, online tree search, geometric deep learning, event-driven control, and mobile robot dynamics. Rather than treating these areas as disconnected reading lists, we examine how each body of work handles---or fails to handle---the real-time constraints of a two-robot chase inside cluttered corridors.
+
+\subsection{Exact POMDPs, Point-Based Solvers, and Dec-POMDP Scaling}
+Kaelbling, Littman, and Cassandra \cite{kaelbling1998planning} formalized planning under partial observability by recasting a hidden-state problem as a continuous-state MDP over the belief simplex $\Delta(\mathcal{S})$. Because the optimal finite-horizon value function is piecewise-linear and convex, exact value iteration maintains a set of hyperplanes ($\alpha$-vectors) whose count grows doubly exponentially with the lookahead horizon. Papadimitriou and Tsitsiklis \cite{papadimitriou1987complexity} proved that even finite-horizon discrete POMDPs are PSPACE-complete.
+
+Point-based solvers narrowed that gap during the mid-2000s by backing up $\alpha$-vectors only over reachable belief samples rather than the entire simplex. Point-Based Value Iteration (PBVI) \cite{pineau2003point}, Perseus \cite{spaan2005perseus}, and SARSOP \cite{kurniawati2008sarsop} solved discrete benchmarks with thousands of states offline. Still, offline point-based methods assume a fixed, pre-discretized transition matrix $\mathcal{T}(s' \mid s, a)$. In an $800 \times 600$ continuous arena where obstacle layouts change procedurally every episode and velocities vary continuously, precomputing offline $\alpha$-vectors before deployment is unworkable.
+
+Multi-agent cooperation makes offline computation harder still. Bernstein, Zilberstein, and Immerman \cite{bernstein2002complexity} proved that decentralized control of two or more agents with local observations (the Dec-POMDP) is NEXP-complete, because each agent must reason not only over hidden environment states but also over what its teammate might have observed and planned \cite{oliehoek2016concise}. Practical multi-robot teams therefore trade global offline optimality for online receding-horizon planning combined with selective inter-agent communication.
+
+\subsection{Online Monte Carlo Planning and Particle Belief Tracking}
+Kocsis and Szepesv\'{a}ri \cite{kocsis2006bandit} introduced Upper Confidence Bounds applied to Trees (UCT), turning Monte Carlo Tree Search (MCTS) into an anytime online planner with logarithmic regret bounds at each tree node. Silver and Veness \cite{silver2010monte} extended UCT to partially observable domains in POMCP by replacing exact Bayesian belief tables with unweighted particle sets inside the search tree and calling a black-box generative simulator $\mathcal{G}(s, a) \to (s', o, r)$. Subsequent variants addressed continuous observations and worst-case variance: Somani et al.\ \cite{somani2013despot} regularized tree breadth using fixed deterministic scenarios in DESPOT, while Sunberg and Kochenderfer \cite{sunberg2018online} added double progressive widening (POMCPOW and PFT-DPW) so continuous observation streams would not degenerate into depth-one bush trees.
+
+Outside the tree, tracking a moving target across sensor dropouts relies heavily on Sequential Monte Carlo (SMC) particle filters \cite{arulampalam2002tutorial, thrun2005probabilistic}. Unlike Extended or Unscented Kalman Filters, which force posterior uncertainty into a single Gaussian ellipsoid, an $M$-particle cloud splits naturally around pillars and T-junctions. Yet most robotic pursuit planners throw away that richness right before planning: they feed only the sample mean $\bm{\mu}_t$ (or two $K$-Means centroids) into the tree search, recreating the exact wall-collapse problem particle filtering was meant to avoid.
+
+\subsection{Neural-Guided Search and Set-Invariant Point Cloud Encoders}
+Classical MCTS leans on long Monte Carlo rollouts to score leaf states. In Go, chess, and shogi, Silver et al.\ \cite{silver2017mastering, silver2018general} eliminated random rollouts altogether in AlphaGo Zero and AlphaZero by training a single dual-headed residual network $(\mathbf{P}_\theta, V_\phi)$: the policy head supplies action priors to focus PUCT exploration on strong branches, while the value head estimates win probability directly at truncated leaves (Fig.~\ref{fig:alphazero_lit}). Schrittwieser et al.\ \cite{schrittwieser2020mastering} later extended this setup to latent dynamics in MuZero.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{alphazero_architecture.jpg}
+\caption{Dual policy-value guided MCTS architecture in the AlphaZero paradigm \cite{silver2017mastering, silver2018general}. Replacing noisy long-horizon rollouts with a learned leaf value head $V_\phi(s)$ and prior-weighted PUCT selection forms the starting template that we adapt to unordered particle beliefs in Chapter~4.}
+\label{fig:alphazero_lit}
+\end{figure}
+
+Adapting AlphaZero from a $19 \times 19$ board to continuous belief-space robotics raises an input-representation problem. Rasterizing $200$ moving 4D particles $(e_x, e_y, \dot{e}_x, \dot{e}_y)$ into multi-channel 2D occupancy images blurs velocity vectors across grid cells and burns convolutional FLOPs on empty floor space. On the other hand, stacking $200$ particles into a flat $800$-dimensional vector breaks whenever resampling shuffles particle row indices. Zaheer et al.\ \cite{zaheer2017deep} proved in Deep Sets that any continuous function over an unordered finite set is permutation-invariant if and only if it decomposes through element-wise embeddings aggregated by a symmetric pooling operator. Qi et al.\ \cite{qi2017pointnet} demonstrated this principle at scale in PointNet for 3D LiDAR clouds using shared per-point MLPs followed by channel-wise max-pooling. Applying a lightweight PointNet encoder directly to SMC belief particles lets our planner preserve arbitrary multimodal splits in $\mathbb{R}^{128}$ at sub-millisecond latency.
+
+\subsection{Where Model-Free Multi-Agent Reinforcement Learning Struggles}
+Centralized Training with Decentralized Execution (CTDE) dominates recent multi-agent reinforcement learning (MARL) literature. Actor-critic methods such as MADDPG \cite{lowe2017multi} and MAPPO \cite{yu2022surprising}, alongside value-factorization methods such as QMIX \cite{rashid2018qmix}, execute fast neural forward passes without online lookahead. Two structural weaknesses, however, limit pure model-free MARL in our setting. First, QMIX enforces a monotonicity constraint $\frac{\partial Q_{\text{tot}}}{\partial Q_i} \ge 0$ across individual agent utilities; in a cooperative switch-door task where Agent 1's utility drops locally when walking away from the target so Agent 2 can breach a gate, payoff coupling is sharply non-monotonic. Second, without hand-crafted dense reward shaping for every new puzzle, $\varepsilon$-greedy exploration almost never stumbles upon simultaneous switch holding and corridor breaching over a $1200$-step horizon, whereas online model-based MCTS over macro-options can test joint hypotheses explicitly at runtime.
+
+\subsection{Transposition Graphs, Event-Triggered Control, Deception, and Intention Broadcast}
+Four specialized threads complete the background for our Phase-II modules:
+
+\begin{itemize}
+    \item \textbf{DAG Transpositions in MCTS:} Childs, Brodeur, and Kocsis \cite{childs2008transpositions} showed that merging transposed board states into a Directed Acyclic Graph (DAG) pools visit statistics across reordered action sequences. In continuous POMDPs, however, two histories rarely produce identical floating-point particle arrays. Measuring distributional distance between two $200$-particle clouds via Sinkhorn-regularized Optimal Transport \cite{cuturi2013sinkhorn} takes roughly $78.4\ \mu\text{s}$ per pair---far too slow inside an inner MCTS loop executing hundreds of node checks per millisecond. Hashing normalized PointNet belief vectors cuts that check down to $4.22\ \mu\text{s}$.
+    \item \textbf{Event-Triggered Replanning:} Running MCTS on a rigid frame modulo wastes compute along straight hallways and reacts late when a target ducks behind a wall mid-interval. Control theory addresses fixed-rate waste via Event-Triggered Control (ETC) and Periodic Event-Triggered Control (PETC), pioneered by Tabuada \cite{tabuada2007event} and formalized by Heemels, Johansson, and Tabuada \cite{heemels2012introduction}, where feedback updates fire only when a state-error or information-innovation threshold is crossed.
+    \item \textbf{Pursuit-Evasion with Deception:} Classical differential games introduced by Isaacs \cite{isaacs1965differential} assume full state knowledge in open planes, whereas polygonal pursuit-evasion surveys \cite{chung2011search} focus largely on worst-case visibility clearing. Recent work by Aleksandrov, Kovalenko, and Potapov \cite{aleksandrov2021pursuit} highlights how active deception behind polygonal corners defeats unimodal trackers, motivating our bimodal feint-hypothesis filter and negative-evidence pruning.
+    \item \textbf{Intention Sharing and Non-Holonomic Physics:} Potential-field obstacle avoidance \cite{khatib1986real} keeps nearby robots from colliding locally, yet cannot stop two hunters from choosing the same distant corridor entrance. MacAlpine and Stone \cite{macalpine2018customized} showed in RoboCup soccer that broadcasting short-term intended targets resolves symmetric role conflicts cleanly. Testing whether such waypoint commitments actually matter requires moving beyond holonomic 2D dots into a contact-accurate rigid-body simulator such as MuJoCo \cite{todorov2012mujoco}, where differential-drive turn radii punish corridor crowding severely.
+\end{itemize}
+
+Table~\ref{tab:lit_comparison} contrasts these representative families against both phases of our project.
+
+\begin{table}[!t]
+\centering
+\caption{Comparison of Representative Planning and Multi-Agent Learning Approaches Against Our Two-Phase Architecture}
+\label{tab:lit_comparison}
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\textbf{Framework / Family} & \textbf{Continuous} & \textbf{Multimodal} & \textbf{Rollout-} & \textbf{Belief-DAG} & \textbf{Event-Gated} & \textbf{Counter-} & \textbf{Intention + 3-DOF} \\
+ & \textbf{Zero-Shot} & \textbf{Belief Kept} & \textbf{Free ($O(1)$)} & \textbf{Merging} & \textbf{Search (PETC)} & \textbf{Deceptive} & \textbf{MuJoCo Physics} \\
+\midrule
+Offline Point-Based (\texttt{SARSOP} \cite{kurniawati2008sarsop}) & No (Fixed Grid) & Yes ($\alpha$-vecs) & Yes (Offline) & No & No & No & No \\
+Classical \texttt{POMCP} \cite{silver2010monte} & Partial & Particle Root & No (Random) & No (Tree) & No (Every Step) & No & No \\
+Model-Free MARL (\texttt{QMIX} \cite{rashid2018qmix}) & Poor (Retrain) & Implicit RNN & Yes & N/A & No & Fragile & Rare \\
+Phase-I \texttt{TDM Heuristic POMCP} & Yes (2D) & $K$-Means ($K=2$) & No ($189\text{ ms}$) & No (Tree) & Fixed ($t \bmod 30$) & No & No (2D Point-Mass) \\
+\textbf{\texttt{IS-CD-ET-DAG-Deep-POMCP} (Ours)} & \textbf{Yes ($100\%$)} & \textbf{Yes (PointNet)} & \textbf{Yes ($0.91\text{ ms}$)} & \textbf{Yes ($34.3\%$)} & \textbf{Yes ($-36\%$ sims)} & \textbf{Yes ($75\%$)} & \textbf{Yes ($70\%$ Win)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Mathematical Preliminaries}
+
+\subsection{Belief-State Updates and Bellman Optimality in POMDPs}
+A single-agent or centralized POMDP over state space $\mathcal{S}$, action space $\mathcal{A}$, observation space $\Omega$, transition kernel $\mathcal{T}(s' \mid s, a)$, observation likelihood $\mathcal{O}(o \mid s', a)$, reward $\mathcal{R}(s, a)$, and discount $\gamma \in [0, 1)$ summarizes an agent's complete action-observation history $h_t = (a_0, o_1, \dots, a_{t-1}, o_t)$ as a posterior probability density $b_t(s) = \mathbb{P}(s_t = s \mid h_t, b_0)$ \cite{kaelbling1998planning}. After executing action $a_t$ and receiving sensor reading $o_{t+1}$, Bayes' rule updates the continuous belief state according to:
+\begin{equation}
+    b_{t+1}(s') = \eta \, \mathcal{O}(o_{t+1} \mid s', a_t) \int_{\mathcal{S}} \mathcal{T}(s' \mid s, a_t)\, b_t(s)\, ds
+    \label{eq:exact_bayes}
+\end{equation}
+where $\eta = \left[\int_{\mathcal{S}} \mathcal{O}(o_{t+1} \mid s', a_t) \int_{\mathcal{S}} \mathcal{T}(s' \mid s, a_t) b_t(s)\, ds\, ds'\right]^{-1}$ normalizes the posterior density to integrate to unity.
+
+The optimal value function $V^*(b)$ satisfies the belief-space Bellman optimality equation:
+\begin{equation}
+    V^*(b) = \max_{a \in \mathcal{A}} \left[ \int_{\mathcal{S}} \mathcal{R}(s, a)\, b(s)\, ds + \gamma \int_{\Omega} \mathbb{P}(o \mid b, a)\, V^*\!\big(\tau(b, a, o)\big)\, do \right]
+    \label{eq:pomdp_bellman}
+\end{equation}
+where $\tau(b, a, o)$ denotes the updated posterior from Eq.~\eqref{eq:exact_bayes}. Two nested integrals make Eq.~\eqref{eq:pomdp_bellman} intractable online on mobile robot hardware: evaluating the inner expectation over $\mathcal{S} \subset \mathbb{R}^{12}$ (the \textit{curse of dimensionality}) and branching across $|\mathcal{A}|^H |\Omega|^H$ action-observation trees over horizon $H$ (the \textit{curse of history}).
+
+\subsection{Online Lookahead in Classical POMCP}
+Silver and Veness \cite{silver2010monte} bypass explicit evaluation of Eq.~\eqref{eq:exact_bayes} inside the lookahead tree by sampling single particle hypotheses $s \sim \mathcal{B}_t$ from the root filter and stepping a generative model $(s', o, r) \sim \mathcal{G}(s, a)$ forward. Each tree node corresponds to a simulated history prefix $h$ storing visit count $N(h)$, action visit counts $N(h, a)$, and empirical mean action values $Q(h, a)$. One simulation pass runs through four recursive stages:
+
+\begin{enumerate}
+    \item \textbf{Selection:} While history node $h$ has tried every available action ($N(h, a) > 0 \;\forall a \in \mathcal{A}$) and depth $d < D_{\max}$, the search picks the action maximizing the UCB1 score \cite{kocsis2006bandit}:
+    \begin{equation}
+        a^* = \arg\max_{a \in \mathcal{A}} \left( Q(h, a) + c_{\text{ucb}} \sqrt{\frac{\ln N(h)}{N(h, a)}} \right)
+        \label{eq:ucb1}
+    \end{equation}
+    where $c_{\text{ucb}} > 0$ trades off high-return branches against under-visited actions.
+    \item \textbf{Expansion:} Upon reaching a node with at least one untried action $a \in \mathcal{A}$, a fresh child node $ha$ is appended with initial counters $N(ha) = 0$ and $Q(ha, \cdot) = 0$.
+    \item \textbf{Simulation (Rollout):} Starting from the expanded state $s'$, a fast default policy $\pi_{\text{rollout}}$ steps $\mathcal{G}$ without allocating new tree nodes until terminal capture or depth cutoff $D_{\max}$, accumulating the discounted sample return:
+    \begin{equation}
+        R = \sum_{k=0}^{D_{\max} - d} \gamma^k r_{t+k}
+        \label{eq:mc_rollout}
+    \end{equation}
+    \item \textbf{Backpropagation:} Return $R$ walks back up every ancestor pair $(h, a)$ visited along the trajectory, updating visit counts and running sample averages:
+    \begin{align}
+        N(h) &\leftarrow N(h) + 1, \qquad N(h, a) \leftarrow N(h, a) + 1 \label{eq:backup_n} \\
+        Q(h, a) &\leftarrow Q(h, a) + \frac{R - Q(h, a)}{N(h, a)} \label{eq:backup_q}
+    \end{align}
+\end{enumerate}
+Once the simulation budget $N_{\text{sims}}$ finishes, the agent executes the root action with the highest visit count or highest empirical mean value.
+
+\section{Phase-I Baseline: TDM Heuristic POMCP and Diagnostic Bottlenecks}
+Before building the neural and physics modules presented in Chapters~3 through~5, we implemented and benchmarked a purely geometric multi-agent baseline during Semester 6 (\texttt{TDM Heuristic POMCP}). Summarizing its mechanics and exact failure numbers here clarifies why every subsequent architectural change in Deep-POMCP was necessary.
+
+To run two hunters in a $60\text{ Hz}$ Pygame environment without planning over the $25$-action joint space $\mathcal{A}_1 \times \mathcal{A}_2$, our Phase-I solver combined three engineering shortcuts:
+\begin{enumerate}
+    \item \textbf{Dispersion-Gated $K$-Means Partitioning:} Given the $M$-particle cloud $\{\mathbf{e}_t^{(m)}\}_{m=1}^M$ with centroid $\bm{\mu}_t$, we monitored root-mean-square spatial spread $\sigma_{\text{cloud}} = \sqrt{\frac{1}{M}\sum_{m=1}^M \|\mathbf{e}_t^{(m)} - \bm{\mu}_t\|_2^2}$. Whenever $\sigma_{\text{cloud}}$ crossed a split threshold $\tau_{\text{split}}$, 2D $K$-Means partitioned the cloud into two sub-clusters $(\mathcal{P}_1, \mathcal{P}_2)$ assigned to Hunter 1 and Hunter 2.
+    \item \textbf{Asynchronous Time-Division Multiplexing (TDM):} Hunter 1 executed $N_{\text{sims}} = 150$ tree simulations (up to depth $D_{\max} = 40$) on frames satisfying $t \bmod 30 = 0$, whereas Hunter 2 planned out-of-phase at $t \bmod 30 = 15$, treating its partner's velocity vector as constant across the $0.5\text{ s}$ window.
+    \item \textbf{$\varepsilon$-Greedy Alignment Rollout and Soft Wall Penalty:} Standard random rollouts terminated immediately upon touching an obstacle, stranding hunters behind concave corners (the ``frozen robot'' bug). We replaced uniform rollouts with a $75\%$-greedy cosine-alignment rollout toward the estimated target coordinate and allowed ``ghost physics'' trajectories to pass wall boundaries while accumulating a hinge proximity penalty $R_{\text{wall}}$, scoring truncated depth-$D$ leaves via:
+    \begin{equation}
+        V_{\text{heur}}(s_D) = -\lambda_1 \frac{\|\mathbf{p}_H - \hat{\mathbf{p}}_E\|_2}{D_{\text{diag}}} + \sum_{k=0}^{D} \gamma^k R_{\text{wall}}(s_{t+k})
+        \label{eq:phase1_leaf}
+    \end{equation}
+\end{enumerate}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{ablation_metrics.jpg}
+\caption{Phase-I ablation across $100$ automated episodes on the symmetric occlusion maze comparing Blunt POMCP (random rollouts, hard wall termination) against our Semester-6 Heuristic POMCP baseline. Soft-wall geometric rollouts more than doubled capture success ($42.0\% \to 90.0\%$) and cut capture time ($1089.6 \to 778.1$ frames), at the cost of pushing per-call planning latency from $74.28\text{ ms}$ up to $189.12\text{ ms}$.}
+\label{fig:phase1_ablation}
+\end{figure}
+
+Figure~\ref{fig:phase1_ablation} shows the $100$-episode ablation recorded on an Intel Core i7 CPU ($16\text{ GB}$ RAM). Compared against Blunt POMCP, soft-wall heuristic rollouts more than doubled capture rate from $42.0\%$ to $90.0\%$ and trimmed mean time-to-capture from $1089.6$ frames down to $778.1$ frames. At the same time, stress-testing that $90.0\%$ prototype exposed four hard walls that no parameter tuning could fix:
+
+\begin{itemize}
+    \item \textbf{Severe Real-Time Latency Overrun ($189.12\text{ ms}$):} Evaluating dot products and wall-distance checks across $150 \times 40 = 6000$ continuous steps pushed each MCTS call to $189.12 \pm 55.0\text{ ms}$---over eleven times the $16.67\text{ ms}$ frame budget at $60\text{ Hz}$, and nearly twenty times a $100\text{ Hz}$ robot control tick. TDM masked this pause visually only by forcing each hunter to coast on open-loop waypoints for $29$ consecutive frames ($483\text{ ms}$) regardless of whether the target just turned a corner.
+    \item \textbf{Symmetric Bifurcation Indecision:} Every single episode in the remaining $10.0\%$ failure slice occurred when the evader broke LOS along the centerline of a symmetric barrier. Equal left-right particle dispersion caused Euclidean gradients and $K$-Means cluster labels to flip back and forth across replanning ticks, leaving hunters oscillating at the T-stem.
+    \item \textbf{Vulnerability to Strategic Feints and Barricades:} Because Eq.~\eqref{eq:phase1_leaf} measures straight-line Euclidean proximity $\|\mathbf{p}_H - \hat{\mathbf{p}}_E\|_2$ through walls, an evader executing an occluded J-hook reversal or hiding behind a locked switch-controlled gate fools the rollout evaluator completely, dropping capture rates to $0.0\%$ on \texttt{switch\_door} benchmarks.
+    \item \textbf{Point-Mass Kinematic Idealization:} Phase I modeled hunters as holonomic 2D discs capable of reversing velocity instantaneously without yaw alignment or tire slip constraints---an assumption that breaks down on physical differential-drive wheeled robots.
+\end{itemize}
+
+Eliminating the $189.12\text{ ms}$ rollout bottleneck requires learned $O(1)$ leaf evaluation over raw multimodal particle sets; fixing the blind $30$-frame TDM clock requires information-driven event gating; defeating J-hook feints and locked gates requires bimodal negative-evidence filtering and causal macro-options; and transferring to wheeled hardware requires 3-DOF non-holonomic rigid-body physics paired with explicit waypoint intention sharing. Chapter~3 begins this overhaul by formulating the continuous Dec-POMDP, MuJoCo unicycle dynamics, and adversarial evader mathematics.
+\clearpage
+
+% ========================================================
+% CHAPTER 3: CONTINUOUS DEC-POMDP FORMULATION, ADVERSARIAL DYNAMICS, AND MUJOCO PHYSICS
+% ========================================================
+\chapter{Continuous Dec-POMDP Formulation, Adversarial Dynamics, and MuJoCo Physics}
+
+\section{Continuous Multi-Agent Dec-POMDP Formulation}
+To evaluate pursuit algorithms across both rapid 2D kinematic sweeps and contact-accurate 3D rigid-body mechanics without changing the high-level planner interface, we define the multi-agent interception problem as a continuous-state Decentralized Partially Observable Markov Decision Process (Dec-POMDP):
+\begin{equation}
+    \mathcal{M} = \Big\langle \mathcal{I},\; \mathcal{S},\; \{\mathcal{A}_i\}_{i \in \mathcal{I}},\; \mathcal{T},\; \mathcal{R},\; \{\Omega_i\}_{i \in \mathcal{I}},\; \mathcal{O},\; \gamma \Big\rangle
+    \label{eq:decpomdp_tuple}
+\end{equation}
+Each element of $\mathcal{M}$ maps directly to physical quantities in our simulation environments (\texttt{core\_env.py} and \texttt{mujoco\_env.py}):
+
+\begin{itemize}
+    \item \textbf{Pursuer Team ($\mathcal{I}$):} A pair of cooperative autonomous hunters $\mathcal{I} = \{0, 1\}$ operating without a central coordinator against an agile adversarial evader $e$.
+    \item \textbf{Continuous State Space ($\mathcal{S}$):} Inside a bounded rectangular arena $\mathcal{W} = [0, W] \times [0, H]$ ($800 \times 600\text{ px}$ in 2D, corresponding to $8.0\text{ m} \times 6.0\text{ m}$ at $100\text{ px/m}$ in MuJoCo) populated by $K_{\text{obs}}$ axis-aligned non-convex obstacle blocks $\mathcal{W}_{\text{obs}} \subset \mathcal{W}$, the 2D kinematic state is $\mathbf{s}_t = [\mathbf{p}_0^\top, \mathbf{v}_0^\top, \mathbf{p}_1^\top, \mathbf{v}_1^\top, \mathbf{p}_e^\top, \mathbf{v}_e^\top]^\top \in \mathbb{R}^{12}$. Under 3-DOF non-holonomic unicycle dynamics, each body additionally carries yaw orientation $\theta \in (-\pi, \pi]$ and angular rate $\omega \in \mathbb{R}$, expanding the generalized rigid-body state to $\mathbf{s}_t^{\text{3D}} = (\mathbf{q}_t, \dot{\mathbf{q}}_t) \in \mathbb{R}^{18}$.
+    \item \textbf{Hierarchical Action Spaces ($\mathcal{A}_i$):} High-level tree search selects over five discrete cardinal impulse directives $\mathcal{A}_i = \{0, 1, 2, 3, 4\}$ corresponding to $\{\text{North}, \text{South}, \text{West}, \text{East}, \text{Wait}\}$. Keeping $|\mathcal{A}_i| = 5$ bounds the per-agent lookahead branching factor while retaining an explicit stationary action (\texttt{Wait}) needed to hold pressure switches or pivot in place. Down at the actuator layer, these directives map either to damped 2D force vectors ($F_{\text{mag}} = 0.50$, drag factor $0.95$, top hunter speed $v_{p,\max} = 5.0\text{ px/step}$) or to continuous yaw torques and longitudinal wheel thrusts $(\tau_{\text{yaw},i}, F_{\text{fwd},i}) \in \mathbb{R}^2$.
+    \item \textbf{Ego-Centric Observation Vector ($\Omega_i$ and $\mathcal{O}$):} Neither hunter ever reads the ground-truth evader state $\mathbf{p}_e$ unless an unobstructed optical ray connects $\mathbf{p}_i$ to $\mathbf{p}_e$. At every step, agent $i$ receives a normalized $136$-dimensional feature vector $\mathbf{o}_{i,t} \in \mathbb{R}^{136}$ structured into four contiguous slices:
+    \begin{equation}
+        \mathbf{o}_{i,t} = \Big[\, \underbrace{\tilde{\mathbf{p}}_i, \tilde{\mathbf{v}}_i}_{4\text{d self}},\; \underbrace{\Delta\tilde{\mathbf{p}}_{j}, \Delta\tilde{\mathbf{v}}_{j}}_{4\text{d relative ally}},\; \underbrace{\tilde{\bm{\mu}}_B, \tilde{\bm{\sigma}}_B, \tilde{\mathcal{S}}_B, \mathbb{I}_{\text{LOS},i}, \tau_{\text{blind}}}_{7\text{d belief summary}},\; \underbrace{\operatorname{vec}(\mathbf{G}_{11\times 11}(\mathbf{p}_i))}_{121\text{d local wall grid}} \,\Big]^\top
+        \label{eq:obs_136}
+    \end{equation}
+    where coordinates scale by $(W, H)$, velocities scale by $v_{p,\max}$, $\tau_{\text{blind}} = \min(1, \Delta t_{\text{unseen}}/600)$ measures time elapsed since last sighting, and $\mathbf{G}_{11\times 11}(\mathbf{p}_i) \in \{0, 1\}^{11\times 11}$ samples binary obstacle occupancy in a $110 \times 110\text{ px}$ window ($10\text{ px}$ cell pitch) centered on hunter $i$. Crucially, zero map IDs or global obstacle coordinates enter $\mathbf{o}_{i,t}$.
+    \item \textbf{Reward Structure ($\mathcal{R}$) and Discount ($\gamma$):} An episode terminates in capture as soon as $\min_{i \in \mathcal{I}} \|\mathbf{p}_{i,t} - \mathbf{p}_{e,t}\|_2 \le r_{\text{cap}}$ ($r_{\text{cap}} = 25\text{--}30\text{ px}$, or $0.30\text{ m}$ in MuJoCo), yielding a terminal team capture bonus ($+100$ inside online MCTS simulation; $+1.0$ normalized terminal outcome for value-head supervision) while penalizing step duration, obstacle buffer breaches ($-8.0$ within $6\text{ px}$ of walls), and uncoordinated corridor overlap. Online planning uses discount $\gamma = 0.95$ over macro-steps, while episode-level value targets use $\gamma_{\text{ep}} = 0.99$.
+\end{itemize}
+
+\subsection{Benchmark Arena Topologies}
+Open rooms and sparse random blocks rarely expose planner myopia. Beyond standard \texttt{open} ($0\%$ obstacle cover), \texttt{moderate} ($15\%$), and \texttt{dense\_maze} ($30\%$ multi-corridor grids), we designed four diagnostic trap geometries illustrated in Fig.~\ref{fig:trap_schematics}:
+
+\begin{figure}[!t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    arena/.style={draw=black!80, very thick, fill=gray!5},
+    wall/.style={draw=slate!90!black, fill=black!65, thick},
+    hunterA/.style={circle, draw=blue!85!black, fill=cyan!75!blue, thick, inner sep=2.6pt},
+    hunterB/.style={circle, draw=teal!85!black, fill=teal!60, thick, inner sep=2.6pt},
+    evader/.style={circle, draw=red!85!black, fill=red!75, thick, inner sep=2.8pt},
+    pad/.style={circle, draw=green!65!black, fill=green!35, very thick, inner sep=3.2pt}
+]
+\colorlet{slate}{black!75}
+
+% Panel (a): U-Trap
+\begin{scope}[shift={(0,0)}]
+    \draw[arena] (0,0) rectangle (4.1, 3.0);
+    \filldraw[fill=black!65, draw=black!85, thick] (1.3, 0.65) rectangle (2.9, 0.9);
+    \filldraw[fill=black!65, draw=black!85, thick] (1.3, 2.1) rectangle (2.9, 2.35);
+    \filldraw[fill=black!65, draw=black!85, thick] (2.65, 0.65) rectangle (2.9, 2.35);
+    \node[hunterA] (h0) at (2.0, 1.5) {};
+    \node[hunterB] (h1) at (0.7, 0.8) {};
+    \node[evader] (e) at (3.55, 1.5) {};
+    \draw[-{Stealth[length=4pt]}, dashed, red!80!black, thick] (h0) -- (2.58, 1.5);
+    \draw[-{Stealth[length=4pt]}, blue!80!black, thick] (h1) to[out=80, in=180] (2.0, 2.68) to[out=0, in=120] (e);
+    \node[font=\sffamily\footnotesize\bfseries] at (2.05, -0.35) {(a) \texttt{u\_trap} (Concave Cul-de-Sac)};
+\end{scope}
+
+% Panel (b): Figure-8
+\begin{scope}[shift={(4.65,0)}]
+    \draw[arena] (0,0) rectangle (4.1, 3.0);
+    \filldraw[fill=black!65, draw=black!85, thick] (0.95, 1.05) rectangle (1.75, 1.95);
+    \filldraw[fill=black!65, draw=black!85, thick] (2.35, 1.05) rectangle (3.15, 1.95);
+    \node[hunterA] (fh0) at (0.5, 1.5) {};
+    \node[hunterB] (fh1) at (2.05, 0.45) {};
+    \node[evader] (fe) at (3.65, 1.5) {};
+    \draw[-{Stealth[length=4pt]}, blue!80!black, thick] (fh0) to[out=65, in=180] (2.05, 2.55) to[out=0, in=115] (fe);
+    \draw[-{Stealth[length=4pt]}, teal!80!black, thick] (fh1) to[out=0, in=-110] (fe);
+    \node[font=\sffamily\footnotesize\bfseries] at (2.05, -0.35) {(b) \texttt{figure\_8} (Cyclic Dual Loop)};
+\end{scope}
+
+% Panel (c): Bimodal Fork
+\begin{scope}[shift={(9.3,0)}]
+    \draw[arena] (0,0) rectangle (4.1, 3.0);
+    \filldraw[fill=black!65, draw=black!85, thick] (0.85, 0.45) rectangle (1.08, 1.2);
+    \filldraw[fill=black!65, draw=black!85, thick] (0.85, 1.8) rectangle (1.08, 2.55);
+    \filldraw[fill=black!65, draw=black!85, thick] (1.45, 1.22) rectangle (3.1, 1.78);
+    \node[hunterA] at (0.45, 1.75) {};
+    \node[hunterB] at (0.45, 1.25) {};
+    \fill[green!60!black, opacity=0.45] (2.25, 2.35) circle (0.28);
+    \fill[green!60!black, opacity=0.45] (2.25, 0.65) circle (0.28);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (2.28, 1.5) {WALL ($\bm{\mu}_t$)};
+    \node[evader] at (2.4, 2.38) {};
+    \node[font=\sffamily\footnotesize\bfseries] at (2.05, -0.35) {(c) \texttt{bimodal\_fork} (Split Belief)};
+\end{scope}
+
+% Panel (d): Switch-Door
+\begin{scope}[shift={(13.95,0)}]
+    \draw[arena] (0,0) rectangle (4.1, 3.0);
+    \filldraw[fill=black!65, draw=black!85, thick] (2.95, 0.0) rectangle (3.15, 1.15);
+    \filldraw[fill=black!65, draw=black!85, thick] (2.95, 1.85) rectangle (3.15, 3.0);
+    \draw[green!65!black, ultra thick, densely dashed] (3.05, 1.15) -- (3.05, 1.85);
+    \node[pad] (sw) at (0.6, 1.5) {};
+    \node[font=\sffamily\tiny\bfseries, below=2pt of sw] {SWITCH};
+    \node[hunterA] (sh0) at (1.55, 1.85) {};
+    \node[hunterB] (sh1) at (1.85, 1.15) {};
+    \node[evader] (se) at (3.65, 1.5) {};
+    \draw[-{Stealth[length=4pt]}, purple!80!black, thick] (sh0) -- (sw);
+    \draw[-{Stealth[length=4pt]}, teal!80!black, thick] (sh1) -- (3.45, 1.5);
+    \node[font=\sffamily\footnotesize\bfseries] at (2.05, -0.35) {(d) \texttt{switch\_door} (Barricaded Gate)};
+\end{scope}
+
+\end{tikzpicture}%
+}
+\caption{Schematic layouts of the four diagnostic trap topologies used alongside procedural mazes: (a) \texttt{u\_trap} punishes greedy straight-line heuristics (dashed red) that slam into the cul-de-sac backwall; (b) \texttt{figure\_8} induces endless single-file tail-chasing unless hunters commit to opposite loop orientations; (c) \texttt{bimodal\_fork} splits occluded particle clouds (green) symmetrically around a central wall where the Gaussian mean $\bm{\mu}_t$ lands inside solid masonry; (d) \texttt{switch\_door} locks the evader behind a dynamic gate that opens only while one hunter retreats to hold the remote pressure switch.}
+\label{fig:trap_schematics}
+\end{figure}
+
+\section{Google DeepMind MuJoCo Physics and 3-DOF Unicycle Kinematics}
+In a 2D Pygame world, commanding \texttt{West} on frame $t$ and \texttt{East} on frame $t+1$ flips velocity immediately with zero rotational lag. Real wheeled mobile robots cannot do that. Differential-drive platforms carry chassis mass, yaw rotational inertia, wheel-ground Coulomb friction, and a strict non-holonomic rolling constraint: to reverse course in a narrow corridor, the robot must decelerate, torque its heading through $180^\circ$, and re-accelerate without skidding sideways into walls.
+
+To test whether our belief-space planner survives real multi-body mechanics, we built a continuous 3D arena inside Google DeepMind's MuJoCo engine \cite{todorov2012mujoco} (\texttt{mujoco\_env.py}, shown in Fig.~\ref{fig:mujoco_showcase}). Multi-body motion evolves under the constrained Euler--Lagrange equations:
+\begin{equation}
+    \mathbf{M}(\mathbf{q})\,\ddot{\mathbf{q}} + \mathbf{C}(\mathbf{q}, \dot{\mathbf{q}}) = \mathbf{B}\mathbf{u} + \mathbf{J}_c^\top(\mathbf{q})\,\bm{\lambda}
+    \label{eq:mujoco_eom}
+\end{equation}
+where $\mathbf{q} \in \mathbb{R}^{9}$ stacks the planar configurations $\mathbf{q}_k = [x_k, y_k, \theta_k]^\top \in SE(2)$ of both hunters ($m_p = 1.0\text{--}1.2\text{ kg}$, yaw hinge damping $0.8\text{ N}\cdot\text{m}\cdot\text{s/rad}$) and the evader ($m_e = 0.85\text{ kg}$), $\mathbf{M}(\mathbf{q})$ is the symmetric positive-definite mass-inertia matrix, $\mathbf{C}(\mathbf{q}, \dot{\mathbf{q}})$ collects Coriolis and joint-damping terms, $\mathbf{B}\mathbf{u}$ applies generalized motor forces, and $\mathbf{J}_c^\top(\mathbf{q})\bm{\lambda}$ resolves rigid wall and robot-robot contact impulses under elliptic friction cones ($\mu = 0.8$) integrated at $\Delta t = 0.01\text{ s}$ physics sub-steps.
+
+\begin{figure}[!t]
+\centering
+\begin{subfigure}[b]{0.485\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{unicycle_mujoco_render_perspective.jpg}
+    \caption{Perspective 3D view of \texttt{u\_trap} with unicycle chassis}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.485\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{mujoco_render_dense_maze_perspective.jpg}
+    \caption{Perspective 3D view of multi-corridor \texttt{dense\_maze}}
+\end{subfigure}
+
+\vspace{6pt}
+
+\begin{subfigure}[b]{0.485\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{mujoco_render_u_trap_overhead.jpg}
+    \caption{Orthographic overhead view of \texttt{u\_trap}}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.485\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{mujoco_render_dense_maze_overhead.jpg}
+    \caption{Orthographic overhead view of \texttt{dense\_maze}}
+\end{subfigure}
+\caption{Continuous 3-DOF rigid-body pursuit-evasion arenas inside Google DeepMind's MuJoCo simulator ($8.0\text{ m} \times 6.0\text{ m}$). Blue and cyan differential-drive unicycle hunters track the red evader using native 3D geometric raycasting (\texttt{mj\_ray}) and closed-loop PD heading control.}
+\label{fig:mujoco_showcase}
+\end{figure}
+
+Each mobile robot obeys the Pfaffian zero-lateral-slip condition along its wheel axle:
+\begin{equation}
+    \dot{x}_i \sin\theta_i - \dot{y}_i \cos\theta_i = 0 \quad \Longleftrightarrow \quad
+    \begin{bmatrix} \dot{x}_i \\ \dot{y}_i \\ \dot{\theta}_i \end{bmatrix} =
+    \begin{bmatrix} v_{L,i} \cos\theta_i \\ v_{L,i} \sin\theta_i \\ \omega_i \end{bmatrix}
+    \label{eq:unicycle_pfaffian}
+\end{equation}
+where $v_{L,i}$ is forward rolling speed and $\omega_i$ is yaw rate (clamped at $\omega_{\max} = 3.5\text{ rad/s} \approx 200^\circ/\text{s}$), keeping measured lateral wheel slip below $0.45\text{ mm/s}$.
+
+When the high-level planner issues a desired planar direction $\phi_{\text{des},i} = \operatorname{atan2}(F_y, F_x)$ (or cardinal angle $\{+\frac{\pi}{2}, -\frac{\pi}{2}, \pi, 0\}$ after flipping screen-down $+y$ to MuJoCo $+y$), a low-level PD heading servo computes wrapped angular error $\Delta\phi_i = \big((\phi_{\text{des},i} - \theta_i + \pi) \bmod 2\pi\big) - \pi$ and applies yaw torque and alignment-gated forward thrust:
+\begin{align}
+    \tau_{\text{yaw},i} &= \operatorname{clip}\!\Big( K_{\text{yaw}}\,\Delta\phi_i - D_{\text{yaw}}\,\omega_i,\; -\tau_{\max},\; +\tau_{\max} \Big) \label{eq:pd_yaw} \\
+    F_{\text{fwd},i} &= \begin{cases}
+        F_{\max}\,\max(0, \cos\Delta\phi_i), & \text{if } |\Delta\phi_i| < 0.6\pi \\
+        0, & \text{otherwise}
+    \end{cases} \label{eq:thrust_gate}
+\end{align}
+with proportional gain $K_{\text{yaw}} = 4.5$ and derivative damping $D_{\text{yaw}} = 0.60$ (for action \texttt{Wait}, $F_{\text{fwd},i} = 0$ and $\tau_{\text{yaw},i} = -D_{\text{yaw}}\omega_i$ brakes spin smoothly). Cutting forward thrust to zero whenever $|\Delta\phi_i| \ge 0.6\pi$ ($108^\circ$) is a small detail that mattered enormously during debugging: without that gate, commanding a $180^\circ$ corridor reversal pushed the robot forward into the adjacent wall while turning, wedging hunters permanently against corners. Optical line-of-sight and local wall distances are queried directly against 3D box geoms via MuJoCo's native \texttt{mj\_ray} routine.
+
+\section{Sequential Monte Carlo (SMC) Particle Belief Filter}
+Whenever all hunters lose visual contact ($\mathbb{I}_{\text{LOS},i} = 0\;\forall i$), the evader's true kinematic state $\mathbf{x}_{e,t} = [\mathbf{p}_{e,t}^\top, \mathbf{v}_{e,t}^\top]^\top \in \mathbb{R}^4$ becomes unobservable. Rather than fitting a unimodal Kalman Gaussian, our perception layer maintains a $200$-particle Sequential Monte Carlo (SMC) belief cloud:
+\begin{equation}
+    \mathcal{B}_t = \Big\{ \mathbf{x}_t^{(m)} = \big(\mathbf{e}_t^{(m)}, \dot{\mathbf{e}}_t^{(m)}\big) \in \mathbb{R}^4,\; w_t^{(m)} \in [0, 1] \Big\}_{m=1}^{M}, \qquad M = 200
+    \label{eq:smc_cloud}
+\end{equation}
+Before first visual contact, $\mathcal{B}_t$ remains inactive and hunters execute wide exploratory sweeps. Once any hunter establishes clear LOS, all $M$ particles initialize tightly around the noisy sensor reading $(\mathbf{y}_t, \hat{\mathbf{v}}_{e,t})$ with positional jitter $\mathcal{N}(\mathbf{0}, 4.0^2\mathbf{I}_2)$ and velocity jitter $\mathcal{N}(\mathbf{0}, 0.3^2\mathbf{I}_2)$.
+
+On subsequent steps, the filter alternates between kinematic prediction and observation reweighting:
+\begin{enumerate}
+    \item \textbf{Occluded Kinematic Drift:} During LOS blackouts, each particle steps along its velocity hypothesis plus bounded acceleration noise $\bm{\eta}_t^{(m)} \sim \mathcal{N}(\mathbf{0}, 1.5^2\mathbf{I}_2)$, clamped inside arena margins $[10, W-10] \times [10, H-10]$ and deflected off interior obstacle rectangles:
+    \begin{equation}
+        \mathbf{e}_{t}^{(m)} \leftarrow \operatorname{Clamp}_{\mathcal{W} \setminus \mathcal{W}_{\text{obs}}}\!\Big( \mathbf{e}_{t-1}^{(m)} + \dot{\mathbf{e}}_{t-1}^{(m)}\Delta t + \bm{\eta}_t^{(m)} \Big)
+        \label{eq:smc_predict}
+    \end{equation}
+    \item \textbf{Likelihood Update and Systematic Resampling:} When sensor sighting $\mathbf{y}_t$ arrives under noise variance $\sigma_{\text{obs}}^2$, importance weights update via:
+    \begin{equation}
+        w_t^{(m)} \propto w_{t-1}^{(m)} \exp\!\left( -\frac{\|\mathbf{y}_t - \mathbf{e}_t^{(m)}\|_2^2}{2\sigma_{\text{obs}}^2} \right), \qquad N_{\text{eff}} = \frac{1}{\sum_{m=1}^{M} \big(w_t^{(m)}\big)^2}
+        \label{eq:smc_weight}
+    \end{equation}
+    Whenever weight degeneracy pulls effective sample size below $N_{\text{eff}} < M/2 = 100$, low-variance systematic resampling draws $M$ fresh equal-weight copies ($w_t^{(m)} = 1/M$). For consumption by neural encoders, particle coordinates and velocities normalize into $[0, 1]^2 \times [-1, 1]^2$ by dividing positions by $(W, H)$ and velocities by $v_{e,\max}$.
+\end{enumerate}
+
+\section{Hierarchy of Adversarial and Deceptive Evader Models}
+Evaluating pursuit policies against a single scripted target hides sharp performance cliffs. Across our benchmark suite (\texttt{evaders.py}), we test pursuers against three progressively harder adversaries, parameterized by speed-asymmetry multiplier $\alpha = v_{e,\max} / v_{p,\max} \in [1.0, 2.0]$ (where baseline symmetric pursuit uses $v_{p,\max} = 5.0$ and $v_{e,\max} = 7.0\alpha$ under drag):
+
+\begin{enumerate}
+    \item \textbf{Tier 1 --- Standard Raycast Evader (\texttt{SmartRaycastEvader}):} Casts radial feelers to avoid dead ends while maximizing instantaneous Euclidean distance from the closest hunter. Reactive $A^*$ catches this target $96.7\%$ of the time because the evader never exploits visual blind spots intentionally.
+    \item \textbf{Tier 2 --- Strategic Occlusion-Seeking Evader (\texttt{StrategicAdversarialEvader}):} Sweeps $16$ optical rays across $360^\circ$ to measure free-space clearance $d_r$ while penalizing rays aligned with any hunter inside normalizing visibility radius $R_{\text{vis}} = 250\text{ px}$:
+    \begin{equation}
+        \mathbf{v}_{\text{flee}} = \sum_{r=1}^{16} \hat{\mathbf{u}}_r\, d_r \prod_{i \in \mathcal{I}} \max\!\left(0,\; 1 - \frac{\mathbb{I}_{\text{LOS},i}\,\cos\angle(\hat{\mathbf{u}}_r,\, \mathbf{p}_i - \mathbf{p}_e)}{\max\!\big(1.0,\, \|\mathbf{p}_i - \mathbf{p}_e\|_2 / R_{\text{vis}}\big)} \right)
+        \label{eq:strategic_flee}
+    \end{equation}
+    On top of Eq.~\eqref{eq:strategic_flee}, candidate steps that cross behind an obstacle edge and drop total hunter visibility to zero receive an explicit $+250$ occlusion-seeking bonus, causing the target to hug wall shadows and break LOS for nearly half the episode ($47.8\%$ blind time).
+    \item \textbf{Tier 3 --- Level-2 Deceptive J-Hook Evader (\texttt{DeceptiveFeintingEvader}):} Upgrades Tier~2 with three counter-pursuer mechanisms: (i) \textit{24-ray dual-horizon shadow surfing} probing obstacle cover at both $45\text{ px}$ and $95\text{ px}$ lookahead radii; (ii) \textit{Voronoi pincer-bisector breakout}, which computes the inter-hunter baseline $\mathbf{p}_1 - \mathbf{p}_0$ and biases escape along its perpendicular bisector before a pincer trap closes; and (iii) \textit{occlusion-edge J-hook feinting}. The exact frame the evader transitions from visible ($\text{was\_visible} = \text{True}$) to occluded behind a pillar, it knows the hunters' SMC filter will project its entry velocity $\hat{\mathbf{v}}_{\text{entry}}$ forward. It therefore triggers a $\tau_{\text{feint}} = 26$-frame snap reversal over candidate headings $\{-\hat{\mathbf{v}}_{\text{entry}},\, \mathbf{R}(\pm 90^\circ)\hat{\mathbf{v}}_{\text{entry}}\}$ scored at $55\text{ px}$ lookahead by $\min_i \|\mathbf{p}_{\text{cand}} - \mathbf{p}_i\|_2 + 350\cdot\mathbb{I}(\text{OccludedAll})$, baiting unimodal trackers into sprinting down an empty corridor while it doubles back unseen.
+\end{enumerate}
+\clearpage
+
+% ========================================================
+% CHAPTER 4: DEEP-POMCP NEURAL ARCHITECTURE, BELIEF-GRAPH DAG SEARCH, AND EVENT-TRIGGERED CONTROL
+% ========================================================
+\chapter{Deep-POMCP Architecture, Belief-Graph DAG Search, and Event-Triggered Control}
+
+\section{Overview of the Four-Stage Deep-POMCP Pipeline}
+Replacing a $189.12\text{ ms}$ heuristic rollout engine without losing long-range maze awareness requires changing both how beliefs are encoded and how tree nodes are stored. Figure~\ref{fig:full_architecture} lays out the four-stage architecture implemented in \texttt{DeepPOMCPNet} (\texttt{policy\_value\_net.py}) and \texttt{BeliefGraphDeepPOMCP} (\texttt{belief\_graph\_pomcp.py}).
+
+Stage~I runs continuous multi-body dynamics and updates the $200$-particle SMC cloud with negative-sighting pruning. Stage~II splits the raw observation into three specialized encoders---local wall geometry, relative two-hunter kinematics, and unordered particle hypotheses---so each modality is compressed at its native dimensionality. Stage~III fuses those three streams into a $128$-dimensional latent state driving dual policy-prior and scalar-value heads. Stage~IV wraps a depth-$6$ macro-stepped PUCT search inside a Periodic Event-Triggered Control (PETC) gate and folds commutative branches into a Directed Acyclic Graph (DAG) via PointNet cosine hashing before dispatching waypoint directives to the Intention Bus and wheel torque servos.
+
+\begin{figure}[!p]
+\centering
+{\linespread{1.0}%
+\def\normalsize{\fontsize{10}{12}\selectfont}%
+\def\small{\fontsize{9}{11}\selectfont}%
+\def\footnotesize{\fontsize{8}{9.5}\selectfont}%
+\def\scriptsize{\fontsize{7}{8}\selectfont}%
+\def\tiny{\fontsize{5}{6}\selectfont}%
+\normalsize
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    envbox/.style={draw=blue!75!black, fill=blue!5, thick, rounded corners=5pt, text width=6.2cm, minimum height=2.2cm, align=center, inner sep=6pt},
+    pfbox/.style={draw=cyan!75!black, fill=cyan!5, thick, rounded corners=5pt, text width=6.2cm, minimum height=2.2cm, align=center, inner sep=6pt},
+    gridbox/.style={draw=green!60!black, fill=green!5, thick, rounded corners=5pt, text width=4.3cm, minimum height=2.2cm, align=center, inner sep=5pt},
+    kinbox/.style={draw=teal!65!black, fill=teal!5, thick, rounded corners=5pt, text width=4.3cm, minimum height=2.2cm, align=center, inner sep=5pt},
+    ptbox/.style={draw=cyan!70!black, fill=cyan!6, thick, rounded corners=5pt, text width=4.3cm, minimum height=2.2cm, align=center, inner sep=5pt},
+    fusebox/.style={draw=purple!75!black, fill=purple!5, thick, rounded corners=5pt, text width=14.4cm, minimum height=1.7cm, align=center, inner sep=6pt},
+    pheadbox/.style={draw=teal!75!black, fill=teal!5, thick, rounded corners=5pt, text width=6.3cm, minimum height=1.8cm, align=center, inner sep=5pt},
+    vheadbox/.style={draw=orange!80!black, fill=orange!5, thick, rounded corners=5pt, text width=6.3cm, minimum height=1.8cm, align=center, inner sep=5pt},
+    mctsbox/.style={draw=orange!85!black, fill=yellow!12!orange!8, thick, rounded corners=5pt, text width=9.8cm, minimum height=3.6cm, align=center, inner sep=7pt},
+    ctrlbox/.style={draw=red!75!black, fill=red!5, thick, rounded corners=5pt, text width=3.8cm, minimum height=3.6cm, align=center, inner sep=6pt},
+    stagebg/.style={dashed, rounded corners=8pt, line width=0.8pt},
+    stagepill/.style={font=\sffamily\bfseries\scriptsize, rounded corners=3pt, inner sep=3pt, anchor=center},
+    flowarrow/.style={-{Stealth[length=6pt, width=4.5pt]}, very thick, draw=black!75},
+    flowlabel/.style={font=\sffamily\scriptsize\bfseries, fill=white, draw=black!25, inner sep=2pt, rounded corners=2pt}
+]
+
+% STAGE I
+\node[envbox] (env) at (-4.2, 8.7) {
+    \textbf{\normalsize MuJoCo Non-Holonomic Continuous Physics}\\[2pt]
+    \scriptsize $\bullet$ \textbf{Kinematics}: $\dot{x}\sin\theta - \dot{y}\cos\theta = 0, \; \dot{\theta} = \omega$ (Unicycle)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Actuators}: Closed-Loop Heading PD Torque ($\tau_{\text{yaw}}$) + Thrust ($F_{\text{fwd}}$)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Sensing}: Native 3D Continuous Raycasting (\texttt{mj\_ray}) \& Contacts
+};
+
+\node[pfbox] (pf) at (4.2, 8.7) {
+    \textbf{\normalsize Bimodal SMC Belief Filter \& Negative Evidence}\\[2pt]
+    \scriptsize $\bullet$ \textbf{Particles}: $M = 200$ States $\mathbf{x}_t^{(m)} = (\mathbf{e}_t^{(m)}, \dot{\mathbf{e}}_t^{(m)}) \in \mathbb{R}^4$\\[1pt]
+    \scriptsize $\bullet$ \textbf{Hypotheses}: Mode 0 (linear momentum) vs.\ Mode 1 (J-hook feint)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Negative Evidence}: Falsifies Mode 0 when clear LOS sees empty space
+};
+
+\draw[flowarrow] (env.east) -- (pf.west);
+\node[font=\sffamily\scriptsize\bfseries, text=blue!90!black, align=center, above=2pt] at (0, 8.7) {Continuous Raycast $\mathbf{o}_t$\\[-1pt]\tiny(\texttt{mj\_ray} LOS, Contacts)};
+
+% STAGE II
+\node[gridbox] (grid) at (-5.2, 4.3) {
+    \textbf{\small Local Grid Encoder}\\[2pt]
+    \scriptsize $11 \times 11$ Local Occupancy Grid\\[1pt]
+    \scriptsize Ego-Centric Obstacle Patch $\mathbf{G}_{11\times 11}$\\[1pt]
+    \scriptsize $\text{Linear}(121 \to 64) + \text{LN} + \text{ReLU}$\\[2pt]
+    \scriptsize $\implies \mathbf{z}_{\text{grid}} \in \mathbb{R}^{64}$
+};
+
+\node[kinbox] (kin) at (0.0, 4.3) {
+    \textbf{\small Kinematics Encoder}\\[2pt]
+    \scriptsize State $[\tilde{\mathbf{p}}_i, \tilde{\mathbf{v}}_i, \Delta\tilde{\mathbf{p}}_j, \Delta\tilde{\mathbf{v}}_j] \in \mathbb{R}^{8}$\\[1pt]
+    \scriptsize Ego \& Relative Partner Kinematics\\[1pt]
+    \scriptsize $\text{Linear}(8 \to 32) + \text{LN} + \text{ReLU}$\\[2pt]
+    \scriptsize $\implies \mathbf{z}_{\text{kin}} \in \mathbb{R}^{32}$
+};
+
+\node[ptbox] (pointnet) at (5.2, 4.3) {
+    \textbf{\small PointNet Belief Encoder}\\[2pt]
+    \scriptsize Particle Cloud $\mathcal{B}_t \in \mathbb{R}^{200 \times 4}$\\[1pt]
+    \scriptsize Shared MLP: $4 \to 64 \to 128$ + LN\\[1pt]
+    \scriptsize Symmetric Max-Pool $\max_{m=1..200}$\\[2pt]
+    \scriptsize $\implies \mathbf{z}_{\text{belief}} \in \mathbb{R}^{128}$ (Invariant)
+};
+
+\draw[flowarrow] (env.south -| grid.north) -- node[midway, left=2pt, flowlabel] {$\mathbf{o}_i[15{:}136]$} (grid.north);
+\draw[flowarrow] ($(env.south) + (2.5, 0)$) -- ++(0, -0.8) -| node[above=2pt, pos=0.35, flowlabel] {Kinematics $\mathbf{o}_i[0{:}8]$} (kin.north);
+\draw[flowarrow] (pf.south -| pointnet.north) -- node[midway, right=2pt, flowlabel] {Particles $\mathcal{B}_t \in \mathbb{R}^{200 \times 4}$} (pointnet.north);
+
+% STAGE III
+\node[fusebox] (fusion) at (0.0, 0.3) {
+    \textbf{\normalsize Multimodal Feature Fusion Trunk}\\[2pt]
+    \scriptsize Concatenation: $\mathbf{z}_{\text{concat}} = [\mathbf{z}_{\text{belief}} \,(128\text{d}) \parallel \mathbf{z}_{\text{grid}} \,(64\text{d}) \parallel \mathbf{z}_{\text{kin}} \,(32\text{d})] \in \mathbb{R}^{224}$\\[1pt]
+    \scriptsize Fully Connected: $\text{Linear}(224 \to 256) \to \text{LayerNorm} \to \text{ReLU} \to \text{Linear}(256 \to 128) \to \text{LayerNorm} \to \text{ReLU}$\\[1pt]
+    \scriptsize $\implies$ Unified Fused Latent Representation $\mathbf{z}_{\text{fuse}} \in \mathbb{R}^{128}$
+};
+
+\draw[flowarrow] (grid.south) -- node[midway, left=2pt, flowlabel] {$\mathbf{z}_{\text{grid}} \,(64\text{d})$} ($(fusion.north) + (-5.2, 0)$);
+\draw[flowarrow] (kin.south) -- node[midway, right=2pt, flowlabel] {$\mathbf{z}_{\text{kin}} \,(32\text{d})$} (fusion.north);
+\draw[flowarrow] (pointnet.south) -- node[midway, right=2pt, flowlabel] {$\mathbf{z}_{\text{belief}} \,(128\text{d})$} ($(fusion.north) + (5.2, 0)$);
+
+\node[pheadbox] (phead) at (-3.8, -2.3) {
+    \textbf{\small Policy Prior Head $\mathbf{P}_\theta(s, a)$}\\[2pt]
+    \scriptsize $\text{Linear}(128 \to 5) \to \text{Softmax}$\\[1pt]
+    \scriptsize 5 Action Priors (N, S, W, E, Wait)\\[1pt]
+    \scriptsize $\implies \mathbf{P}_\theta(s, a) \in \Delta^5$ (PUCT Priors)
+};
+
+\node[vheadbox] (vhead) at (3.8, -2.3) {
+    \textbf{\small Value Evaluation Head $V_\phi(s)$}\\[2pt]
+    \scriptsize $\text{Linear}(128 \to 64) \to \text{ReLU} \to \text{Linear}(64 \to 1) \to \tanh$\\[1pt]
+    \scriptsize Scalar Expected Return $V_\phi(s) \in [-1, 1]$\\[1pt]
+    \scriptsize $O(1)$ Truncated Leaf Bootstrap ($D=6$)
+};
+
+\draw[flowarrow] ($(fusion.south) + (-3.8, 0)$) -- node[midway, left=2pt, flowlabel] {$\mathbf{z}_{\text{fuse}} \,(128\text{d})$} (phead.north);
+\draw[flowarrow] ($(fusion.south) + (3.8, 0)$) -- node[midway, right=2pt, flowlabel] {$\mathbf{z}_{\text{fuse}} \,(128\text{d})$} (vhead.north);
+
+% STAGE IV
+\node[mctsbox] (mcts) at (-2.0, -7.1) {
+    \textbf{\normalsize Latent Belief-Graph DAG-MCTS \& PETC Information Gating}\\[3pt]
+    \scriptsize $\bullet$ \textbf{PUCT Selection}: $a^* = \arg\max_a \big[ Q_{\text{DAG}}(u, a) + c_{\text{puct}} \mathbf{P}_\theta(u, a) \frac{\sqrt{\sum_b N(u,b)}}{1 + N(u, a)} \big]$\\[1pt]
+    \scriptsize $\bullet$ \textbf{PointNet Hashing}: Merges branches if $(I_x, I_y), \Delta\mathbf{p} \le 16\text{ px}, 1 - \mathbf{z}_1 \cdot \mathbf{z}_2 \le 0.015$ ($18.6\times$ speedup)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Bellman DAG Backup}: Separates immediate edge reward $r(u,a)$ from pooled future value-to-go\\[1pt]
+    \scriptsize $\bullet$ \textbf{PETC Gating}: Fires on $|\Delta\mathcal{S}| > 16\text{ px}$, LOS flip, path block, or bearing drift ($-36.0\%$ sims)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Macro-Stepping}: $5$ physics sub-frames per tree edge ($D=6 \implies 30$-frame tactical horizon)
+};
+
+\node[ctrlbox] (ctrl) at (5.9, -7.1) {
+    \textbf{\normalsize Intention Bus \& Control}\\[2pt]
+    \scriptsize $\mathcal{I}_i = (\mathbf{w}_i^*, \hat{\mathbf{u}}_i, t_{\text{commit}})$\\[2pt]
+    \scriptsize $\bullet$ \textbf{Deconfliction}:\\[1pt]
+    \scriptsize Repulsive barrier $R_{\text{repel}}$\\[1pt]
+    \scriptsize $\bullet$ \textbf{Pincer Bonus}:\\[1pt]
+    \scriptsize $+3.5 \sin^2(\Delta\phi/2)$\\[1pt]
+    \scriptsize $\bullet$ \textbf{MuJoCo Unicycle}:\\[1pt]
+    \scriptsize $\tau_{\text{yaw}}, F_{\text{fwd}} \implies \text{Motors}$
+};
+
+\draw[flowarrow] (phead.south) -- node[midway, left=2pt, flowlabel] {Priors $\mathbf{P}_\theta(s, a)$} (mcts.north -| phead.south);
+\draw[flowarrow] (vhead.south) -- ++(0, -0.9) -| node[above=2pt, pos=0.35, flowlabel] {Leaf Value $V_\phi(s_{\text{leaf}})$} ($(mcts.north) + (3.2, 0)$);
+\draw[flowarrow] (mcts.east) -- node[above=2pt, flowlabel] {Directive $\mathbf{w}_i^*$} (ctrl.west);
+\draw[flowarrow] (ctrl.south) -- ++(0, -0.9) -| node[above=2pt, pos=0.35, flowlabel] {Wheel Torques $(\tau_{\text{yaw}}, F_{\text{fwd}})$ \& Intention Packet $\mathcal{I}_i$ to Sim} (-8.6, -9.8) |- (env.west);
+
+\begin{scope}[on background layer]
+    \draw[stagebg, draw=blue!50!black!40, fill=blue!2] (-8.3, 7.3) rectangle (8.3, 10.7);
+    \node[stagepill, fill=blue!12, draw=blue!60!black, text=blue!85!black] at (0.0, 10.4) {\textbf{STAGE I: MUJOCO CONTINUOUS RIGID-BODY PHYSICS \& BIMODAL SMC BELIEF FILTER}};
+    \draw[stagebg, draw=green!50!black!40, fill=green!2] (-8.3, 2.9) rectangle (8.3, 6.3);
+    \node[stagepill, fill=green!12, draw=green!60!black, text=green!75!black] at (2.6, 5.85) {\textbf{STAGE II: TRI-STREAM SPATIO-TEMPORAL \& POINTNET BELIEF ENCODERS}};
+    \draw[stagebg, draw=purple!50!black!40, fill=purple!2] (-8.3, -3.5) rectangle (8.3, 1.9);
+    \node[stagepill, fill=purple!12, draw=purple!60!black, text=purple!85!black] at (2.6, 1.65) {\textbf{STAGE III: MULTIMODAL FUSION TRUNK \& DUAL EVALUATION HEADS}};
+    \draw[stagebg, draw=orange!50!black!40, fill=orange!2] (-8.3, -9.1) rectangle (8.3, -4.5);
+    \node[stagepill, fill=orange!12, draw=orange!60!black, text=orange!80!black] at (-1.3, -4.75) {\textbf{STAGE IV: LATENT DAG-MCTS, PETC GATING \& TELEOLOGICAL INTENTION BUS}};
+\end{scope}
+
+\end{tikzpicture}%
+}}%
+\caption{Complete four-stage dataflow of \textbf{IS-CD-ET-DAG-Deep-POMCP}, connecting MuJoCo 3-DOF unicycle sensing and bimodal SMC filtering (Stage~I) through tri-stream PointNet feature extraction (Stage~II), dual policy-value heads (Stage~III), and event-gated belief-graph DAG search with intention sharing (Stage~IV).}
+\label{fig:full_architecture}
+\end{figure}
+
+\section{Tri-Stream Feature Encoders and Permutation-Invariant PointNet}
+Concatenating raw obstacle grids, hunter velocities, and $800$ particle coordinates into one wide MLP mixes incompatible invariances and overfits to map indices. Instead, \texttt{DeepPOMCPNet} processes each sensory stream separately using Layer Normalization \cite{ba2016layernorm} (which stabilizes small-batch online inference without BatchNorm's running-mean drift):
+
+\begin{enumerate}
+    \item \textbf{Local Occupancy Grid Encoder ($\mathbf{z}_{\text{grid}} \in \mathbb{R}^{64}$):} Slices indices $\mathbf{o}_{i,t}[15{:}136] \in \{0, 1\}^{121}$ representing the $11 \times 11$ local obstacle patch around hunter $i$ and maps it via:
+    \begin{equation}
+        \mathbf{z}_{\text{grid}} = \operatorname{ReLU}\!\big(\operatorname{LayerNorm}(\mathbf{W}_g\,\mathbf{o}_{i,t}[15{:}136] + \mathbf{b}_g)\big) \in \mathbb{R}^{64}
+        \label{eq:grid_enc}
+    \end{equation}
+    Because $\mathbf{G}_{11\times 11}$ moves with the robot and encodes only local doorway clearances within $\pm 55\text{ px}$, weights learned on six training presets transfer directly to unseen procedural mazes without retraining.
+    \item \textbf{Multi-Agent Relative Kinematics Encoder ($\mathbf{z}_{\text{kin}} \in \mathbb{R}^{32}$):} Slices $\mathbf{o}_{i,t}[0{:}8] = [\tilde{\mathbf{p}}_i, \tilde{\mathbf{v}}_i, \Delta\tilde{\mathbf{p}}_j, \Delta\tilde{\mathbf{v}}_j]^\top \in \mathbb{R}^8$ and computes:
+    \begin{equation}
+        \mathbf{z}_{\text{kin}} = \operatorname{ReLU}\!\big(\operatorname{LayerNorm}(\mathbf{W}_k\,\mathbf{o}_{i,t}[0{:}8] + \mathbf{b}_k)\big) \in \mathbb{R}^{32}
+        \label{eq:kin_enc}
+    \end{equation}
+    Passing partner pose and velocity \textit{relative} to hunter $i$ ($\Delta\tilde{\mathbf{p}}_j = (\mathbf{p}_j - \mathbf{p}_i)/[W, H]$) tells the network whether the ally already flanks the opposite side, while leaving high-rate unicycle yaw alignment $\theta_i$ to the $100\text{ Hz}$ PD servo in Eq.~\eqref{eq:pd_yaw} so a single 2D-trained checkpoint drives both Pygame and MuJoCo robots unchanged.
+    \item \textbf{Permutation-Invariant PointNet Belief Encoder ($\mathbf{z}_{\text{belief}} \in \mathbb{R}^{128}$):} Ingests the unordered $M \times 4$ normalized particle array $\mathbf{X}_t = [\mathbf{x}_t^{(1)}, \dots, \mathbf{x}_t^{(200)}]^\top \in \mathbb{R}^{200 \times 4}$. Every particle passes independently through identical shared linear weights $(\mathbf{W}_1 \in \mathbb{R}^{64\times 4}, \mathbf{W}_2 \in \mathbb{R}^{128\times 64})$, followed by channel-wise symmetric max-pooling across the $M = 200$ particle axis (\texttt{pointnet\_encoder.py}):
+    \begin{align}
+        \mathbf{h}_1^{(m)} &= \operatorname{ReLU}\!\big(\operatorname{LayerNorm}(\mathbf{W}_1 \mathbf{x}_t^{(m)} + \mathbf{b}_1)\big) \in \mathbb{R}^{64} \label{eq:pn_l1} \\
+        \mathbf{h}_2^{(m)} &= \operatorname{ReLU}\!\big(\operatorname{LayerNorm}(\mathbf{W}_2 \mathbf{h}_1^{(m)} + \mathbf{b}_2)\big) \in \mathbb{R}^{128} \label{eq:pn_l2} \\
+        \mathbf{z}_{\text{belief}, c} &= \max_{m \in \{1, \dots, 200\}} h_{2, c}^{(m)}, \qquad c = 1, \dots, 128 \label{eq:pn_max}
+    \end{align}
+    For cosine transposition hashing inside DAG-MCTS, $\mathbf{z}_{\text{belief}}$ is additionally unit-normalized ($\hat{\mathbf{z}}_{\text{belief}} = \mathbf{z}_{\text{belief}} / \|\mathbf{z}_{\text{belief}}\|_2$).
+\end{enumerate}
+
+\subsection{Why Symmetric Max-Pooling Beats Mean Pooling at T-Junctions}
+Two mathematical properties justify Eq.~\eqref{eq:pn_max}. First, for any permutation bijection $\sigma \in S_{200}$ induced when systematic resampling shuffles particle row indices, $\max_m h_{2,c}^{(\sigma(m))} = \max_m h_{2,c}^{(m)}$ holds identically; row order cannot alter network priors by a single bit \cite{zaheer2017deep, qi2017pointnet}. Second, consider what happens at \texttt{bimodal\_fork} (Fig.~\ref{fig:bimodal_tfork}), where $100$ particles travel through the upper passage ($y \approx 180\text{ px}$) and $100$ travel through the lower passage ($y \approx 420\text{ px}$). Mean pooling averages both activations, dragging the summary toward $y = 300\text{ px}$ right inside the central masonry block. Channel-wise max-pooling instead retains the envelope of active spatial detectors from \textit{both} corridors simultaneously---recording high activation on ``north-branch occupied'' channels and high activation on ``south-branch occupied'' channels at the same time.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{bimodal_belief_bifurcation.jpg}
+\caption{Time-lapse of an occluded T-junction split in \texttt{bimodal\_fork}: (a) at $t=100$, the evader reaches the central divider; (b) at $t=200$, the $200$-particle cloud bifurcates cleanly into north and south branches while the heuristic Gaussian mean $\bar{b}$ (orange cross) lands inside the solid wall; (c) at $t=300$, PointNet max-pooling preserves both modes so Hunters 1 and 2 split to seal both exits.}
+\label{fig:bimodal_tfork}
+\end{figure}
+
+\section{Multimodal Fusion, Dual Heads, and Macro-Stepped Depth-6 PUCT}
+The three stream embeddings concatenate into $\mathbf{z}_{\text{concat}} = [\mathbf{z}_{\text{belief}}^\top \parallel \mathbf{z}_{\text{grid}}^\top \parallel \mathbf{z}_{\text{kin}}^\top]^\top \in \mathbb{R}^{224}$ and pass through a two-stage trunk ($224 \to 256 \to 128$ with LayerNorm and ReLU) to form $\mathbf{z}_{\text{fuse}} \in \mathbb{R}^{128}$. Two lightweight heads branch off $\mathbf{z}_{\text{fuse}}$:
+\begin{align}
+    \mathbf{P}_\theta(s, \cdot) &= \operatorname{Softmax}\!\big(\mathbf{W}_p\,\mathbf{z}_{\text{fuse}} + \mathbf{b}_p\big) \in \Delta^5 \label{eq:policy_head} \\
+    V_\phi(s) &= \tanh\!\Big(\mathbf{W}_{v2}\,\operatorname{ReLU}(\mathbf{W}_{v1}\,\mathbf{z}_{\text{fuse}} + \mathbf{b}_{v1}) + b_{v2}\Big) \in [-1, +1] \label{eq:value_head}
+\end{align}
+where $\mathbf{W}_{v1} \in \mathbb{R}^{64 \times 128}$ gives the value head extra nonlinear capacity to distinguish trapped corners from open pincer setups.
+
+Inside online search (Fig.~\ref{fig:puct_interaction}), UCB1 is replaced by Predictor Upper Confidence Bound (PUCT) selection \cite{silver2017mastering}:
+\begin{equation}
+    a^* = \arg\max_{a \in \{0,\dots,4\}} \left[ Q_{\text{DAG}}(u, a) + c_{\text{puct}}\,\mathbf{P}_\theta(u, a)\, \frac{\sqrt{\sum_{b=0}^{4} N(u, b)}}{1 + N(u, a)} \right]
+    \label{eq:puct_dag}
+\end{equation}
+with $c_{\text{puct}} = 1.25\text{--}1.50$. Two practical engineering choices keep this search sub-millisecond:
+\begin{itemize}
+    \item \textbf{5-Frame Action Macro-Stepping:} Rather than advancing physics by a single $16.6\text{ ms}$ frame per tree level---which barely moves the hunter $5\text{ px}$---each tree edge steps \texttt{DeepSimulationState.step\_multi} forward for $5$ consecutive physics sub-frames under the chosen impulse. Consequently, a compact tree cutoff of $D = 6$ spans $6 \times 5 = 30$ physical frames ($0.5\text{ s}$ of corridor travel, roughly $150\text{ px}$) while shrinking worst-case branching from $5^{30}$ down to $5^6$.
+    \item \textbf{Cutoff Knee at $D=6$:} Sweeping cutoff depth across $D \in \{2, 4, 6, 8, 12, 16\}$ (\texttt{depth\_ablation\_results.csv}, plotted in Fig.~\ref{fig:depth_pareto}) confirmed that capture rate already saturates at $100.0\%$ on standard mazes, whereas $D=6$ sits at the latency-efficiency knee ($0.588\text{ ms}$ step latency, $385.2$-step mean TTC vs.\ $434.6$ steps at $D=4$), giving enough horizon to clear U-trap corners without paying depth-$16$ node overhead.
+\end{itemize}
+
+\begin{figure}[!htbp]
+\centering
+{\linespread{1.0}%
+\def\normalsize{\fontsize{10}{12}\selectfont}%
+\def\small{\fontsize{9}{11}\selectfont}%
+\def\footnotesize{\fontsize{8}{9.5}\selectfont}%
+\def\scriptsize{\fontsize{7}{8}\selectfont}%
+\def\tiny{\fontsize{5}{6}\selectfont}%
+\normalsize
+\resizebox{0.98\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    nnbox/.style={draw=blue!70!black, fill=blue!4, thick, rounded corners=5pt, text width=5.4cm, minimum height=1.35cm, align=center, inner sep=5pt},
+    trunkbox/.style={draw=purple!70!black, fill=purple!4, thick, rounded corners=5pt, text width=5.4cm, minimum height=1.35cm, align=center, inner sep=5pt},
+    polbox/.style={draw=teal!75!black, fill=teal!5, thick, rounded corners=5pt, text width=5.4cm, minimum height=1.75cm, align=center, inner sep=5pt},
+    valbox/.style={draw=red!75!black, fill=red!4, thick, rounded corners=5pt, text width=5.4cm, minimum height=1.75cm, align=center, inner sep=5pt},
+    selbox/.style={draw=teal!75!black, fill=teal!4, thick, rounded corners=5pt, text width=6.1cm, minimum height=2.15cm, align=center, inner sep=6pt},
+    expbox/.style={draw=red!75!black, fill=red!4, thick, rounded corners=5pt, text width=6.1cm, minimum height=2.45cm, align=center, inner sep=6pt},
+    actbox/.style={draw=blue!75!black, fill=blue!4, thick, rounded corners=5pt, text width=6.1cm, minimum height=1.65cm, align=center, inner sep=6pt},
+    panelbg/.style={thick, rounded corners=8pt},
+    panelpill/.style={font=\sffamily\footnotesize\bfseries, rounded corners=3pt, inner xsep=6pt, inner ysep=3pt},
+    bridgepill/.style={font=\sffamily\scriptsize\bfseries, fill=white, rounded corners=3pt, inner xsep=4pt, inner ysep=2.5pt, align=center},
+    flow/.style={-{Stealth[length=6pt, width=4.5pt]}, very thick}
+]
+
+% ================= LEFT PANEL: DeepPOMCPNet =================
+\node[nnbox] (inp) at (-4.6, 3.85) {
+    \textbf{\small INPUT: Ego-Centric Belief State}\\[2pt]
+    \scriptsize Particle cloud $\mathcal{B}_t \in \mathbb{R}^{200\times 4}$ \;|\; $11\times 11$ wall grid $\mathbf{G}$\\
+    \scriptsize Relative two-agent kinematics $\mathbf{o}_i[0{:}8] \in \mathbb{R}^8$
+};
+
+\node[trunkbox] (trunk) at (-4.6, 1.90) {
+    \textbf{\small Tri-Stream PointNet \& Fusion Trunk}\\[2pt]
+    \scriptsize $\mathbf{z}_{\text{belief}}\,(128\text{d}) \parallel \mathbf{z}_{\text{grid}}\,(64\text{d}) \parallel \mathbf{z}_{\text{kin}}\,(32\text{d})$\\
+    \scriptsize $\text{Linear}(224\to 256\to 128) + \text{LN} + \text{ReLU} \implies \mathbf{z}_{\text{fuse}} \in \mathbb{R}^{128}$
+};
+
+\node[polbox] (phead) at (-4.6, -0.35) {
+    \textbf{\small OUTPUT 1: Policy Prior Head $\mathbf{P}_\theta(s, a)$}\\[2pt]
+    \scriptsize $\text{Linear}(128\to 5)\to\text{Softmax}$ over $\{\text{N, S, W, E, Wait}\}$\\[2pt]
+    \scriptsize \textit{``Spatial Intuition''}: prunes wall-bound branches\\
+    \scriptsize immediately at low visit counts ($N \approx 0$)
+};
+
+\node[valbox] (vhead) at (-4.6, -2.85) {
+    \textbf{\small OUTPUT 2: Value Head $V_\phi(s)$}\\[2pt]
+    \scriptsize $\text{Linear}(128\to 64)\to\text{ReLU}\to\text{Linear}(64\to 1)\to\tanh$\\[2pt]
+    \scriptsize \textit{``Leaf Judgment''}: scalar return $V_\phi(s) \in [-1, +1]$\\
+    \scriptsize scores truncated leaves in $O(1)$ without rollouts
+};
+
+% Internal Left-Panel Arrows (planar, zero overlap)
+\draw[flow, draw=black!75] (inp.south) -- (trunk.north);
+\draw[flow, draw=teal!75!black] (trunk.south) -- (phead.north);
+\draw[flow, draw=red!75!black] (trunk.west) -- ++(-0.45, 0) |- (vhead.west);
+
+% ================= RIGHT PANEL: Online DAG-MCTS =================
+\node[selbox] (sel) at (4.8, 3.25) {
+    \textbf{\small A. Selection: Prior-Guided PUCT}\\[3pt]
+    \scriptsize $a^* = \arg\max_{a}\!\left[ Q_{\text{DAG}}(u, a) + c_{\text{puct}}\,\mathbf{P}_\theta(u, a)\,\dfrac{\sqrt{\sum_b N(u,b)}}{1 + N(u, a)} \right]$\\[3pt]
+    \scriptsize $\bullet$ High priors explored first; wall moves ignored early\\
+    \scriptsize $\bullet$ Low visit count $N$ keeps $\mathbf{P}_\theta$ dominant initially
+};
+
+\node[expbox] (exp) at (4.8, 0.05) {
+    \textbf{\small B. Expansion, $O(1)$ Leaf Eval \& DAG Backup}\\[2pt]
+    \scriptsize $\bullet$ $5$-frame macro-step to depth cutoff $D = 6$ ($30$ frames)\\[1pt]
+    \scriptsize $\bullet$ Merge transpositions via PointNet cosine ($\le 0.015$)\\[1pt]
+    \scriptsize $\bullet$ \textbf{Zero random rollouts:} bootstrap $v_{\text{boot}} = 5.0\,V_\phi(s_{\text{leaf}})$\\[1pt]
+    \scriptsize $\bullet$ Backpropagate $N(u,a)$, $R_{\text{sum}}(u,a)$, and $Q_{\text{DAG}}(u,a)$
+};
+
+\node[actbox] (act) at (4.8, -2.85) {
+    \textbf{\small C. Action Commit \& Low-Level Control}\\[2pt]
+    \scriptsize Select $a^* = \arg\max_a N(\text{root}, a)$ after $N_{\text{sims}} = 20$ sims\\[2pt]
+    \scriptsize Dispatch waypoint $\mathbf{w}_i^*$ to Intention Bus $\mathcal{I}_i$ and\\
+    \scriptsize MuJoCo PD heading servo ($\tau_{\text{yaw}}, F_{\text{fwd}}$)
+};
+
+\draw[flow, draw=black!75] (sel.south) -- (exp.north);
+\draw[flow, draw=black!75] (exp.south) -- (act.north);
+
+% ================= CENTER BRIDGE ARROWS (NON-CROSSING) =================
+% Arrow 1: Policy Head -> PUCT Selection (routed along x = -0.55)
+\draw[flow, draw=teal!75!black] (phead.east) -- (-0.55, -0.35) |- (sel.west);
+\node[bridgepill, draw=teal!75!black, text=teal!80!black] at (-0.55, 1.75) {\textbf{1. Priors} $\mathbf{P}_\theta(s,a)$\\guide PUCT};
+
+% Arrow 2: Value Head -> Leaf Eval & Backup (routed along x = +0.55)
+\draw[flow, draw=red!75!black] (vhead.east) -- (0.55, -2.85) |- (exp.west);
+\node[bridgepill, draw=red!75!black, text=red!80!black] at (0.55, -1.55) {\textbf{2. Value} $V_\phi(s_{\text{leaf}})$\\replaces rollouts};
+
+% ================= BACKGROUND CARDS & HEADERS =================
+\begin{scope}[on background layer]
+    \draw[panelbg, draw=purple!65!black, fill=purple!3] (-8.25, -4.15) rectangle (-1.55, 5.45);
+    \node[panelpill, fill=purple!12, draw=purple!70!black, text=purple!85!black] at (-4.9, 5.05) {1. \texttt{DeepPOMCPNet} (Neural Intuition \& Value)};
+
+    \draw[panelbg, draw=orange!80!black, fill=orange!3] (1.45, -4.15) rectangle (8.25, 5.45);
+    \node[panelpill, fill=orange!14, draw=orange!80!black, text=orange!85!black] at (4.85, 5.05) {2. Online DAG-MCTS Lookahead ($D=6, N=20$)};
+\end{scope}
+
+\end{tikzpicture}%
+}}%
+\caption{Interaction between \texttt{DeepPOMCPNet} and online lookahead: policy priors $\mathbf{P}_\theta(s,a)$ steer PUCT away from wall collisions immediately at low visit counts, while value predictions $V_\phi(s_{\text{leaf}})$ replace $40$-step random rollouts with an $O(1)$ bootstrap.}
+\label{fig:puct_interaction}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.96\textwidth]{depth_pareto_curve.jpg}
+\caption{Depth truncation sweep ($D \in \{2, 4, 6, 8, 12, 16\}$) evaluating planning latency per step and mean time-to-capture. Truncating macro-stepped PUCT at $D = 6$ keeps inference near $0.53\text{--}0.59\text{ ms}$ while preserving full corridor-rounding lookahead.}
+\label{fig:depth_pareto}
+\end{figure}
+
+\section{Offline MCTS Teacher Distillation and Balanced Adversarial Curriculum}
+Unlike symmetric two-player board games where one network plays both black and white, pursuit-evasion pits a cooperative hunter team against an asymmetric evader with totally different sensors and objectives. Training \texttt{DeepPOMCPNet} via naive tabula-rasa self-play wastes millions of episodes waiting for random hunters to stumble into captures. Instead, we train $(\theta, \phi)$ via \textbf{offline MCTS teacher distillation} (\texttt{generate\_adversarial\_dataset.py} and \texttt{train\_pointnet.py}):
+
+\begin{enumerate}
+    \item \textbf{Teacher Rollout Collection:} An offline expert running \texttt{HeuristicPOMCPPolicy} with a heavy compute budget ($N_{\text{sims}} = 120$, $D_{\max} = 35$, unconstrained by real-time frame limits) plays $500$ episodes distributed evenly across all six arena presets against \texttt{StrategicAdversarialEvader}. Every $30$ steps (staggered by $15$ steps between Hunters 0 and 1) whenever $\mathcal{B}_t$ is active, we record $(\mathbf{X}_t, \mathbf{o}_{i,t}[0{:}8], \mathbf{o}_{i,t}[15{:}136])$ alongside the teacher's normalized root visit distribution:
+    \begin{equation}
+        \bm{\pi}_{\text{target}}(a) = \frac{N_{\text{teacher}}(\text{root}, a)}{\sum_{b=0}^{4} N_{\text{teacher}}(\text{root}, b)} \in \Delta^5
+        \label{eq:pi_target}
+    \end{equation}
+    \item \textbf{Retrospective Discounted Value Targets:} Because capture outcome is unknown mid-chase, transitions stay in an episode buffer until termination at step $T$. Setting $r_{\text{final}} = +1.0$ if captured and $-1.0$ on timeout ($T = 1500$), each stored step $t$ receives discounted return:
+    \begin{equation}
+        v_{\text{target}}(t) = r_{\text{final}} \cdot \gamma_{\text{ep}}^{\,T - t - 1}, \qquad \gamma_{\text{ep}} = 0.99
+        \label{eq:v_target}
+    \end{equation}
+    Discounting by $0.99^{T-t-1}$ breaks ties between slow captures and fast captures: catching the target in $50$ steps yields $+0.61$, whereas dragging the chase out to $400$ steps decays to $+0.018$.
+    \item \textbf{50/50 Balanced Curriculum and Multi-Task Optimization:} Training solely on adversarial evader logs softens open-field pursuit speed, whereas training solely on standard raycast logs leaves the value head blind to occlusion shadows. In \texttt{train\_pointnet.py}, we subsample equal counts from the standard dataset (\texttt{deep\_pomcp\_dataset.npz}) and the adversarial dataset (\texttt{adversarial\_dataset.npz}), split $85\% / 15\%$ into training and validation sets, and minimize the joint cross-entropy and MSE objective over $60$ epochs using Adam \cite{kingma2015adam} ($\text{lr} = 10^{-3}$, batch size $512$, \texttt{ReduceLROnPlateau} factor $0.5$ with patience $5$, and gradient norm clipping at $1.0$):
+    \begin{equation}
+        \mathcal{L}_{\text{total}}(\theta, \phi) = -\sum_{a=0}^{4} \pi_{\text{target}}(a)\log \mathbf{P}_\theta(s, a) + \alpha_{\text{val}}\big(V_\phi(s) - v_{\text{target}}\big)^2, \qquad \alpha_{\text{val}} = 1.0
+        \label{eq:train_loss}
+    \end{equation}
+\end{enumerate}
+Once validation loss converges, \texttt{deep\_pomcp\_weights\_v2.pth} is frozen across all unseen-map, switch-door, and MuJoCo physics benchmarks.
+
+\section{Latent Belief-Graph POMCP (DAG-MCTS) via PointNet Hashing}
+Even at $D = 6$, standard tree search duplicates work whenever reordered cardinal impulses reach the same physical spot and belief cloud. Executing \texttt{[North, East]} versus \texttt{[East, North]} from root $\mathbf{p}_i$ lands on essentially the same coordinates $(x + \Delta x, y - \Delta y)$ after $10$ sub-frames; in a strict tree, simulations split across both branches and neither branch reaches depth $6$ under a tight $N_{\text{sims}} = 20$ budget.
+
+We convert the search tree into a \textbf{Latent Belief-Graph DAG} using \texttt{LatentBeliefTranspositionTable}. To keep per-node hashing sub-microsecond in Python/NumPy, a strided $32$-particle sub-cloud is passed through cached NumPy weights (\texttt{FastPointNet}) at each newly expanded edge.
+
+\begin{definition}[Continuous Belief-Graph Transposition Criterion]
+\label{def:dag_merge}
+Two simulated histories $h_1, h_2$ at identical macro-depth $d \ge 2$ merge into a single shared \texttt{DAGBeliefNode} $w$ if and only if all three conditions hold simultaneously:
+\begin{enumerate}
+    \item \textbf{Net Impulse Multiset Equality:} Equal cumulative integer step displacements $(I_x, I_y) = \sum_{k=0}^{d-1} \Delta\mathbf{I}(a_k^{(1)}) = \sum_{k=0}^{d-1} \Delta\mathbf{I}(a_k^{(2)})$;
+    \item \textbf{Physical Hunter Proximity:} $\|\mathbf{p}_H^{(1)} - \mathbf{p}_H^{(2)}\|_2 \le \tau_{\text{pos}} = 16.0\text{ px}$ (accounting for nonlinear drag $0.95^5$ differences when wall slides occur);
+    \item \textbf{PointNet Belief Cosine Similarity:}
+    \begin{equation}
+        1 - \hat{\mathbf{z}}_{\text{belief}}^{(1)} \cdot \hat{\mathbf{z}}_{\text{belief}}^{(2)} \le \tau_z = 0.015 \quad \Longleftrightarrow \quad \cos\!\big(\mathbf{z}_1, \mathbf{z}_2\big) \ge 0.985
+        \label{eq:cosine_hash}
+    \end{equation}
+\end{enumerate}
+\end{definition}
+
+Indexing the hash table first by exact integer key $(d, I_x, I_y)$ restricts cosine dot products to at most one or two candidate nodes in the same spatial bucket, requiring $4.22\ \mu\text{s}$ per 200-particle lookup versus $78.4\ \mu\text{s}$ for Sinkhorn Optimal Transport \cite{cuturi2013sinkhorn} ($18.6\times$ faster).
+
+\subsection{Preventing Prefix-Reward Contamination via Horizon-Normalized Bellman Backup}
+Merging two parent edges $(u_1, a_1) \to w$ and $(u_2, a_2) \to w$ introduces a subtle bug if nodes store cumulative root-to-leaf returns: suppose path $1$ grazed a wall ($r_1 = -8.0$) on its way into $w$, whereas path $2$ took a clean hallway ($r_2 = +0.4$) into $w$. Pooling raw root returns inside $w$ would unfairly drag down $Q(u_2, a_2)$.
+
+In \texttt{belief\_graph\_pomcp.py} (Algorithm~\ref{alg:dag_mcts}), we decouple immediate edge transitions from downstream value-to-go and normalize across variable expansion depths:
+\begin{itemize}
+    \item Each parent edge $(u, a)$ stores its own visit count $N(u, a)$, cumulative immediate step reward $R_{\text{sum}}(u, a)$, and edge value accumulator $W_{\text{edge}}(u, a)$, while shared node $w$ pools strictly future value-to-go $V_{\text{pooled}}(w)$ from depth $d$ onward.
+    \item Along a traversed path of length $L$, suffix step rewards are normalized by geometric discount weight $Z_k = \sum_{j=0}^{k} \gamma^j$ before adding the scaled neural leaf bootstrap $v_{\text{boot}} = 5.0\,V_\phi(\text{root})$:
+    \begin{equation}
+        G_k = \frac{\sum_{j=0}^{k} \gamma^j r_{L - k + j}}{\sum_{j=0}^{k} \gamma^j} + v_{\text{boot}}, \qquad
+        Q_{\text{DAG}}(u, a) = (1 - \lambda)\,\frac{W_{\text{edge}}(u, a)}{N(u, a)} + \lambda\Big(\bar{r}(u, a) + \gamma V_{\text{pooled}}(w)\Big)
+        \label{eq:dag_bellman}
+    \end{equation}
+    with pooling blend $\lambda = 0.30$. Dividing by $Z_k$ keeps a depth-$2$ edge and a depth-$5$ edge on the exact same numerical reward scale, so setting unvisited action prior value $Q_0 = 0.0$ cleanly encourages breadth-first inspection of high-prior actions without horizon bias.
+\end{itemize}
+
+\begin{algorithm}[!t]
+\caption{Latent Belief-Graph POMCP (DAG-MCTS)}
+\label{alg:dag_mcts}
+\small
+\begin{algorithmic}[1]
+\Require Particle cloud $\mathcal{B}_t \in \mathbb{R}^{200\times 4}$, observation $\mathbf{o}_{i,t}$, budget $N_{\text{sims}}$, cutoff $D = 6$, partner intent $\mathcal{I}_j$
+\Ensure Selected macro-directive $a^* \in \{0, 1, 2, 3, 4\}$
+\State Query \texttt{DeepPOMCPNet}: $(\mathbf{P}_\theta, V_\phi) \leftarrow f_{\theta,\phi}(\mathcal{B}_t, \mathbf{o}_{i,t}[0{:}8], \mathbf{o}_{i,t}[15{:}136])$
+\State Extract strided sub-cloud $\tilde{\mathcal{B}}_0$; compute $\hat{\mathbf{z}}_0 \leftarrow \texttt{FastPointNet}(\tilde{\mathcal{B}}_0)$
+\State Initialize hash table $\mathcal{T}_{\text{DAG}} \leftarrow \emptyset$ and root node $u_0 \leftarrow \mathcal{T}_{\text{DAG}}.\texttt{find\_or\_create}(0, (0,0), \mathbf{p}_i, \hat{\mathbf{z}}_0, \mathbf{P}_\theta)$
+\For{$s = 1$ \textbf{to} $N_{\text{sims}}$}
+    \State Sample root hypothesis $(\mathbf{e}_0, \dot{\mathbf{e}}_0) \sim \mathcal{B}_t$; initialize $u \leftarrow u_0$, $\tilde{\mathcal{B}} \leftarrow \tilde{\mathcal{B}}_0$, $(I_x, I_y) \leftarrow (0, 0)$, $d \leftarrow 0$, $\mathcal{P} \leftarrow []$
+    \While{$d < D$}
+        \State Select $a \leftarrow \arg\max_{a'} \big[ Q_{\text{DAG}}(u, a') + c_{\text{puct}}\mathbf{P}_\theta(u, a')\frac{\sqrt{\sum_b N(u,b)}}{1 + N(u, a')} \big]$
+        \State Step $5$-frame macro-physics: $(r_{\text{sim}}, \text{done}) \leftarrow \texttt{step\_multi}(a, \text{frames}=5)$
+        \State Compute shaping $r \leftarrow r_{\text{sim}} + r_{\text{prog}} + r_{\text{wall}} + R_{\text{intent}}(\mathcal{I}_j)$
+        \State Update $(I_x, I_y) \leftarrow (I_x, I_y) + \Delta\mathbf{I}(a)$; $d \leftarrow d + 1$; propagate $\tilde{\mathcal{B}} \leftarrow \texttt{PropSubCloud}(\tilde{\mathcal{B}})$
+        \If{$a \in u.\texttt{children}$}
+            \State $w \leftarrow u.\texttt{children}[a]$
+        \Else
+            \State $\hat{\mathbf{z}} \leftarrow \texttt{FastPointNet}(\tilde{\mathcal{B}})$
+            \State $w \leftarrow \mathcal{T}_{\text{DAG}}.\texttt{find\_or\_create}(d, (I_x, I_y), \mathbf{p}_H, \hat{\mathbf{z}}, \mathbf{P}_\theta)$ \Comment{Merges if $\Delta\mathbf{p} \le 16$, $1 - \hat{\mathbf{z}}\cdot\hat{\mathbf{z}}_w \le 0.015$}
+            \State $u.\texttt{children}[a] \leftarrow w$; append $(u, a)$ to $w.\texttt{parents}$
+        \EndIf
+        \State Append $(u, a, w, r)$ to $\mathcal{P}$; $u \leftarrow w$
+        \If{$\text{done}$ \textbf{or not} $u.\texttt{expanded}$}
+            \State $u.\texttt{expanded} \leftarrow \text{True}$; \textbf{break}
+        \EndIf
+    \EndWhile
+    \State Set $v_{\text{boot}} \leftarrow 5.0\,V_\phi$; increment $u.\texttt{visits}$ and $u.\texttt{future\_val} \mathrel{+}= v_{\text{boot}}$
+    \State $S_{\text{num}} \leftarrow 0$, $S_{\text{den}} \leftarrow 0$
+    \For{$(u_p, a_p, w_c, r_p)$ \textbf{in} $\operatorname{reversed}(\mathcal{P})$}
+        \State $S_{\text{num}} \leftarrow r_p + \gamma S_{\text{num}}$; \quad $S_{\text{den}} \leftarrow 1 + \gamma S_{\text{den}}$; \quad $G \leftarrow (S_{\text{num}} / S_{\text{den}}) + v_{\text{boot}}$
+        \State Update $N(u_p, a_p) \mathrel{+}= 1$, $R_{\text{sum}}(u_p, a_p) \mathrel{+}= r_p$, $W_{\text{edge}}(u_p, a_p) \mathrel{+}= G$, and pooled $V_{\text{pooled}}(u_p)$
+    \EndFor
+\EndFor
+\State \Return $a^* = \arg\max_{a} N(u_0, a)$
+\end{algorithmic}
+\end{algorithm}
+
+\section{Periodic Event-Triggered Control (PETC) Information Gate}
+Our Phase-I TDM scheduler called MCTS blindly every $30$ frames, wasting cycles when following a straight hallway and reacting up to half a second late when an evader ducked behind a doorway. Replacing fixed TDM with \textbf{Periodic Event-Triggered Control (PETC)} \cite{tabuada2007event, heemels2012introduction} (\texttt{\_evaluate\_event\_trigger} in \texttt{belief\_graph\_pomcp.py}) checks lightweight $O(1)$ sensory conditions at candidate instants $(t + \phi_i) \bmod 15 = 0$ (staggered by $\phi_0 = 0, \phi_1 = 7$ frames) and fires DAG-MCTS if and only if the binary trigger $\sigma_i(t) \in \{0, 1\}$ evaluates to $1$:
+\begin{equation}
+    \sigma_i(t) = \mathbb{I}\!\Big( \mathcal{E}_{\text{init}} \lor \mathcal{E}_{\text{LOS}} \lor \mathcal{E}_{\text{path}} \lor \mathcal{E}_{\text{disp}} \lor \mathcal{E}_{\text{bear}} \lor \mathcal{E}_{\text{sync}} \Big)
+    \label{eq:petc_gate}
+\end{equation}
+Each boolean clause monitors a concrete physical or epistemic change since hunter $i$'s last replanning step $t_{\text{last}}$:
+\begin{itemize}
+    \item \textbf{Path Depletion ($\mathcal{E}_{\text{init}}$):} No active plan exists yet, or fewer than $3$ waypoints remain in hunter $i$'s local $A^*$ queue.
+    \item \textbf{Visibility Edge ($\mathcal{E}_{\text{LOS}}$):} Line-of-sight flipped ($\mathbb{I}_{\text{LOS},i}(t) \neq \mathbb{I}_{\text{LOS},i}(t_{\text{last}})$), or counter-deception is active inside the critical $65$-step post-occlusion feint window.
+    \item \textbf{Obstacle Geometry Conflict ($\mathcal{E}_{\text{path}}$):} Any of the next $3$ queued waypoints comes within $6.0\text{ px}$ of a static wall or a newly closed dynamic switch-gate.
+    \item \textbf{Belief Dispersion Spike ($\mathcal{E}_{\text{disp}}$):} Particle spread $\mathcal{S}(\mathcal{B}_t) = \operatorname{mean}(\bm{\sigma}_B)$ shifted by $|\mathcal{S}(\mathcal{B}_t) - \mathcal{S}(\mathcal{B}_{t_{\text{last}}})| > 16.0\text{ px}$, signaling either rapid cloud expansion behind a fork or sudden collapse upon partner sighting.
+    \item \textbf{Bearing Drift or Tactical Proximity ($\mathcal{E}_{\text{bear}}$):} Either hunter $i$ enters the $175.0\text{ px}$ terminal pincer zone ($\|\mathbf{p}_i - \bm{\mu}_B\|_2 \le 175\text{ px}$), the belief centroid jumped $\|\bm{\mu}_B(t) - \bm{\mu}_B(t_{\text{last}})\|_2 > 32.0\text{ px}$, or cosine alignment between committed waypoint $\mathbf{w}_i^* - \mathbf{p}_i$ and current belief vector $\bm{\mu}_B - \mathbf{p}_i$ dropped below $0.82$ ($> 34.9^\circ$ angular drift).
+    \item \textbf{Watchdog Heartbeat ($\mathcal{E}_{\text{sync}}$):} At least $t - t_{\text{last}} \ge 45$ steps have elapsed without replanning, bounding worst-case open-loop drift.
+\end{itemize}
+Whenever $\sigma_i(t) = 0$ (\texttt{IDLE\_SUPPRESSED}), the hunter holds its committed path via Zero-Order Hold (ZOH), cutting redundant MCTS invocations by $36.0\%$--$39.4\%$ while keeping full reaction speed at visibility boundaries.
+\clearpage
+
+% ========================================================
+% CHAPTER 5: COUNTER-DECEPTION, CAUSAL COOPERATIVE SACRIFICE, AND TELEOLOGICAL INTENTION SHARING
+% ========================================================
+\chapter{Counter-Deception, Causal Cooperative Sacrifice, and Teleological Intention Sharing}
+
+\section{Level-2 Counter-Deceptive Bimodal Filter and Negative Visual Evidence}
+Fast neural lookahead and DAG compression still trust whatever particle distribution the perception layer hands them. Against Tier~3 targets (\texttt{DeceptiveFeintingEvader}), standard kinematic particle drift walks straight into a trap: the evader sprints past a pillar at speed $\mathbf{v}_{\text{entry}}$, breaks visual contact, and immediately snaps back $135^\circ$--$180^\circ$ behind the obstacle while all $200$ momentum particles keep coasting down the empty hallway. Both hunters chase ghosts until the timer runs out.
+
+We counter occluded J-hook baiting inside \texttt{\_apply\_counter\_deception} (\texttt{belief\_graph\_pomcp.py}) without touching a single ground-truth evader coordinate. Everything runs off two observable facts: where the target was last seen entering shadow, and what empty corridors the hunters can currently see.
+
+\subsection{Occlusion Anchoring and Bayesian Negative-Sighting Culling}
+On every frame with active visual contact ($\mathbb{I}_{\text{LOS}} = 1$), the filter updates an occlusion-entry anchor $(\mathbf{p}_{\text{anchor}}, \mathbf{v}_{\text{anchor}})$ from the observed particle mean and mean velocity vector, holding occluded step counter $t_{\text{occ}} = 0$ and flag $\texttt{falsified} = \text{False}$. Once sight drops ($\mathbb{I}_{\text{LOS}} = 0$), $t_{\text{occ}}$ increments each step.
+
+Seeing \textit{nothing} along an unobstructed sightline carries hard mathematical information. During the active feint window ($18 \le t_{\text{occ}} \le 85$), before blindly trusting the momentum-propagated centroid $\bm{\mu}_0$ (\textbf{Mode~0}), the filter checks whether $\bm{\mu}_0$ has either slammed into the $18\text{ px}$ outer arena clamp or entered close unobstructed sight of any teammate:
+\begin{equation}
+\begin{aligned}
+    \operatorname{Falsified}(\text{Mode 0}) = \mathbb{I}\Big(
+        &\operatorname{BorderClamp}(\bm{\mu}_0) \\
+        &\lor\; \exists i \in \mathcal{I}:\; \|\mathbf{p}_i - \bm{\mu}_0\|_2 < 75.0\text{ px} \\
+        &\qquad\qquad \land\; \operatorname{ClearLOS}(\mathbf{p}_i, \bm{\mu}_0, \mathcal{W}_{\text{obs}})
+    \Big)
+\end{aligned}
+\label{eq:neg_evidence}
+\end{equation}
+If hunter $i$ stands $60\text{ px}$ from $\bm{\mu}_0$ with zero intervening walls yet its optical raycast reports $\mathbb{I}_{\text{LOS},i} = 0$, the target physically cannot be at $\bm{\mu}_0$. Equation~\eqref{eq:neg_evidence} flips $\texttt{falsified} \leftarrow \text{True}$ immediately and increments \texttt{negative\_evidence\_prunes}. Normally, the filter waits until $t_{\text{occ}} = 36$ frames before splitting hypotheses so brief pillar crossings do not trigger false alarms; negative visual evidence bypasses that $36$-frame wait as early as frame $18$.
+
+\subsection{Occluded J-Hook Hypothesis Synthesis and Role Splitting}
+Once $t_{\text{occ}} \ge 36$ or $\operatorname{Falsified}(\text{Mode 0}) = 1$, the filter constructs \textbf{Mode~1} ($\mathbf{p}_{\text{feint}}$) around $\mathbf{p}_{\text{anchor}}$ along unit entry heading $\hat{\mathbf{v}} = [\hat{v}_x, \hat{v}_y]^\top$. Five candidate reversal and tangent directions $\mathcal{D}_{\text{hook}} = \big\{ -\hat{\mathbf{v}},\; [-\hat{v}_y, \hat{v}_x]^\top,\; [\hat{v}_y, -\hat{v}_x]^\top,\; -0.7\hat{\mathbf{v}} \pm 0.7[-\hat{v}_y, \hat{v}_x]^\top \big\}$ are projected out to expanding radius $r_{\text{hook}} = \min(195.0,\; 55.0 + 2.0\,t_{\text{occ}})\text{ px}$, snapped to the nearest walkable cell $\mathbf{c}_d = \operatorname{Walkable}(\mathbf{p}_{\text{anchor}} + r_{\text{hook}}\mathbf{d})$, and scored by:
+\begin{equation}
+    S_{\text{hook}}(\mathbf{c}_d) = \|\mathbf{c}_d - \bm{\mu}_0\|_2 + \begin{cases}
+        +400.0, & \text{if } \forall i \in \mathcal{I},\; \neg\operatorname{ClearLOS}(\mathbf{p}_i, \mathbf{c}_d, \mathcal{W}_{\text{obs}}) \\
+        -300.0, & \text{otherwise}
+    \end{cases}
+    \label{eq:hook_score}
+\end{equation}
+Picking $\mathbf{p}_{\text{feint}} = \arg\max_{\mathbf{c}_d} S_{\text{hook}}(\mathbf{c}_d)$ selects a walkable pocket separated from Mode~0 that lies genuinely inside every hunter's visual shadow. The $200$-particle tensor $\tilde{\mathbf{X}}_t \in \mathbb{R}^{200 \times 4}$ then splits $50/50$: indices $0{:}100$ retain Mode~0 forward hypotheses, while indices $100{:}200$ populate $\mathbf{p}_{\text{feint}}$ with reversed velocity $-0.75\hat{\mathbf{v}}$ (Algorithm~\ref{alg:counter_deception}). Whichever hunter currently sits closer to $\bm{\mu}_0$ sweeps out Mode~0; the trailing hunter automatically receives $\mathbf{p}_{\text{feint}}$ to cut off the hidden alcove.
+
+\begin{algorithm}[!htbp]
+\caption{Counter-Deceptive Bimodal Belief Splitting \& Negative-Sighting Culling}
+\label{alg:counter_deception}
+\small
+\begin{algorithmic}[1]
+\Require Hunter poses $\{\mathbf{p}_0, \mathbf{p}_1\}$, nominal centroid $\bm{\mu}_0$, particles $\mathbf{X}_t \in \mathbb{R}^{200\times 4}$, flag $\mathbb{I}_{\text{LOS}}$, walls $\mathcal{W}_{\text{obs}}$
+\Ensure Assigned hunter target $\bm{\mu}_{\text{assign}, i}$ and bimodal cloud $\tilde{\mathbf{X}}_t \in \mathbb{R}^{200\times 4}$
+\If{$\mathbb{I}_{\text{LOS}} = 1$}
+    \State Cache $\mathbf{p}_{\text{anchor}} \leftarrow \bm{\mu}_0$, $\mathbf{v}_{\text{anchor}} \leftarrow 7.0\,\operatorname{mean}(\mathbf{X}_t[:, 2{:}4])$; reset $t_{\text{occ}} \leftarrow 0$, $\texttt{falsified} \leftarrow \text{False}$
+    \State \Return $(\bm{\mu}_0, \mathbf{X}_t)$
+\EndIf
+\State Increment $t_{\text{occ}} \leftarrow t_{\text{occ}} + 1$
+\If{$\mathbf{p}_{\text{anchor}} = \text{None}$ \textbf{or} $t_{\text{occ}} < 18$ \textbf{or} $t_{\text{occ}} > 85$}
+    \State \Return $(\bm{\mu}_0, \mathbf{X}_t)$
+\EndIf
+\If{\textbf{not} $\texttt{falsified}$ \textbf{and} $\big(\operatorname{BorderClamp}(\bm{\mu}_0)$ \textbf{or} $\exists i: \|\mathbf{p}_i - \bm{\mu}_0\|_2 < 75 \land \operatorname{ClearLOS}(\mathbf{p}_i, \bm{\mu}_0)\big)$}
+    \State $\texttt{falsified} \leftarrow \text{True}$; \quad $\texttt{neg\_prunes} \mathrel{+}= 1$ \Comment{Mode 0 falsified by empty sightline}
+\EndIf
+\If{\textbf{not} $\texttt{falsified}$ \textbf{and} $t_{\text{occ}} < 36$}
+    \State \Return $(\bm{\mu}_0, \mathbf{X}_t)$
+\EndIf
+\State Project $5$ candidate hook rays $\mathcal{D}_{\text{hook}}$ at $r_{\text{hook}} = \min(195, 55 + 2t_{\text{occ}})$ around $\mathbf{p}_{\text{anchor}}$
+\State Select occluded alcove $\mathbf{p}_{\text{feint}} \leftarrow \arg\max_{\mathbf{c}_d} S_{\text{hook}}(\mathbf{c}_d)$ via Eq.~\eqref{eq:hook_score}
+\State Set $\tilde{\mathbf{X}}_t[0{:}100] \leftarrow \text{Mode 0}(\bm{\mu}_0, +\hat{\mathbf{v}})$ and $\tilde{\mathbf{X}}_t[100{:}200] \leftarrow \text{Mode 1}(\mathbf{p}_{\text{feint}}, -0.75\hat{\mathbf{v}})$
+\State Assign $\bm{\mu}_{\text{assign}, i} \leftarrow \bm{\mu}_0$ if $\|\mathbf{p}_i - \bm{\mu}_0\|_2 \le \|\mathbf{p}_j - \bm{\mu}_0\|_2$ else $\mathbf{p}_{\text{feint}}$
+\State \Return $(\bm{\mu}_{\text{assign}, i}, \tilde{\mathbf{X}}_t)$
+\end{algorithmic}
+\end{algorithm}
+
+\section{Non-Greedy Cooperative Sacrifice and Active Causal Discovery}
+Pursuing an open-corridor target rewards greedy progress almost everywhere: stepping closer to the evader shrinks Euclidean distance. Barricaded environments invert that gradient completely. In \texttt{switch\_door\_pomdp} (Fig.~\ref{fig:coop_sacrifice}C), a full-height dividing wall seals the evader inside the eastern chamber ($x = 720\text{ px}$), pierced only by a dynamic gate that stays locked unless at least one hunter stands inside a momentary pressure pad near the far western wall ($x = 80\text{ px}$). Stepping off the pad drops the gate shut immediately.
+
+Every baseline we tested---\texttt{Reactive A*}, \texttt{Vanilla POMCP}, \texttt{Heuristic POMCP}, and \texttt{Primitive POMCP} (depth-$12$ impulse search)---recorded a $0.0\%$ win rate across $100\%$ of trials. Why? Traveling $500\text{ px}$ west toward the switch increases distance to the evader for over a hundred consecutive frames, far outlasting any primitive MCTS lookahead horizon. Both baseline hunters crowd against the locked gate until the $1200$-step clock expires.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{cooperative_sacrifice_benchmark.jpg}
+\caption{Benchmark on the barricaded \texttt{switch\_door} task ($N=30$ episodes/policy): (A) reactive and primitive POMCP baselines score $0.0\%$ switch activation and $0.0\%$ capture, whereas \texttt{Deep-POMCP} triggers the remote switch in $100.0\%$ of episodes for a $63.3\%$ win rate; (B) mean capture time drops from $1200$-step timeouts to $602$ steps; (C) emergent role split between the sacrificing switch operator (Hunter~1, purple) and gate breacher (Hunter~2, cyan).}
+\label{fig:coop_sacrifice}
+\end{figure}
+
+\subsection{SMDP Macro-Options and Epistemic Causal Probing ($K=3$ Switches)}
+To bridge multi-hundred-step delayed payoffs cleanly, we lift planning to Semi-Markov Decision Process (SMDP) temporally extended macro-options \cite{sutton1999between} in \texttt{Mac-POMCP} (\texttt{switch\_door\_pomdp/policies.py}) and extend it to unknown gate wiring in \texttt{CausalMacPOMCPPolicy} (\texttt{causal\_switch\_pomdp/policies.py}). Instead of single-frame nudges, each tree branch selects joint team options $\bm{\omega} = (\omega_0, \omega_1) \in \{0, 1, \dots, K\}^2$, where $\omega_i = 0$ denotes \texttt{OPTION\_INTERCEPT} (pathfind to evader, staging outside the gate if locked) and $\omega_i = k \in \{1, \dots, K\}$ denotes \texttt{OPTION\_HOLD\_SWITCH\_$k$} (navigate to pressure pad $k-1$ and hold position). Each simulated tree edge unrolls \texttt{sim\_steps\_per\_option = 120} frames under option discount $\gamma_{\text{opt}} = 0.98$ up to option depth $D_{\text{opt}} = 3$ ($360$ physical frames of lookahead in just $3$ tree levels).
+
+In \texttt{causal\_switch\_pomdp}, the arena spawns $K = 3$ visually identical switches $\{\mathbf{s}_0, \mathbf{s}_1, \mathbf{s}_2\}$, only one of which ($\kappa^* \in \{0, 1, 2\}$, randomized per episode) is actually wired to the gate relay. Pursuers must plan under \textbf{dual latent uncertainty}: spatial particle belief $\mathcal{B}_t$ over the evader alongside a categorical epistemic belief $\mathbf{b}_\kappa = [p_0, p_1, p_2]^\top \in \Delta^3$ initialized uniformly at $p_k = 1/3$. Whenever any hunter enters trigger radius $r_{\text{sw}}$ of pad $k$ and observes binary gate state $g_t \in \{0, 1\}$, $\mathbf{b}_\kappa$ updates deterministically via exact Bayes pruning:
+\begin{equation}
+    \mathbf{b}_{\kappa, t+1}(j) = \begin{cases}
+        \mathbb{I}(j = k), & \text{if } \exists i:\; \|\mathbf{p}_{i,t} - \mathbf{s}_k\|_2 < r_{\text{sw}} \land g_t = 1 \quad (\text{wire confirmed}) \\[4pt]
+        0, & \text{if } \exists i:\; \|\mathbf{p}_{i,t} - \mathbf{s}_k\|_2 < r_{\text{sw}} \land g_t = 0 \land j = k \quad (\text{decoy pruned}) \\[4pt]
+        \dfrac{\mathbf{b}_{\kappa, t}(j)}{\sum_{m \neq k} \mathbf{b}_{\kappa, t}(m)}, & \text{if } \exists i:\; \|\mathbf{p}_{i,t} - \mathbf{s}_k\|_2 < r_{\text{sw}} \land g_t = 0 \land j \neq k
+    \end{cases}
+    \label{eq:causal_bayes}
+\end{equation}
+Sampling $\kappa \sim \mathbf{b}_{\kappa, t}$ at the root of each SMDP MCTS simulation drives active experimentation naturally: Hunter~0 visits untried pads to collapse $\mathbf{b}_\kappa$ while Hunter~1 pre-stages right outside the gate threshold, breaching the instant the true pad clicks open ($100.0\%$ capture across $N=10$ randomized episodes, whereas a non-MCTS \texttt{Heuristic Trial-and-Error} baseline discovers the wire $100\%$ of the time yet wins $0.0\%$ because it fails to hold the momentary latch synchronized with partner entry).
+
+\section{Breaking Symmetric Greed via Teleological Intention Sharing}
+Sharing posterior beliefs $\mathcal{B}_t$ tells both robots \textit{where the target might be}, not \textit{who is taking which hallway}. In loop topologies such as \texttt{figure\_8} and \texttt{u\_trap}, two hunters reading identical particle clouds compute identical shortest intercepts and crowd single-file into the same corridor (\textbf{Symmetric Greed}, Fig.~\ref{fig:intention_tikz}a). Under MuJoCo 3-DOF unicycle physics, single-file crowding is fatal: the trailing robot rear-ends the leader or clips a wall trying to steer around it, while the evader loops out the unguarded exit.
+
+\begin{figure}[!htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={draw=black!75, thick, rounded corners=6pt, fill=gray!4},
+    wall/.style={draw=black!85, fill=black!65, thick},
+    h0/.style={circle, draw=blue!85!black, fill=cyan!75!blue, thick, inner sep=3pt, font=\sffamily\tiny\bfseries, text=white},
+    h1/.style={circle, draw=teal!85!black, fill=green!60!teal, thick, inner sep=3pt, font=\sffamily\tiny\bfseries, text=white},
+    ev/.style={circle, draw=red!85!black, fill=red!75, thick, inner sep=3.2pt, font=\sffamily\tiny\bfseries, text=white}
+]
+
+% Left Panel: Belief Only (Symmetric Greed)
+\begin{scope}[shift={(0,0)}]
+    \draw[panel, draw=red!70!black, fill=red!3] (0,0) rectangle (7.4, 3.8);
+    \node[font=\sffamily\small\bfseries, text=red!75!black] at (3.7, 3.42) {(a) Belief Sharing Only: ``Symmetric Greed'' Jam};
+    \filldraw[wall] (3.1, 1.15) rectangle (4.5, 2.35);
+    \node[font=\sffamily\scriptsize\bfseries, text=white] at (3.8, 1.75) {PILLAR};
+    \node[h0] (a0) at (1.1, 2.05) {H0};
+    \node[h1] (a1) at (1.1, 1.35) {H1};
+    \node[ev] (ae) at (5.95, 1.75) {E};
+    \draw[-{Stealth[length=5pt]}, blue!85!black, very thick] (a0) to[out=25, in=180] (3.8, 2.75) to[out=0, in=140] (5.3, 2.35);
+    \draw[-{Stealth[length=5pt]}, teal!85!black, very thick] (a1) to[out=45, in=185] (3.5, 2.55) to[out=5, in=155] (5.1, 2.15);
+    \node[font=\sffamily\scriptsize\bfseries, text=red!80!black] at (2.45, 2.88) {Same Corridor ($\Delta\phi \approx 16^\circ$)};
+    \draw[-{Stealth[length=5pt]}, red!80!black, ultra thick, dashed] (ae) to[out=-120, in=0] (3.8, 0.62) -- (1.8, 0.62);
+    \node[font=\sffamily\scriptsize\bfseries, text=red!80!black] at (4.4, 0.32) {Unguarded Escape Route!};
+\end{scope}
+
+% Right Panel: Belief + Intention Sharing
+\begin{scope}[shift={(8.1,0)}]
+    \draw[panel, draw=teal!75!black, fill=teal!3] (0,0) rectangle (7.4, 3.8);
+    \node[font=\sffamily\small\bfseries, text=teal!80!black] at (3.7, 3.42) {(b) Belief + Intention Bus ($\mathcal{I}_0$): Pincer Encirclement};
+    \filldraw[wall] (3.1, 1.15) rectangle (4.5, 2.35);
+    \node[font=\sffamily\scriptsize\bfseries, text=white] at (3.8, 1.75) {PILLAR};
+    \node[h0] (b0) at (1.1, 2.05) {H0};
+    \node[h1] (b1) at (1.1, 1.35) {H1};
+    \node[ev] (be) at (5.95, 1.75) {E};
+    % Repulsion zone around w0*
+    \fill[orange!65, opacity=0.28] (3.8, 2.75) circle (0.48);
+    \draw[orange!85!black, dashed, thick] (3.8, 2.75) circle (0.48);
+    \node[font=\sffamily\tiny\bfseries, text=orange!80!black] at (3.8, 3.05) {$\mathbf{w}_0^*$ ($R_{\text{repel}}$)};
+    \draw[-{Stealth[length=5pt]}, blue!85!black, very thick] (b0) to[out=25, in=180] (3.8, 2.75) to[out=0, in=125] (be);
+    \draw[-{Stealth[length=5pt]}, teal!85!black, very thick] (b1) to[out=-25, in=180] (3.8, 0.72) to[out=0, in=-125] (be);
+    \draw[<->, purple!80!black, thick] (5.55, 2.15) arc[start angle=135, end angle=225, radius=0.55];
+    \node[font=\sffamily\scriptsize\bfseries, text=purple!85!black] at (4.95, 1.75) {$\Delta\phi$};
+    \node[font=\sffamily\scriptsize\bfseries, text=teal!80!black] at (3.8, 0.30) {$R_{\text{pincer}} = +3.5\sin^2(\Delta\phi/2)$ Seals Exit};
+\end{scope}
+
+\end{tikzpicture}%
+}
+\caption{Geometric mechanism of teleological intention sharing: (a) under pure belief sharing, identical shortest-path incentives funnel both hunters into the upper hallway ($\Delta\phi \approx 16^\circ$), leaving the lower loop open; (b) broadcasting H0's committed waypoint $\mathbf{w}_0^*$ erects a Gaussian deconfliction barrier $R_{\text{repel}}$ in the upper passage and rewards H1 for maximizing subtended pincer angle $\Delta\phi$ along the lower passage.}
+\label{fig:intention_tikz}
+\end{figure}
+
+To break symmetry over minimal radio bandwidth ($16\text{ bytes}$ per packet), each hunter $i$ broadcasts a \textbf{teleological intention tuple} \cite{macalpine2018customized} whenever its planner commits to a macro-waypoint:
+\begin{equation}
+    \mathcal{I}_i = \big(\mathbf{w}_i^*,\; \hat{\mathbf{u}}_i,\; t_{\text{commit}}\big)
+    \label{eq:intent_tuple}
+\end{equation}
+where $\mathbf{w}_i^* \in \mathbb{R}^2$ is hunter $i$'s projected target waypoint, $\hat{\mathbf{u}}_i \in \mathcal{S}^1$ is its unit travel heading, and $t_{\text{commit}}$ timestamps commitment freshness. Teammate $j \neq i$ injects $\mathcal{I}_i$ directly into line~9 of its local DAG-MCTS edge evaluator (Algorithm~\ref{alg:dag_mcts}, implemented at lines~936--957 of \texttt{belief\_graph\_pomcp.py}) via $R_{\text{intent}} = R_{\text{repel}} + R_{\text{pincer}}$:
+
+\begin{enumerate}
+    \item \textbf{Terminal-Gated Gaussian Corridor Deconfliction ($R_{\text{repel}}$):} Penalizes simulated hunter pose $\mathbf{p}_j$ whenever it strays within $65.0\text{ px}$ of partner waypoint $\mathbf{w}_i^*$ during corridor transit, using Gaussian width $\sigma_{\text{repel}} = 35.0\text{ px}$:
+    \begin{equation}
+    \begin{aligned}
+        R_{\text{repel}}(\mathbf{p}_j, \mathbf{w}_i^*, \mathbf{p}_e)
+        = &-4.0 \exp\!\left( -\frac{\|\mathbf{p}_j - \mathbf{w}_i^*\|_2^2}{2\sigma_{\text{repel}}^2} \right) \\
+        &\cdot \mathbb{I}\!\big(\|\mathbf{p}_j - \mathbf{w}_i^*\|_2 < 65\text{ px}\big)
+         \cdot \mathbb{I}\!\big(\|\mathbf{w}_i^* - \mathbf{p}_e\|_2 > 75\text{ px}\big)
+    \end{aligned}
+    \label{eq:r_repel}
+    \end{equation}
+    Gating $R_{\text{repel}}$ off whenever $\|\mathbf{w}_i^* - \mathbf{p}_e\|_2 \le 75.0\text{ px}$ solves a classic potential-field bug: during corridor approach the two hunters repel each other into separate passages, yet inside the final $75\text{ px}$ capture box both robots converge freely onto the evader without pushing their teammate away from the tag.
+    \item \textbf{Opposing Angular Pincer Bonus ($R_{\text{pincer}}$):} Given target-to-self vector $\mathbf{v}_{\text{self}} = \mathbf{p}_e - \mathbf{p}_j$ and target-to-partner-intent vector $\mathbf{v}_{\text{ally}} = \mathbf{p}_e - \mathbf{w}_i^*$ with subtended angle $\Delta\phi = \arccos\!\big(\frac{\mathbf{v}_{\text{self}} \cdot \mathbf{v}_{\text{ally}}}{\|\mathbf{v}_{\text{self}}\|_2 \|\mathbf{v}_{\text{ally}}\|_2}\big)$, edge transitions receive:
+    \begin{equation}
+        R_{\text{pincer}}(\mathbf{p}_j, \mathbf{w}_i^*, \mathbf{p}_e) = +3.5\,\sin^2\!\left(\frac{\Delta\phi}{2}\right) = +1.75\,\big(1 - \cos\Delta\phi\big)
+        \label{eq:r_pincer}
+    \end{equation}
+    Equation~\eqref{eq:r_pincer} pays $0.0$ for single-file tailing ($\Delta\phi = 0^\circ$), $+1.75$ for orthogonal $90^\circ$ cutting, and $+3.50$ for a $180^\circ$ head-on corridor pinch (Fig.~\ref{fig:intention_tikz}b).
+\end{enumerate}
+\clearpage
+
+% ========================================================
+% CHAPTER 6: EXPERIMENTAL EVALUATION AND RESULTS
+% ========================================================
+\chapter{Experimental Evaluation and Results}
+
+\section{Evaluation Protocol and Master Summary}
+We benchmarked all modules from Chapters~3 through~5 across six arena presets (\texttt{open}, \texttt{moderate}, \texttt{dense\_maze}, \texttt{u\_trap}, \texttt{figure\_8}, \texttt{bimodal\_fork}) plus the barricaded \texttt{switch\_door} and $K=3$ \texttt{causal\_switch} suites across seven policy configurations:
+\begin{enumerate}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+    \item \textbf{\texttt{Reactive A*}:} Shortest walkable $A^*$ path ($20\text{ px}$ grid) to particle mean $\bm{\mu}_B$ without lookahead.
+    \item \textbf{\texttt{Vanilla POMCP}:} Classical UCB1 search \cite{silver2010monte} with random rollouts and hard wall termination.
+    \item \textbf{\texttt{Heuristic POMCP}:} Phase-I baseline with $\varepsilon$-greedy alignment rollouts and soft wall penalties.
+    \item \textbf{\texttt{Deep-POMCP} ($N_{\text{sims}}=200$):} Depth-$6$ PUCT search guided by frozen \texttt{DeepPOMCPNet} priors and leaf values.
+    \item \textbf{\texttt{ET-DAG-Deep-POMCP} ($N_{\text{sims}}=200$):} Adds PointNet cosine DAG merging and PETC information gating.
+    \item \textbf{\texttt{CD-ET-DAG-Deep-POMCP} ($N_{\text{sims}}=200$, Belief Only):} Adds bimodal J-hook counter-deception and negative-sighting culling with intention sharing disabled.
+    \item \textbf{\texttt{IS-CD-ET-DAG-Deep-POMCP} ($N_{\text{sims}}=200$, Ours):} Full stack adding the teleological Intention Bus ($R_{\text{repel}} + R_{\text{pincer}}$).
+\end{enumerate}
+
+Table~\ref{tab:master_evolution} summarizes the full progression across evaluation suites; on our separate $2000$-episode stability battery, \texttt{Deep-POMCP} recorded a $93.1\%$ ($1862/2000$) capture rate at $1.60\text{ ms}$ mean step latency.
+
+\begin{table}[!htbp]
+\centering
+\caption{Master Empirical Progression Across Evaluation Suites}
+\label{tab:master_evolution}
+\footnotesize
+\renewcommand{\arraystretch}{1.20}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+\textbf{Benchmark Suite} & \textbf{Metric} & \textbf{Reactive A*} & \textbf{Vanilla} & \textbf{Heuristic} & \textbf{Deep-POMCP} & \textbf{ET-DAG} & \textbf{CD-ET-DAG} & \textbf{IS-CD-ET-DAG} \\
+ & & & \textbf{POMCP} & \textbf{POMCP} & \textbf{($N=200$)} & \textbf{($N=200$)} & \textbf{(Belief Only)} & \textbf{(Full, Ours)} \\
+\midrule
+\textbf{Unseen Maps ($N=200$)} & Win Rate (\%) & \textbf{100.0\%} & 85.0\% & 80.0\% & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{100.0\%} \\
+ & Wall Hits / Ep & 2.15 & 8.00 & 2.30 & \textbf{0.30} & \textbf{0.30} & \textbf{0.30} & \textbf{0.30} \\
+ & Step Latency (ms) & \textbf{0.18} & 1.19 & 3.46 & 0.91 & \textbf{0.45} & 0.48 & 0.48 \\
+\midrule
+\textbf{Speed Sweep ($N=400$)} & Overall Win ($1\text{--}2\times$) & \textbf{100.0\%} & 54.0\% & 65.0\% & 95.0\% & 95.0\% & 95.0\% & \textbf{95.0\%} \\
+ & Win at $2.0\times$ Speed & \textbf{100.0\%} & 40.0\% & 55.0\% & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{100.0\%} \\
+\midrule
+\textbf{Multimodal KL} & Grid $D_{\text{KL}}$ (nats) & 0.1014 (Gauss) & --- & --- & \textbf{0.0541} & \textbf{0.0541} & \textbf{0.0541} & \textbf{0.0541} \\
+ & Info Preserved & Baseline & --- & --- & \textbf{+46.6\%} & \textbf{+46.6\%} & \textbf{+46.6\%} & \textbf{+46.6\%} \\
+\midrule
+\textbf{Strategic \& Feints} & Strategic Win ($N=200$) & 10.0\% & 40.0\% & 60.0\% & \textbf{70.0\%} & --- & --- & --- \\
+ & J-Hook Win ($N=200$) & 0.0\% & --- & --- & 66.7\% (Tree) & 58.3\% & \textbf{75.0\%} & \textbf{75.0\%} \\
+\midrule
+\textbf{DAG + PETC ($N=200$)} & Factorial Win & --- & --- & --- & 50.0\% (Tree) & \textbf{83.3\%} & --- & --- \\
+ & MCTS Sims / Ep & --- & --- & --- & 1895.0 & \textbf{1213.3 ($-$36\%)} & 1240.0 & \textbf{1180.0} \\
+\midrule
+\textbf{MuJoCo 3-DOF ($N=200$)} & Unicycle Win Rate & --- & --- & --- & --- & --- & 40.0\% (320/800) & \textbf{70.0\% (560/800)} \\
+ & \texttt{figure\_8} Win Rate & --- & --- & --- & --- & --- & 20.0\% (40/200) & \textbf{80.0\% (160/200)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Generalization, Speed Asymmetry, and Belief Fidelity}
+Across $0\%$ (\texttt{open}), $15\%$ (\texttt{moderate}), and $30\%$ (\texttt{dense\_maze}) obstacle cover (Fig.~\ref{fig:density_sweep}), \texttt{Deep-POMCP} lowers dense-maze capture time from $805$ (\texttt{Vanilla}) and $745$ (\texttt{Heuristic}) down to $689$ steps. On $20$ unseen procedural layouts ($N=200$ episodes/policy; Fig.~\ref{fig:unseen_gen}), frozen weights hit $100.0\%$ capture ($467.0$ steps, $3.21\text{ px}$ RMSE) with $0.30$ wall contacts/episode---$96.3\%$ fewer crashes than \texttt{Vanilla POMCP} ($8.00$) at $0.91\text{ ms}$ per decision ($3.8\times$ faster than \texttt{Heuristic POMCP}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{baseline_comparison_metrics.jpg}
+\caption{Capture success rate and mean interception steps across increasing obstacle densities ($0\%$ Open, $15\%$ Moderate, $30\%$ Dense Maze).}
+\label{fig:density_sweep}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{unseen_generalization_metrics.jpg}
+\caption{Zero-shot generalization across $20$ unseen procedural obstacle maps ($N=200$ episodes/policy): \texttt{Deep-POMCP} hits $100.0\%$ capture with $0.30$ wall collisions per episode at $0.91\text{ ms}$ decision latency.}
+\label{fig:unseen_gen}
+\end{figure}
+
+Across evader speed multipliers $\alpha \in [1.0\times, 2.0\times]$ (Fig.~\ref{fig:speed_asym}), classical planners fall to $40.0\%$--$55.0\%$ at $\alpha = 2.0\times$, whereas \texttt{Deep-POMCP} holds $95.0\%$ overall and $100.0\%$ at $2.0\times$ by cutting corners preemptively. Over discretized $32 \times 32$ bifurcation grids, PointNet cuts spatial KL divergence from $0.1014\text{ nats}$ (Gaussian) to $0.0541\text{ nats}$ ($+46.6\%$ information kept).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{speed_asymmetry_curves.jpg}
+\caption{Resilience across evader speed multipliers $v_{e,\max}/v_{p,\max} \in [1.0\times, 2.0\times]$. Learned value priors hold $95\%\text{--}100\%$ capture where classical rollouts fall to $40\%\text{--}55\%$.}
+\label{fig:speed_asym}
+\end{figure}
+
+\section{DAG-MCTS Compression and PETC Compute Efficiency}
+As simulation budget scales from $15$ to $200$ (Fig.~\ref{fig:dag_benchmark}a--b), PointNet cosine transposition merging rises from $10.1\%$ to $34.3\%$, executing in $4.22\ \mu\text{s}$ per query versus $78.4\ \mu\text{s}$ for Sinkhorn Optimal Transport ($18.6\times$ speedup). In the $2 \times 2$ factorial test (Fig.~\ref{fig:dag_benchmark}c), standard \texttt{Tree} wins $50.0\%$ at $1895.0$ sims/ep, \texttt{ET-Tree} and \texttt{DAG} each reach $75.0\%$, and unified \textbf{\texttt{ET-DAG}} hits \textbf{$83.3\%$} in \textbf{$1213.3$ sims/ep} ($-36.0\%$ sims).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{belief_graph_mcts_benchmark.jpg}
+\caption{Latent Belief-Graph DAG-MCTS scaling and factorial ablation: (a) effective depth vs.\ $N_{\text{sims}}$; (b) PointNet merge rate ($10.1\% \to 34.3\%$); (c) $2\times 2$ ablation where unified \texttt{ET-DAG} wins $83.3\%$ with $36.0\%$ fewer simulations.}
+\label{fig:dag_benchmark}
+\end{figure}
+
+Standalone PETC without DAG pooling (Fig.~\ref{fig:petc_eff}) trims step latency by $38.2\%$ ($7.56 \to 4.67\text{ ms}$) and calls by $39.3\%$ ($131.7 \to 80.0$/ep), driven by LOS flips ($42.0\%$), dispersion spikes ($31.5\%$), blocked paths ($16.5\%$), and watchdog syncs ($10.0\%$), though win rate dips from $60.0\%$ to $50.0\%$ without DAG node pooling.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{et_mcts_efficiency_comparison.jpg}
+\caption{Standalone PETC gating analysis ($N=200$ episodes): (A) $38.2\%$ latency drop and $39.3\%$ call reduction; (B) win rate and TTC comparison; (C) firing-event breakdown.}
+\label{fig:petc_eff}
+\end{figure}
+
+\section{Adversarial Deception and Causal Switch-Door Results}
+Switching from Tier~1 raycast fleeing to Tier~2 \texttt{StrategicAdversarialEvader} (Fig.~\ref{fig:adv_bench}) drops \texttt{Reactive A*} from $96.7\%$ to \textbf{$10.0\%$} as blind time approaches $47.8\%$, while \texttt{Deep-POMCP} holds \textbf{$70.0\%$}. Against Tier~3 J-hook feints, \texttt{Reactive A*} scores \textbf{$0.0\%$} ($9.83$ feints/ep), unimodal \texttt{ET-DAG} gets $58.3\%$, and bimodal \textbf{\texttt{CD-ET-DAG}} reaches \textbf{$75.0\%$} ($1.42$ splits and $1.25$ negative-evidence prunes/ep). On barricaded \texttt{switch\_door} arenas where all greedy and primitive baselines score $0.0\%$, frozen \texttt{Deep-POMCP} wins $63.3\%$ ($100\%$ switch trigger), SMDP \texttt{Mac-POMCP} reaches $80.0\%$, and \textbf{\texttt{Causal Mac-POMCP}} solves randomized $K=3$ gate wirings at \textbf{$100.0\%$}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{adversarial_evader_benchmark.jpg}
+\caption{Tier~1 Standard Raycast vs.\ Tier~2 Strategic Occlusion-Seeking Evaders: \texttt{Reactive A*} collapses from $96.7\%$ to $10.0\%$, whereas \texttt{Deep-POMCP} sustains $70.0\%$ capture.}
+\label{fig:adv_bench}
+\end{figure}
+
+\section{Intention Sharing Across 2D Dec-POMDP and MuJoCo Physics}
+Figure~\ref{fig:thorough_160} and Tables~\ref{tab:isolation_160}--\ref{tab:mujoco_maps} isolate the Intention Bus ($\mathcal{I}_i$) by comparing \texttt{CD-ET-DAG} (Belief Only) against \texttt{IS-CD-ET-DAG} (Belief + Intention) against the Level-2 feinting evader.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{thorough_benchmark_results.jpg}
+\caption{Single-variable isolation benchmark comparing Belief Sharing Only (\texttt{CD-ET-DAG}, orange) against Belief + Intention Sharing (\texttt{IS-CD-ET-DAG}, green) across 2D Dec-POMDP, $\alpha=1.15$ speed asymmetry, and MuJoCo 3-DOF unicycle dynamics.}
+\label{fig:thorough_160}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Single-Variable Isolation Summary: Belief Only vs.\ Belief + Intention Sharing}
+\label{tab:isolation_160}
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Experimental Platform} & \textbf{Policy Contender} & \textbf{Capture Win Rate} & \textbf{Captured TTC (Steps)} & \textbf{Overlap (<50 px)} & \textbf{Flank Angle} \\
+\midrule
+\multirow{2}{*}{\textbf{Standard 2D Dec-POMDP}} & CD-ET-DAG (Belief Only) & 42.5\% & 655.2 (map avg 652.8) & 23.6 & $76.3^\circ$ \\
+ & \textbf{IS-CD-ET-DAG (Belief + Intent)} & \textbf{42.5\%} & \textbf{481.5 ($-$26.5\%, $p=0.0321$)} & \textbf{22.8} & \textbf{$79.4^\circ$} \\
+\midrule
+\multirow{2}{*}{\textbf{Speed Asymmetry ($\alpha=1.15$)}} & CD-ET-DAG (Belief Only) & \textbf{50.0\%} & 423.6 & 12.4 & $83.1^\circ$ \\
+ & IS-CD-ET-DAG (Belief + Intent) & 40.0\% & 600.0 & 27.8 & \textbf{$84.6^\circ$} \\
+\midrule
+\multirow{2}{*}{\textbf{MuJoCo 3-DOF Unicycle}} & CD-ET-DAG (Belief Only) & 40.0\% & 564.1 (map avg 585.3) & 4.5 & $73.0^\circ$ \\
+ & \textbf{IS-CD-ET-DAG (Belief + Intent)} & \textbf{70.0\% (+30.0 pp)} & \textbf{527.1 (map avg)} & 16.4 & $60.2^\circ$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Per-Topology Breakdown in MuJoCo Continuous 3-DOF Unicycle Physics ($N=200$ eps/map/policy)}
+\label{tab:mujoco_maps}
+\footnotesize
+\renewcommand{\arraystretch}{1.20}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{MuJoCo Arena} & \textbf{Belief Only} & \textbf{Belief + Intent} & \textbf{Mean TTC $\Delta$} & \textbf{Overlap Steps} & \textbf{Flank Angle} \\
+ & \textbf{Win Rate} & \textbf{Win Rate} & \textbf{(Steps)} & \textbf{($<50\text{ px}$)} & \textbf{(Terminal)} \\
+\midrule
+\texttt{u\_trap} & 40.0\% (80/200) & \textbf{60.0\% (120/200)} & $-103.0$ ($459 \to 356$) & $0.0 \to 0.0$ & $83.8^\circ \to 52.2^\circ$ \\
+\texttt{dense\_maze} & 40.0\% (80/200) & \textbf{60.0\% (120/200)} & $+490.0$ ($357 \to 847$) & $0.0 \to 55.4$ & $75.3^\circ \to 58.8^\circ$ \\
+\texttt{bimodal\_fork} & 60.0\% (120/200) & \textbf{80.0\% (160/200)} & $-184.2$ ($690 \to 506$) & $0.0 \to 8.4$ & $81.0^\circ \to 61.8^\circ$ \\
+\texttt{figure\_8} & 20.0\% (40/200) & \textbf{80.0\% (160/200)} & $-280.5$ ($812 \to 532$) & \textbf{$18.2 \to 1.8$ ($-$90\%)} & \textbf{$23.0^\circ \to 65.5^\circ$} \\
+\midrule
+\textbf{MuJoCo Overall} & 40.0\% (320/800) & \textbf{70.0\% (560/800)} & \textbf{$-58.2$ steps} & 16.4 & $60.2^\circ$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Three results stand out:
+\begin{enumerate}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+    \item \textbf{MuJoCo Non-Holonomic Gain ($40.0\% \to 70.0\%$):} \texttt{IS-CD-ET-DAG} beats \texttt{Belief Only} on all four MuJoCo arenas ($560/800$ vs.\ $320/800$). Finite turn rates ($\omega_{\max} = 3.5\text{ rad/s}$) punish single-file crowding severely; on \texttt{figure\_8}, waypoint sharing cuts corridor overlap by $90.1\%$ ($18.2 \to 1.8$ steps), widens flank angle from $23.0^\circ$ to $65.5^\circ$, and quadruples wins ($20.0\% \to 80.0\%$). On \texttt{dense\_maze}, wide unicycle detours lift capture ($40\% \to 60\%$) while adding $+490$ pivot steps.
+    \item \textbf{26.5\% Faster 2D Captures ($p = 0.0321$):} In 2D Dec-POMDP, overall win rate tied at $42.5\%$ (gains on \texttt{figure\_8} $10\% \to 40\%$ and \texttt{bimodal\_fork} $30\% \to 50\%$ balanced single-corridor slips on holonomic traps), while captured runs finished \textbf{$26.5\%$ faster} ($481.5$ vs.\ $655.2$ steps, Welch's $t$-test $p = 0.0321$ \cite{welch1947generalization}).
+    \item \textbf{Speed-Deficit Boundary ($\alpha = 1.15$):} Against a $+15\%$ faster evader, fixed repulsion ($\sigma_{\text{repel}} = 35\text{ px}$) improved \texttt{figure\_8} ($40\% \to 60\%$) yet lowered overall 2D capture ($50.0\% \to 40.0\%$), motivating velocity-scaled repulsion in Chapter~7.
+\end{enumerate}
+\clearpage
+
+% ========================================================
+% CHAPTER 7: CONCLUSION, BOUNDARY CONDITIONS, AND FUTURE SCOPE
+% ========================================================
+\chapter{Conclusion, Boundary Conditions, and Future Scope}
+
+\section{Summary of Technical Findings}
+This two-semester project addressed decentralized two-robot pursuit-evasion inside occluded, non-convex arenas under strict real-time and kinematic limits. Our Semester-6 baseline (\texttt{TDM Heuristic POMCP}) lifted static-maze capture from $42.0\%$ to $90.0\%$, yet burned $189.12\text{ ms}$ per depth-$40$ rollout and failed on symmetric T-forks, J-hook feints, and locked switch-doors. Replacing each bottleneck inside our \textbf{IS-CD-ET-DAG-Deep-POMCP} stack yielded four verified gains:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+    \item \textbf{Rollout-Free PointNet Belief Guidance:} Encoding unordered $200 \times 4$ particle clouds alongside an $11 \times 11$ wall patch cut decision latency to $0.91\text{ ms}$ ($0.45\text{--}0.48\text{ ms}$ with DAG+PETC), achieving $100.0\%$ zero-shot capture on $20$ unseen maps ($0.30$ wall hits/ep) and $46.6\%$ lower spatial KL loss ($0.0541$ vs.\ $0.1014\text{ nats}$) than Gaussians.
+    \item \textbf{Latent Belief-Graph DAG and PETC Gating:} Cosine hashing of PointNet embeddings ($\cos(\mathbf{z}_1, \mathbf{z}_2) \ge 0.985$) merged up to $34.3\%$ of commutative nodes in $4.22\ \mu\text{s}$ ($18.6\times$ faster than Sinkhorn OT). Combined with event-triggered gating (\texttt{ET-DAG}), simulation calls dropped by $36.0\%$ while adversarial win rate rose from $50.0\%$ to $83.3\%$.
+    \item \textbf{Counter-Deception and Causal Cooperation:} Clear-corridor negative visual evidence and bimodal splitting lifted capture against J-hook feinting evaders from $0.0\%$ (\texttt{Reactive A*}) to $75.0\%$. On barricaded switch-doors where all greedy/primitive baselines scored $0.0\%$, \texttt{Mac-POMCP} reached $80.0\%$ capture and \texttt{Causal Mac-POMCP} solved $K=3$ unknown gate wirings in $10/10$ runs ($100.0\%$).
+    \item \textbf{Embodied Coordination in MuJoCo Unicycle Physics:} Under 3-DOF non-holonomic constraints ($\dot{x}\sin\theta - \dot{y}\cos\theta = 0$, slip $< 0.45\text{ mm/s}$), broadcasting $16$-byte waypoint intentions $\mathcal{I}_i = (\mathbf{w}_i^*, \hat{\mathbf{u}}_i, t_{\text{commit}})$ cut 2D capture time by $26.5\%$ ($p = 0.0321$), dropped \texttt{figure\_8} overlap by $90.1\%$, and boosted MuJoCo capture from $40.0\%$ ($320/800$) to $70.0\%$ ($560/800$).
+\end{itemize}
+
+\section{Observed Limitations and Future Scope}
+Four boundary conditions observed during stress testing define clear next steps:
+\begin{enumerate}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+    \item \textbf{Adaptive Repulsion Under Speed Deficit ($\alpha = 1.15$):} Fixed repulsion ($\sigma_{\text{repel}} = 35\text{ px}$) pushed one hunter onto wide detours when outrun by $+15\%$, lowering 2D capture from $50.0\%$ to $40.0\%$. Scaling $\sigma_{\text{repel}}(\hat{\alpha}_t)$ online from estimated particle velocity ratios will tighten formations against faster targets.
+    \item \textbf{Coupling PETC with Graph Pooling:} Standalone PETC on unmerged trees traded $10.0$ points of win rate ($60.0\% \to 50.0\%$) for a $38.2\%$ latency cut, confirming that event skipping must remain paired with DAG visit pooling (\texttt{ET-DAG}, $83.3\%$).
+    \item \textbf{Unicycle Pivot Cost and $N \ge 3$ Swarm Scaling:} Gating thrust at $|\Delta\phi_i| < 0.6\pi$ prevented corner wedging in MuJoCo \texttt{dense\_maze} ($40\% \to 60\%$ win) at the cost of $+490$ pivot steps, while the $\mathbb{R}^8$ kinematics input fixes team size at $N=2$. Adding reverse-gear motion primitives and a second PointNet encoder over variable-size teammate sets $\{\Delta\tilde{\mathbf{p}}_j, \mathbf{w}_j^*\}_{j \neq i}$ will extend the stack to $N \ge 3$ heterogeneous UAV--UGV teams.
+    \item \textbf{Self-Play and Hardware Deployment:} Co-training neural evaders via closed-loop MuJoCo self-play and deploying \texttt{PomcpRos2Node} ($3.47\text{ ms}$ tick) onto two physical ROS~2 TurtleBot4 / RPLiDAR robots inside an $8\text{ m} \times 6\text{ m}$ lab arena form the immediate hardware milestone.
+\end{enumerate}
+\clearpage
+
+\begin{thebibliography}{99}
+\addcontentsline{toc}{chapter}{Bibliography}
+
+\bibitem{kaelbling1998planning}
+L.~P. Kaelbling, M.~L. Littman, and A.~R. Cassandra, ``Planning and acting in partially observable stochastic domains,'' \textit{Artificial Intelligence}, vol.~101, no. 1--2, pp. 99--134, 1998.
+
+\bibitem{papadimitriou1987complexity}
+C.~H. Papadimitriou and J.~N. Tsitsiklis, ``The complexity of Markov decision processes,'' \textit{Mathematics of Operations Research}, vol.~12, no.~3, pp. 441--450, 1987.
+
+\bibitem{bernstein2002complexity}
+D.~S. Bernstein, S.~Zilberstein, and N.~Immerman, ``The complexity of decentralized control of Markov decision processes,'' \textit{Mathematics of Operations Research}, vol.~27, no.~4, pp. 819--840, 2002.
+
+\bibitem{oliehoek2016concise}
+F.~A. Oliehoek and C.~Amato, \textit{A Concise Introduction to Decentralized POMDPs}. Springer, 2016.
+
+\bibitem{pineau2003point}
+J.~Pineau, G.~Gordon, and S.~Thrun, ``Point-based value iteration: An anytime algorithm for POMDPs,'' in \textit{Proc. Int. Joint Conf. Artif. Intell. (IJCAI)}, 2003, pp. 1025--1032.
+
+\bibitem{spaan2005perseus}
+M.~T.~J. Spaan and N.~Vlassis, ``Perseus: Randomized point-based value iteration for POMDPs,'' \textit{Journal of Artificial Intelligence Research}, vol.~24, pp. 195--220, 2005.
+
+\bibitem{kurniawati2008sarsop}
+H.~Kurniawati, D.~Hsu, and W.~S. Lee, ``SARSOP: Efficient point-based POMDP planning by approximating optimally reachable belief spaces,'' in \textit{Proc. Robotics: Science and Systems (RSS)}, 2008.
+
+\bibitem{kocsis2006bandit}
+L.~Kocsis and C.~Szepesv\'{a}ri, ``Bandit based Monte-Carlo planning,'' in \textit{Proc. Eur. Conf. Mach. Learn. (ECML)}, 2006, pp. 282--293.
+
+\bibitem{silver2010monte}
+D.~Silver and J.~Veness, ``Monte-Carlo planning in large POMDPs,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~23, 2010, pp. 2164--2172.
+
+\bibitem{somani2013despot}
+A.~Somani, N.~Ye, D.~Hsu, and W.~S. Lee, ``DESPOT: Online POMDP planning with regularization,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~26, 2013, pp. 1772--1780.
+
+\bibitem{sunberg2018online}
+Z.~N. Sunberg and M.~J. Kochenderfer, ``Online algorithms for POMDPs with continuous state, action, and observation spaces,'' in \textit{Proc. Int. Conf. Autom. Plan. Sched. (ICAPS)}, 2018, pp. 259--263.
+
+\bibitem{arulampalam2002tutorial}
+M.~S. Arulampalam, S.~Maskell, N.~Gordon, and T.~Clapp, ``A tutorial on particle filters for online nonlinear/non-Gaussian Bayesian tracking,'' \textit{IEEE Transactions on Signal Processing}, vol.~50, no.~2, pp. 174--188, 2002.
+
+\bibitem{thrun2005probabilistic}
+S.~Thrun, W.~Burgard, and D.~Fox, \textit{Probabilistic Robotics}. MIT Press, 2005.
+
+\bibitem{silver2017mastering}
+D.~Silver \textit{et al.}, ``Mastering the game of Go without human knowledge,'' \textit{Nature}, vol.~550, no. 7676, pp. 354--359, 2017.
+
+\bibitem{silver2018general}
+D.~Silver \textit{et al.}, ``A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play,'' \textit{Science}, vol.~362, no. 6419, pp. 1140--1144, 2018.
+
+\bibitem{schrittwieser2020mastering}
+J.~Schrittwieser \textit{et al.}, ``Mastering Atari, Go, chess and shogi by planning with a learned model,'' \textit{Nature}, vol.~588, no. 7839, pp. 604--609, 2020.
+
+\bibitem{zaheer2017deep}
+M.~Zaheer, S.~Kottur, S.~Ravanbakhsh, B.~Poczos, R.~R. Salakhutdinov, and A.~J. Smola, ``Deep sets,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~30, 2017.
+
+\bibitem{qi2017pointnet}
+C.~R. Qi, H.~Su, K.~Mo, and L.~J. Guibas, ``PointNet: Deep learning on point sets for 3D classification and segmentation,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2017, pp. 652--660.
+
+\bibitem{lowe2017multi}
+R.~Lowe \textit{et al.}, ``Multi-agent actor-critic for mixed cooperative-competitive environments,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~30, 2017.
+
+\bibitem{rashid2018qmix}
+T.~Rashid, M.~Samvelyan, C.~S. De~Witt, G.~Farquhar, J.~Foerster, and S.~Whiteson, ``QMIX: Monotonic value function factorisation for deep multi-agent reinforcement learning,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, 2018, pp. 4295--4304.
+
+\bibitem{yu2022surprising}
+C.~Yu \textit{et al.}, ``The surprising effectiveness of PPO in cooperative multi-agent games,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~35, 2022, pp. 24611--24624.
+
+\bibitem{childs2008transpositions}
+B.~E. Childs, J.~H. Brodeur, and L.~Kocsis, ``Transpositions and move groups in Monte Carlo tree search,'' in \textit{Proc. IEEE Symp. Comput. Intell. Games (CIG)}, 2008, pp. 389--395.
+
+\bibitem{cuturi2013sinkhorn}
+M.~Cuturi, ``Sinkhorn distances: Lightspeed computation of optimal transport,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~26, 2013, pp. 2292--2300.
+
+\bibitem{tabuada2007event}
+P.~Tabuada, ``Event-triggered real-time scheduling of stabilizing control tasks,'' \textit{IEEE Transactions on Automatic Control}, vol.~52, no.~9, pp. 1680--1685, 2007.
+
+\bibitem{heemels2012introduction}
+W.~P.~M.~H. Heemels, K.~H. Johansson, and P.~Tabuada, ``An introduction to event-triggered and self-triggered control,'' in \textit{Proc. IEEE Conf. Decision and Control (CDC)}, 2012, pp. 3270--3285.
+
+\bibitem{isaacs1965differential}
+R.~Isaacs, \textit{Differential Games: A Mathematical Theory with Applications to Warfare and Pursuit, Control and Optimization}. John Wiley \& Sons, 1965.
+
+\bibitem{chung2011search}
+T.~H. Chung, G.~A. Hollinger, and V.~Isler, ``Search and pursuit-evasion in mobile robotics: A survey,'' \textit{Autonomous Robots}, vol.~31, no.~4, pp. 299--316, 2011.
+
+\bibitem{aleksandrov2021pursuit}
+V.~Aleksandrov, S.~Kovalenko, and M.~Potapov, ``Pursuit-evasion games with deception in polygonal domains,'' \textit{Automatica}, vol.~128, p. 109570, 2021.
+
+\bibitem{khatib1986real}
+O.~Khatib, ``Real-time obstacle avoidance for manipulators and mobile robots,'' \textit{International Journal of Robotics Research}, vol.~5, no.~1, pp. 90--98, 1986.
+
+\bibitem{macalpine2018customized}
+P.~MacAlpine and P.~Stone, ``Customized intention sharing in multiagent reinforcement learning,'' in \textit{Proc. Int. Conf. Auton. Agents Multiagent Syst. (AAMAS)}, 2018, pp. 1998--2000.
+
+\bibitem{todorov2012mujoco}
+E.~Todorov, T.~Erez, and Y.~Tassa, ``MuJoCo: A physics engine for model-based control,'' in \textit{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, 2012, pp. 5026--5033.
+
+\bibitem{ba2016layernorm}
+J.~L. Ba, J.~R. Kiros, and G.~E. Hinton, ``Layer normalization,'' \textit{arXiv preprint arXiv:1607.06450}, 2016.
+
+\bibitem{kingma2015adam}
+D.~P. Kingma and J.~Ba, ``Adam: A method for stochastic optimization,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2015.
+
+\bibitem{sutton1999between}
+R.~S. Sutton, D.~Precup, and S.~Singh, ``Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning,'' \textit{Artificial Intelligence}, vol.~112, no. 1--2, pp. 181--211, 1999.
+
+\bibitem{wilson1927probable}
+E.~B. Wilson, ``Probable inference, the law of succession, and statistical inference,'' \textit{Journal of the American Statistical Association}, vol.~22, no. 158, pp. 209--212, 1927.
+
+\bibitem{welch1947generalization}
+B.~L. Welch, ``The generalization of `Student's' problem when several different population variances are involved,'' \textit{Biometrika}, vol.~34, no. 1--2, pp. 28--35, 1947.
+
+\bibitem{macenski2022robot}
+S.~Macenski, T.~Foote, B.~Gerkey, C.~Lalancette, and W.~Woodall, ``Robot Operating System 2: Design, architecture, and uses in the wild,'' \textit{Science Robotics}, vol.~7, no.~66, p. eabm6074, 2022.
+
+\end{thebibliography}
+
+\end{spacing}
+\end{document}

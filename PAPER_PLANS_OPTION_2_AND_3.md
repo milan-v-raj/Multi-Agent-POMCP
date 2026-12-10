@@ -1,0 +1,8 @@
+# Detailed Publication Plans: Option 2 vs. Option 3 (and Option 1 Comparison)
+
+See the full formatted artifact at `options_2_and_3_plans.md`.
+
+## Quick Summary for Advisor Discussion (Dr. Anup Aprem)
+- **Option 1 (Empirical Decomposition — 1–2 weeks, IEEE MRS / IROS / ICRA):** No new algorithm design needed — only ~1–2 weeks of clean-up experiments (`Voronoi + BS-PF` at $N=500+$ with Holm correction, isolated single-core timing, dropping/upgrading strawman MAPPO, fixing $N \ge 3$ sectoring) and reframing the paper honestly around *what actually drives performance* (role allocation + belief filter vs. online search vs. confounded intention sharing).
+- **Option 2 (Diverse-Evader & RL-Adversary Geodesic Cut-Off — 2.5–3.5 weeks, IROS / ICRA / RA-L):** Makes fast (`~3.5 ms/step`) `GeoCut-BS` (Apollonius Geodesic Cut-Off + Bayesian Shadow PF + $N \ge 3$ multi-sector partitioning) the hero method, drops MCTS from the main claim, trains an independent 3-seed **RL Adaptive Evader** (against `Voronoi + BS-PF`) and **Hierarchical Subgoal MAPPO**, and benchmarks at $N=500$/evader against `Geodesic Voronoi + BS-PF`, `Voronoi + BS-PF`, `POMCPOW`, and `Hier-MAPPO`.
+- **Option 3 (Delayed-Payoff Macro-Action Belief-Graph MCTS in MuJoCo — 4–5 weeks, IROS / AAMAS / ICRA):** The only option where **DAG-MCTS itself decisively crushes Voronoi and Geodesic Cut-Off (+60–80 pp)**. Ports `SwitchDoor`, `K=3 CausalSwitch`, and a new `Two-Exit Timed Room Ambush` into continuous 3-DOF MuJoCo unicycle physics, unifies SMDP macro-actions with Bellman DAG transposition merging (`Mac-DAG-POMCP`), and benchmarks against `Voronoi + BS-PF`, `POMCPOW`, `Mac-Tree-POMCP`, and `Hierarchical Macro-MAPPO`.
